@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T01:15:11.418083Z",
+  "generated_at": "2026-11-28T14:54:23.854077Z",
   "dedup_registry": {
-    "total": 1308,
+    "total": 1309,
     "by_channel": {
-      "Trackside Ontario": 91,
+      "Trackside Ontario": 92,
       "Trackside Tyson": 168,
       "Southern Ontario Railfan": 74,
       "Trackside Tristan": 12,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 306,
-      "medium": 904,
+      "medium": 905,
       "low": 98,
       "meta": 0
     }
@@ -29,8 +29,13 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 0,
-      "skipped": 2
+      "videos": 1,
+      "skipped": 2,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tyson",
@@ -79,13 +84,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 2,
-      "skipped": 5,
-      "high": 0,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 7
     },
     {
       "channel": "Ontario Railman",
@@ -113,11 +113,37 @@
       "skipped": 0
     }
   ],
-  "total": 1308,
-  "new_this_run": 2,
+  "total": 1309,
+  "new_this_run": 1,
   "high_confidence": 306,
   "dg_likely": 222,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "cSucMLv2Zc0",
+      "video_url": "https://www.youtube.com/watch?v=cSucMLv2Zc0",
+      "title": "Monday Morning at Bayview \u2022 November 23, 2026",
+      "published_at": "2026-11-28T04:45:42Z",
+      "date": "2026-11-23",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Monday Morning at Bayview \u2022 November 23, 2026",
+      "description_chars": 126,
+      "consist": null,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
