@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T14:54:23.854077Z",
+  "generated_at": "2026-11-28T23:28:51.601872Z",
   "dedup_registry": {
-    "total": 1309,
+    "total": 1311,
     "by_channel": {
-      "Trackside Ontario": 92,
-      "Trackside Tyson": 168,
+      "Trackside Ontario": 93,
+      "Trackside Tyson": 169,
       "Southern Ontario Railfan": 74,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 306,
-      "medium": 905,
+      "medium": 907,
       "low": 98,
       "meta": 0
     }
@@ -30,7 +30,7 @@
     {
       "channel": "Trackside Ontario",
       "videos": 1,
-      "skipped": 2,
+      "skipped": 3,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
@@ -39,8 +39,13 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 4
+      "videos": 1,
+      "skipped": 4,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -113,11 +118,63 @@
       "skipped": 0
     }
   ],
-  "total": 1309,
-  "new_this_run": 1,
+  "total": 1311,
+  "new_this_run": 2,
   "high_confidence": 306,
-  "dg_likely": 222,
+  "dg_likely": 223,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "7q_lMIQFYWI",
+      "video_url": "https://www.youtube.com/watch?v=7q_lMIQFYWI",
+      "title": "Saturday Morning at Bayview \u2022 November 28, 2026",
+      "published_at": "2026-11-28T19:26:26Z",
+      "date": "2026-11-28",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Saturday Morning at Bayview \u2022 November 28, 2026",
+      "description_chars": 126,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "A4cbTX84W4M",
+      "video_url": "https://www.youtube.com/watch?v=A4cbTX84W4M",
+      "title": "HEAVY LOADED COAL TRAIN THRU THE FRASER CANYON",
+      "published_at": "2026-11-28T19:00:06Z",
+      "date": "2026-11-28",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "unknown",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "HEAVY LOADED COAL TRAIN THRU THE FRASER CANYON",
+      "description_chars": 428,
+      "consist": null,
+      "location_source": "none"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
