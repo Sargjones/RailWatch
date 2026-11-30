@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T23:50:15.246434Z",
-  "total_units": 657,
+  "generated_at": "2026-11-30T18:03:04.677691Z",
+  "total_units": 658,
   "min_sightings": 2,
   "by_road": {
-    "CN": 516,
+    "CN": 517,
     "VIA": 11,
     "CP": 127,
     "CPKC": 1,
@@ -4642,6 +4642,95 @@
     },
     {
       "road": "CN",
+      "number": "2503",
+      "display": "CN 2503",
+      "sighting_count": 5,
+      "first_seen": "2026-09-27",
+      "last_seen": "2026-11-30",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 321",
+        "CN 278",
+        "M377"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-11-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 321",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+          "title": "CN Train 321 Westbound November 30, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 321",
+          "direction": "West",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+          "title": "CN Train 321 Westbound November 30, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-11-12",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 278",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
+          "title": "CN Train 278 Eastbound November 12, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-12",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 278",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
+          "title": "CN Train 278 Eastbound November 12, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-09-27",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "M377",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=SS3M1dSAjB0",
+          "title": "CN 2664 + CN 2503 lead CN M377 west",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "2677",
       "display": "CN 2677",
       "sighting_count": 5,
@@ -7232,6 +7321,81 @@
           "dpu": true,
           "video_url": "https://www.youtube.com/watch?v=pCR6efe5QqI",
           "title": "CN Train 322 Setting Off October 22, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "2287",
+      "display": "CN 2287",
+      "sighting_count": 4,
+      "first_seen": "2026-11-12",
+      "last_seen": "2026-11-30",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 321",
+        "CN 278"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-11-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 321",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+          "title": "CN Train 321 Westbound November 30, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 321",
+          "direction": "West",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+          "title": "CN Train 321 Westbound November 30, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-11-12",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 278",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
+          "title": "CN Train 278 Eastbound November 12, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-12",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 278",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
+          "title": "CN Train 278 Eastbound November 12, 2026",
           "source": "description_structured"
         }
       ]
@@ -13710,67 +13874,6 @@
     },
     {
       "road": "CN",
-      "number": "2503",
-      "display": "CN 2503",
-      "sighting_count": 3,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-11-12",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 278",
-        "M377"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-12",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 278",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
-          "title": "CN Train 278 Eastbound November 12, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-12",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 278",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
-          "title": "CN Train 278 Eastbound November 12, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-09-27",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "M377",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=SS3M1dSAjB0",
-          "title": "CN 2664 + CN 2503 lead CN M377 west",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
       "number": "2535",
       "display": "CN 2535",
       "sighting_count": 3,
@@ -19663,16 +19766,16 @@
     },
     {
       "road": "CN",
-      "number": "2287",
-      "display": "CN 2287",
+      "number": "2284",
+      "display": "CN 2284",
       "sighting_count": 2,
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "corridors": [
-        "CN Kingston Sub"
+        "CN Kingston/Oakville Sub"
       ],
       "trains_led": [
-        "CN 278"
+        "CN 321"
       ],
       "dpu_confirmed": false,
       "roles_seen": [
@@ -19681,29 +19784,29 @@
       ],
       "sightings": [
         {
-          "date": "2026-11-12",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
+          "date": "2026-11-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
           "channel": "Brockville RailFan",
-          "train_symbol": "CN 278",
-          "direction": "East",
+          "train_symbol": "CN 321",
+          "direction": "West",
           "role": "unknown",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
-          "title": "CN Train 278 Eastbound November 12, 2026",
+          "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+          "title": "CN Train 321 Westbound November 30, 2026",
           "source": "text_extraction"
         },
         {
-          "date": "2026-11-12",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
+          "date": "2026-11-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
           "channel": "Brockville RailFan",
-          "train_symbol": "CN 278",
-          "direction": "East",
+          "train_symbol": "CN 321",
+          "direction": "West",
           "role": "lead",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=_u3l7ZCck0g",
-          "title": "CN Train 278 Eastbound November 12, 2026",
+          "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+          "title": "CN Train 321 Westbound November 30, 2026",
           "source": "description_structured"
         }
       ]

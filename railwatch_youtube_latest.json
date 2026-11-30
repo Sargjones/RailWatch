@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T23:50:15.067064Z",
+  "generated_at": "2026-11-30T18:03:04.523501Z",
   "dedup_registry": {
-    "total": 1319,
+    "total": 1322,
     "by_channel": {
       "Trackside Ontario": 94,
       "Trackside Tyson": 170,
@@ -9,8 +9,8 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 439,
-      "MJM Productions": 408,
+      "Brockville RailFan": 441,
+      "MJM Productions": 409,
       "Central Canada Railfan": 27,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -18,34 +18,24 @@
       "Ontario Northland Railfan": 4
     },
     "by_confidence": {
-      "high": 306,
-      "medium": 914,
+      "high": 307,
+      "medium": 916,
       "low": 99,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-11-22T00:00:00Z",
+  "since": "2026-11-23T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 4,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 5
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 1,
-      "skipped": 3,
-      "high": 0,
-      "medium": 0,
-      "low_meta": 1,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 3
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -74,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 16
+      "videos": 2,
+      "skipped": 16,
+      "high": 1,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -89,13 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 6,
-      "skipped": 7,
+      "videos": 1,
+      "skipped": 13,
       "high": 0,
-      "medium": 6,
+      "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 6
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -123,11 +118,153 @@
       "skipped": 0
     }
   ],
-  "total": 1319,
-  "new_this_run": 8,
-  "high_confidence": 306,
-  "dg_likely": 223,
+  "total": 1322,
+  "new_this_run": 3,
+  "high_confidence": 307,
+  "dg_likely": 224,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "1dALnP7AYBY",
+      "video_url": "https://www.youtube.com/watch?v=1dALnP7AYBY",
+      "title": "2026 CPKC Holiday train departs Vaughan",
+      "published_at": "2026-11-30T15:31:16Z",
+      "date": "2026-11-30",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "2026 CPKC Holiday train departs Vaughan",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "p6qomqNz9qM",
+      "video_url": "https://www.youtube.com/watch?v=p6qomqNz9qM",
+      "title": "VIA Train 61 Westbound November 30, 2026",
+      "published_at": "2026-11-30T15:01:02Z",
+      "date": "2026-11-30",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound November 30, 2026",
+      "description_chars": 221,
+      "consist": {
+        "speed_kmh": 92,
+        "speed_raw": "57 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:57",
+        "observed_tz": "EST",
+        "temperature_c": 6,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-11-30T08:57-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "bByk2fDBycU",
+      "video_url": "https://www.youtube.com/watch?v=bByk2fDBycU",
+      "title": "CN Train 321 Westbound November 30, 2026",
+      "published_at": "2026-11-30T14:52:18Z",
+      "date": "2026-11-30",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 2503",
+        "CN 2284",
+        "CN 2287"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 321",
+          "raw": "CN Train 321"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2503",
+          "raw": "CN 2503"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2284",
+          "raw": "CN 2284"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2287",
+          "raw": "CN 2287"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 321 Westbound November 30, 2026",
+      "description_chars": 252,
+      "consist": {
+        "engines": [
+          "CN 2503",
+          "CN 2284",
+          "CN 2287"
+        ],
+        "car_count": 114,
+        "consist_type": "freight",
+        "speed_kmh": 61,
+        "speed_raw": "38 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:11",
+        "observed_tz": "EST",
+        "temperature_c": 6,
+        "origin": "St. Lambert QC",
+        "destination": "Toronto MacMillan ON"
+      },
+      "observed_at": "2026-11-30T08:11-05:00",
+      "origin": "St. Lambert QC",
+      "destination": "Toronto MacMillan ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
