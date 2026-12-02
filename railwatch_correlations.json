@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:25:35.676444Z",
+  "generated_at": "2026-12-02T00:54:14.463075Z",
   "total": 65,
   "cross_observer": 4,
   "chase": 61,
@@ -8,6 +8,36 @@
   "dg_correlations": 5,
   "splits_suspected": 1,
   "anomalies": [
+    {
+      "type": "consist_anomaly",
+      "channel": "Brockville RailFan",
+      "date": "2026-12-01",
+      "location": "Toronto",
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 322",
+          "raw": "CN Train 322"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3216",
+          "raw": "CN 3216"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2966",
+          "raw": "CN 2966"
+        }
+      ],
+      "anomaly_note": "Lambert QC",
+      "car_count": 95,
+      "car_count_note": null,
+      "origin": "Toronto MacMillan ON",
+      "destination": "St",
+      "video_url": "https://www.youtube.com/watch?v=tF8_7BZY7Zg",
+      "title": "CN Train 322 Eastbound Deember 1, 2026"
+    },
     {
       "type": "consist_anomaly",
       "channel": "Brockville RailFan",
@@ -967,7 +997,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-01T08:25:35.675192Z",
+      "correlated_at": "2026-12-02T00:54:14.461714Z",
       "confidence": "medium"
     },
     {
@@ -1012,7 +1042,7 @@
       "consist_delta": null,
       "commodity": "intermodal",
       "dg_likely": true,
-      "correlated_at": "2026-12-01T08:25:35.675449Z",
+      "correlated_at": "2026-12-02T00:54:14.461989Z",
       "confidence": "medium"
     },
     {
@@ -1057,7 +1087,7 @@
       "consist_delta": null,
       "commodity": "hopper",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675485Z",
+      "correlated_at": "2026-12-02T00:54:14.462023Z",
       "confidence": "medium"
     },
     {
@@ -1107,7 +1137,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-01T08:25:35.675645Z",
+      "correlated_at": "2026-12-02T00:54:14.462180Z",
       "confidence": "medium"
     },
     {
@@ -1157,7 +1187,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-01T08:25:35.675357Z",
+      "correlated_at": "2026-12-02T00:54:14.461893Z",
       "confidence": "low",
       "split_suspected": true
     },
@@ -1203,7 +1233,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.674875Z",
+      "correlated_at": "2026-12-02T00:54:14.461365Z",
       "confidence": "low"
     },
     {
@@ -1253,7 +1283,7 @@
       },
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.674897Z",
+      "correlated_at": "2026-12-02T00:54:14.461398Z",
       "confidence": "low"
     },
     {
@@ -1298,7 +1328,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.674939Z",
+      "correlated_at": "2026-12-02T00:54:14.461497Z",
       "confidence": "low"
     },
     {
@@ -1343,7 +1373,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.674978Z",
+      "correlated_at": "2026-12-02T00:54:14.461535Z",
       "confidence": "low"
     },
     {
@@ -1388,7 +1418,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.674987Z",
+      "correlated_at": "2026-12-02T00:54:14.461545Z",
       "confidence": "low"
     },
     {
@@ -1438,7 +1468,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675106Z",
+      "correlated_at": "2026-12-02T00:54:14.461620Z",
       "confidence": "low"
     },
     {
@@ -1488,7 +1518,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675114Z",
+      "correlated_at": "2026-12-02T00:54:14.461630Z",
       "confidence": "low"
     },
     {
@@ -1538,7 +1568,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675122Z",
+      "correlated_at": "2026-12-02T00:54:14.461638Z",
       "confidence": "low"
     },
     {
@@ -1588,7 +1618,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675130Z",
+      "correlated_at": "2026-12-02T00:54:14.461646Z",
       "confidence": "low"
     },
     {
@@ -1638,7 +1668,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675137Z",
+      "correlated_at": "2026-12-02T00:54:14.461656Z",
       "confidence": "low"
     },
     {
@@ -1688,7 +1718,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675146Z",
+      "correlated_at": "2026-12-02T00:54:14.461664Z",
       "confidence": "low"
     },
     {
@@ -1738,7 +1768,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675153Z",
+      "correlated_at": "2026-12-02T00:54:14.461673Z",
       "confidence": "low"
     },
     {
@@ -1788,7 +1818,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675165Z",
+      "correlated_at": "2026-12-02T00:54:14.461687Z",
       "confidence": "low"
     },
     {
@@ -1833,7 +1863,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675233Z",
+      "correlated_at": "2026-12-02T00:54:14.461764Z",
       "confidence": "medium"
     },
     {
@@ -1878,7 +1908,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675243Z",
+      "correlated_at": "2026-12-02T00:54:14.461772Z",
       "confidence": "medium"
     },
     {
@@ -1923,7 +1953,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675251Z",
+      "correlated_at": "2026-12-02T00:54:14.461779Z",
       "confidence": "low"
     },
     {
@@ -1968,7 +1998,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675257Z",
+      "correlated_at": "2026-12-02T00:54:14.461785Z",
       "confidence": "low"
     },
     {
@@ -2018,7 +2048,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-01T08:25:35.675370Z",
+      "correlated_at": "2026-12-02T00:54:14.461902Z",
       "confidence": "low"
     },
     {
@@ -2063,7 +2093,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675399Z",
+      "correlated_at": "2026-12-02T00:54:14.461936Z",
       "confidence": "low"
     },
     {
@@ -2108,7 +2138,7 @@
       "consist_delta": null,
       "commodity": "auto_rack",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675406Z",
+      "correlated_at": "2026-12-02T00:54:14.461944Z",
       "confidence": "low"
     },
     {
@@ -2153,7 +2183,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675427Z",
+      "correlated_at": "2026-12-02T00:54:14.461967Z",
       "confidence": "low"
     },
     {
@@ -2198,7 +2228,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675491Z",
+      "correlated_at": "2026-12-02T00:54:14.462028Z",
       "confidence": "low"
     },
     {
@@ -2243,7 +2273,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675497Z",
+      "correlated_at": "2026-12-02T00:54:14.462034Z",
       "confidence": "low"
     },
     {
@@ -2288,7 +2318,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675516Z",
+      "correlated_at": "2026-12-02T00:54:14.462050Z",
       "confidence": "low"
     },
     {
@@ -2338,7 +2368,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675551Z",
+      "correlated_at": "2026-12-02T00:54:14.462085Z",
       "confidence": "low"
     },
     {
@@ -2383,7 +2413,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675582Z",
+      "correlated_at": "2026-12-02T00:54:14.462118Z",
       "confidence": "low"
     },
     {
@@ -2428,7 +2458,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675595Z",
+      "correlated_at": "2026-12-02T00:54:14.462128Z",
       "confidence": "low"
     },
     {
@@ -2473,7 +2503,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675608Z",
+      "correlated_at": "2026-12-02T00:54:14.462140Z",
       "confidence": "low"
     },
     {
@@ -2518,7 +2548,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675619Z",
+      "correlated_at": "2026-12-02T00:54:14.462152Z",
       "confidence": "low"
     },
     {
@@ -2563,7 +2593,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675707Z",
+      "correlated_at": "2026-12-02T00:54:14.462237Z",
       "confidence": "low"
     },
     {
@@ -2608,7 +2638,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675718Z",
+      "correlated_at": "2026-12-02T00:54:14.462244Z",
       "confidence": "low"
     },
     {
@@ -2653,7 +2683,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675748Z",
+      "correlated_at": "2026-12-02T00:54:14.462276Z",
       "confidence": "low"
     },
     {
@@ -2698,7 +2728,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675756Z",
+      "correlated_at": "2026-12-02T00:54:14.462284Z",
       "confidence": "low"
     },
     {
@@ -2743,7 +2773,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675762Z",
+      "correlated_at": "2026-12-02T00:54:14.462292Z",
       "confidence": "low"
     },
     {
@@ -2788,7 +2818,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675770Z",
+      "correlated_at": "2026-12-02T00:54:14.462298Z",
       "confidence": "low"
     },
     {
@@ -2833,7 +2863,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675850Z",
+      "correlated_at": "2026-12-02T00:54:14.462373Z",
       "confidence": "low"
     },
     {
@@ -2878,7 +2908,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675856Z",
+      "correlated_at": "2026-12-02T00:54:14.462379Z",
       "confidence": "low"
     },
     {
@@ -2923,7 +2953,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675867Z",
+      "correlated_at": "2026-12-02T00:54:14.462386Z",
       "confidence": "low"
     },
     {
@@ -2968,7 +2998,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675905Z",
+      "correlated_at": "2026-12-02T00:54:14.462425Z",
       "confidence": "low"
     },
     {
@@ -3013,7 +3043,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675920Z",
+      "correlated_at": "2026-12-02T00:54:14.462446Z",
       "confidence": "low"
     },
     {
@@ -3058,7 +3088,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675930Z",
+      "correlated_at": "2026-12-02T00:54:14.462455Z",
       "confidence": "low"
     },
     {
@@ -3103,7 +3133,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675939Z",
+      "correlated_at": "2026-12-02T00:54:14.462463Z",
       "confidence": "low"
     },
     {
@@ -3148,7 +3178,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675952Z",
+      "correlated_at": "2026-12-02T00:54:14.462475Z",
       "confidence": "low"
     },
     {
@@ -3193,7 +3223,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675973Z",
+      "correlated_at": "2026-12-02T00:54:14.462496Z",
       "confidence": "low"
     },
     {
@@ -3238,7 +3268,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.675994Z",
+      "correlated_at": "2026-12-02T00:54:14.462514Z",
       "confidence": "low"
     },
     {
@@ -3283,7 +3313,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676032Z",
+      "correlated_at": "2026-12-02T00:54:14.462547Z",
       "confidence": "low"
     },
     {
@@ -3328,7 +3358,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676056Z",
+      "correlated_at": "2026-12-02T00:54:14.462571Z",
       "confidence": "low"
     },
     {
@@ -3373,7 +3403,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676065Z",
+      "correlated_at": "2026-12-02T00:54:14.462579Z",
       "confidence": "medium"
     },
     {
@@ -3418,7 +3448,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676091Z",
+      "correlated_at": "2026-12-02T00:54:14.462608Z",
       "confidence": "low"
     },
     {
@@ -3463,7 +3493,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676102Z",
+      "correlated_at": "2026-12-02T00:54:14.462616Z",
       "confidence": "low"
     },
     {
@@ -3508,7 +3538,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676110Z",
+      "correlated_at": "2026-12-02T00:54:14.462623Z",
       "confidence": "low"
     },
     {
@@ -3553,7 +3583,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676119Z",
+      "correlated_at": "2026-12-02T00:54:14.462630Z",
       "confidence": "low"
     },
     {
@@ -3598,7 +3628,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676127Z",
+      "correlated_at": "2026-12-02T00:54:14.462637Z",
       "confidence": "low"
     },
     {
@@ -3643,7 +3673,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676138Z",
+      "correlated_at": "2026-12-02T00:54:14.462646Z",
       "confidence": "low"
     },
     {
@@ -3688,7 +3718,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676148Z",
+      "correlated_at": "2026-12-02T00:54:14.462653Z",
       "confidence": "low"
     },
     {
@@ -3733,7 +3763,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676180Z",
+      "correlated_at": "2026-12-02T00:54:14.462690Z",
       "confidence": "low"
     },
     {
@@ -3778,7 +3808,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676314Z",
+      "correlated_at": "2026-12-02T00:54:14.462825Z",
       "confidence": "low"
     },
     {
@@ -3823,7 +3853,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676325Z",
+      "correlated_at": "2026-12-02T00:54:14.462832Z",
       "confidence": "low"
     },
     {
@@ -3868,7 +3898,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676333Z",
+      "correlated_at": "2026-12-02T00:54:14.462842Z",
       "confidence": "low"
     },
     {
@@ -3913,7 +3943,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-01T08:25:35.676343Z",
+      "correlated_at": "2026-12-02T00:54:14.462848Z",
       "confidence": "low"
     }
   ]
