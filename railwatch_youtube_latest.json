@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T00:54:14.365346Z",
+  "generated_at": "2026-12-02T14:58:20.502868Z",
   "dedup_registry": {
-    "total": 1336,
+    "total": 1337,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 171,
@@ -9,7 +9,7 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 443,
+      "Brockville RailFan": 444,
       "MJM Productions": 417,
       "Central Canada Railfan": 27,
       "Winnipeg Railman": 3,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 308,
-      "medium": 928,
+      "medium": 929,
       "low": 100,
       "meta": 0
     }
@@ -29,13 +29,8 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 4,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 5
     },
     {
       "channel": "Trackside Tyson",
@@ -44,13 +39,8 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 1,
-      "skipped": 3,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 4
     },
     {
       "channel": "Trackside Tristan",
@@ -74,12 +64,12 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 2,
-      "skipped": 9,
-      "high": 1,
+      "videos": 1,
+      "skipped": 11,
+      "high": 0,
       "medium": 1,
       "low_meta": 0,
-      "dg_likely": 1,
+      "dg_likely": 0,
       "defaulted": 0
     },
     {
@@ -94,13 +84,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 19,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 20
     },
     {
       "channel": "Ontario Railman",
@@ -128,11 +113,56 @@
       "skipped": 0
     }
   ],
-  "total": 1336,
-  "new_this_run": 5,
+  "total": 1337,
+  "new_this_run": 1,
   "high_confidence": 308,
   "dg_likely": 225,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "TAv2mefy4XA",
+      "video_url": "https://www.youtube.com/watch?v=TAv2mefy4XA",
+      "title": "VIA Train 61 Westbound December 2, 2026",
+      "published_at": "2026-12-02T14:10:57Z",
+      "date": "2026-12-02",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound December 2, 2026",
+      "description_chars": 221,
+      "consist": {
+        "speed_kmh": 93,
+        "speed_raw": "58 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:47",
+        "observed_tz": "EST",
+        "temperature_c": 0,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-02T08:47-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
