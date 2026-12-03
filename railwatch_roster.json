@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T06:01:48.144299Z",
-  "total_units": 659,
+  "generated_at": "2026-12-03T19:23:28.420207Z",
+  "total_units": 660,
   "min_sightings": 2,
   "by_road": {
-    "CN": 518,
+    "CN": 519,
     "VIA": 11,
     "CP": 127,
     "CPKC": 1,
@@ -4261,6 +4261,109 @@
     },
     {
       "road": "CN",
+      "number": "3828",
+      "display": "CN 3828",
+      "sighting_count": 6,
+      "first_seen": "2026-07-31",
+      "last_seen": "2026-12-03",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 368",
+        "CN 322",
+        "CN 149"
+      ],
+      "dpu_confirmed": true,
+      "roles_seen": [
+        "unknown",
+        "lead",
+        "dpu"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_jqjiGwBq3M",
+          "title": "CN Train 368 Eastbound December 3, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_jqjiGwBq3M",
+          "title": "CN Train 368 Eastbound December 3, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-10-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=x_iUDUsdgbs",
+          "title": "CN Train 322 Eastbound October 19, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=x_iUDUsdgbs",
+          "title": "CN Train 322 Eastbound October 19, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-07-31",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 149",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=BfxDnjJB4rk",
+          "title": "CN Train 149 Westbound July 31, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-31",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 149",
+          "direction": "West",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=BfxDnjJB4rk",
+          "title": "CN Train 149 Westbound July 31, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "3838",
       "display": "CN 3838",
       "sighting_count": 6,
@@ -7199,6 +7302,94 @@
           "video_url": "https://www.youtube.com/watch?v=bpBmrSJsx70",
           "title": "CP 8877 leads CPKC 106 past Cherrywood",
           "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "8952",
+      "display": "CN 8952",
+      "sighting_count": 5,
+      "first_seen": "2026-06-28",
+      "last_seen": "2026-12-03",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Oakville/Dundas Sub",
+        "CN Halton Sub"
+      ],
+      "trains_led": [
+        "X126",
+        "Z148"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "X126",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=yFk-2S8VG_U",
+          "title": "CN 8952 GTW heritage leads CN X126 south",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-04",
+          "location": "Bayview Junction",
+          "subdivision": "CN Oakville/Dundas Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=FMqUxVj8UjQ",
+          "title": "GTW HERITAGE! CN 8952 at Bayview Junction (OCT 4, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-04",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z148",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=cBM3H2jw_3Y",
+          "title": "CN 8952 GTW heritage leads CN Z148",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-06-28",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z148",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=CDSgy8rDZWQ",
+          "title": "GTW HERITAGE! CN 8952 at Mount Pleasant (JUN 28, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-06-28",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z148",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=fGNNjIQCidk",
+          "title": "CN 8952 GTW heritage leads CM Z148",
+          "source": "text_extraction"
         }
       ]
     },
@@ -11015,82 +11206,6 @@
     },
     {
       "road": "CN",
-      "number": "3828",
-      "display": "CN 3828",
-      "sighting_count": 4,
-      "first_seen": "2026-07-31",
-      "last_seen": "2026-10-19",
-      "corridors": [
-        "CN Kingston/Oakville Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 322",
-        "CN 149"
-      ],
-      "dpu_confirmed": true,
-      "roles_seen": [
-        "unknown",
-        "dpu",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-10-19",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 322",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=x_iUDUsdgbs",
-          "title": "CN Train 322 Eastbound October 19, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-19",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 322",
-          "direction": "East",
-          "role": "dpu",
-          "dpu": true,
-          "video_url": "https://www.youtube.com/watch?v=x_iUDUsdgbs",
-          "title": "CN Train 322 Eastbound October 19, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-07-31",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 149",
-          "direction": "West",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=BfxDnjJB4rk",
-          "title": "CN Train 149 Westbound July 31, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-31",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 149",
-          "direction": "West",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=BfxDnjJB4rk",
-          "title": "CN Train 149 Westbound July 31, 2026",
-          "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
       "number": "3836",
       "display": "CN 3836",
       "sighting_count": 4,
@@ -13241,80 +13356,6 @@
           "video_url": "https://www.youtube.com/watch?v=1hO9FtfPX90",
           "title": "CN Train 368 Eastbound September 2, 2026",
           "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "8952",
-      "display": "CN 8952",
-      "sighting_count": 4,
-      "first_seen": "2026-06-28",
-      "last_seen": "2026-10-04",
-      "corridors": [
-        "CN Oakville/Dundas Sub",
-        "CN Kingston Sub",
-        "CN Halton Sub"
-      ],
-      "trains_led": [
-        "Z148"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-10-04",
-          "location": "Bayview Junction",
-          "subdivision": "CN Oakville/Dundas Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=FMqUxVj8UjQ",
-          "title": "GTW HERITAGE! CN 8952 at Bayview Junction (OCT 4, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-04",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z148",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=cBM3H2jw_3Y",
-          "title": "CN 8952 GTW heritage leads CN Z148",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-06-28",
-          "location": "Brampton",
-          "subdivision": "CN Halton Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z148",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=CDSgy8rDZWQ",
-          "title": "GTW HERITAGE! CN 8952 at Mount Pleasant (JUN 28, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-06-28",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z148",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=fGNNjIQCidk",
-          "title": "CN 8952 GTW heritage leads CM Z148",
-          "source": "text_extraction"
         }
       ]
     },
@@ -16229,6 +16270,68 @@
           "video_url": "https://www.youtube.com/watch?v=FJ136j2j9DQ",
           "title": "CN Train 731 Westbound July 2, 2026",
           "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "3255",
+      "display": "CN 3255",
+      "sighting_count": 3,
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-12-03",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub"
+      ],
+      "trains_led": [
+        "CN 368",
+        "Q107"
+      ],
+      "dpu_confirmed": true,
+      "roles_seen": [
+        "unknown",
+        "dpu"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=_jqjiGwBq3M",
+          "title": "CN Train 368 Eastbound December 3, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=_jqjiGwBq3M",
+          "title": "CN Train 368 Eastbound December 3, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-10-29",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Q107",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=jgaZCSGlHxg",
+          "title": "SD75IACC! Railfanning the CN Bala sub (OCT 29, 2026)",
+          "source": "text_extraction"
         }
       ]
     },
