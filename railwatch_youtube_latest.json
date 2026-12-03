@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T14:58:20.502868Z",
+  "generated_at": "2026-12-03T06:01:47.964203Z",
   "dedup_registry": {
-    "total": 1337,
+    "total": 1340,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 171,
-      "Southern Ontario Railfan": 75,
+      "Southern Ontario Railfan": 76,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 444,
-      "MJM Productions": 417,
+      "MJM Productions": 419,
       "Central Canada Railfan": 27,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -19,13 +19,13 @@
     },
     "by_confidence": {
       "high": 308,
-      "medium": 929,
+      "medium": 932,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-11-25T00:00:00Z",
+  "since": "2026-11-26T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -39,8 +39,13 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 4
+      "videos": 1,
+      "skipped": 4,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tristan",
@@ -64,13 +69,8 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 1,
-      "skipped": 11,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 8
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,8 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 20
+      "videos": 2,
+      "skipped": 20,
+      "high": 0,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -113,11 +118,116 @@
       "skipped": 0
     }
   ],
-  "total": 1337,
-  "new_this_run": 1,
+  "total": 1340,
+  "new_this_run": 3,
   "high_confidence": 308,
   "dg_likely": 225,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "XR3jttZKuR0",
+      "video_url": "https://www.youtube.com/watch?v=XR3jttZKuR0",
+      "title": "CN Train In Oshawa ",
+      "published_at": "2026-12-03T00:20:14Z",
+      "date": "2026-12-03",
+      "location": "Oshawa",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.8971,
+      "lon": -78.8658,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CN Train In Oshawa ",
+      "description_chars": 134,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "1dagtCZlhus",
+      "video_url": "https://www.youtube.com/watch?v=1dagtCZlhus",
+      "title": "CSX LEADER! CSXT 7578 at Campbellville, ON (DEC 2, 2026)",
+      "published_at": "2026-12-02T19:10:19Z",
+      "date": "2026-12-02",
+      "location": "CPKC Galt Sub",
+      "subdivision": "CPKC Galt Sub",
+      "lat": 43.4,
+      "lon": -80.5,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 132",
+        "CP 7462"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 132",
+          "raw": "CPKC 132"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7462",
+          "raw": "CP 7462"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CSX LEADER! CSXT 7578 at Campbellville, ON (DEC 2, 2026)",
+      "description_chars": 630,
+      "consist": {
+        "observed_time": "10:08",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-02T10:08",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "fRy6TCJyWGw",
+      "video_url": "https://www.youtube.com/watch?v=fRy6TCJyWGw",
+      "title": "CSXT 7578 leads CPKC 132 thru Campbellville",
+      "published_at": "2026-12-02T17:45:18Z",
+      "date": "2026-12-02",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 132"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 132",
+          "raw": "CPKC 132"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CSXT 7578 leads CPKC 132 thru Campbellville",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
