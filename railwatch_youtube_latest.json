@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T14:11:30.159237Z",
+  "generated_at": "2026-12-05T00:45:31.622865Z",
   "dedup_registry": {
-    "total": 1348,
+    "total": 1352,
     "by_channel": {
       "Trackside Ontario": 96,
-      "Trackside Tyson": 172,
-      "Southern Ontario Railfan": 76,
+      "Trackside Tyson": 173,
+      "Southern Ontario Railfan": 77,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 446,
+      "Brockville RailFan": 448,
       "MJM Productions": 423,
       "Central Canada Railfan": 27,
       "Winnipeg Railman": 3,
@@ -18,14 +18,14 @@
       "Ontario Northland Railfan": 5
     },
     "by_confidence": {
-      "high": 309,
-      "medium": 939,
+      "high": 311,
+      "medium": 941,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-11-27T00:00:00Z",
+  "since": "2026-11-28T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -35,7 +35,7 @@
     {
       "channel": "Trackside Tyson",
       "videos": 1,
-      "skipped": 3,
+      "skipped": 4,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
@@ -44,8 +44,13 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 2
+      "videos": 1,
+      "skipped": 2,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tristan",
@@ -69,13 +74,18 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 8
+      "videos": 2,
+      "skipped": 7,
+      "high": 2,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
       "videos": 0,
-      "skipped": 2
+      "skipped": 1
     },
     {
       "channel": "PTBO Railfanning",
@@ -84,13 +94,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 22,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 21
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +123,183 @@
       "skipped": 0
     }
   ],
-  "total": 1348,
-  "new_this_run": 2,
-  "high_confidence": 309,
-  "dg_likely": 226,
+  "total": 1352,
+  "new_this_run": 4,
+  "high_confidence": 311,
+  "dg_likely": 227,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "Kup0NuPM9UU",
+      "video_url": "https://www.youtube.com/watch?v=Kup0NuPM9UU",
+      "title": "TRAIN THRU OVERHEAD SIGNALS #youtubeshorts",
+      "published_at": "2026-12-04T23:00:23Z",
+      "date": "2026-12-04",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "gondola",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "TRAIN THRU OVERHEAD SIGNALS #youtubeshorts",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "w8a84QtxQFE",
+      "video_url": "https://www.youtube.com/watch?v=w8a84QtxQFE",
+      "title": "CN Train & VIA Rail Train In Oshawa",
+      "published_at": "2026-12-04T17:05:58Z",
+      "date": "2026-12-04",
+      "location": "Oshawa",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.8971,
+      "lon": -78.8658,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CN Train & VIA Rail Train In Oshawa",
+      "description_chars": 64,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "8Qbm949DzBo",
+      "video_url": "https://www.youtube.com/watch?v=8Qbm949DzBo",
+      "title": "VIA Train 61 Westbound December 4, 2026",
+      "published_at": "2026-12-04T14:38:07Z",
+      "date": "2026-12-04",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "VIA Train 61 Westbound December 4, 2026",
+      "description_chars": 217,
+      "consist": {
+        "car_count": 2300,
+        "car_count_note": "(Cab-Coach), 2800, 2900, 2700, 2600, 2201",
+        "consist_type": "freight",
+        "speed_kmh": 95,
+        "speed_raw": "59 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:45",
+        "observed_tz": "EST",
+        "temperature_c": 0,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-04T08:45-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "jrG8Q1p7xxo",
+      "video_url": "https://www.youtube.com/watch?v=jrG8Q1p7xxo",
+      "title": "CN Train 149 Westbound December 4, 2026",
+      "published_at": "2026-12-04T14:24:13Z",
+      "date": "2026-12-04",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "intermodal",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 8811",
+        "CN 2647",
+        "CN 8009"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 149",
+          "raw": "CN Train 149"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8811",
+          "raw": "CN 8811"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2647",
+          "raw": "CN 2647"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8009",
+          "raw": "CN 8009"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 149 Westbound December 4, 2026",
+      "description_chars": 258,
+      "consist": {
+        "engines": [
+          "CN 8811",
+          "CN 2647",
+          "CN 8009"
+        ],
+        "car_count": 192,
+        "car_count_note": "(wells)",
+        "consist_type": "freight",
+        "speed_kmh": 71,
+        "speed_raw": "44 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:19",
+        "observed_tz": "EST",
+        "temperature_c": 0,
+        "origin": "Montreal Intermodal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-04T08:19-05:00",
+      "origin": "Montreal Intermodal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
