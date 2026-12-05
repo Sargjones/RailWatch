@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T15:01:26.167666Z",
+  "generated_at": "2026-12-05T23:54:47.334624Z",
   "dedup_registry": {
-    "total": 1352,
+    "total": 1356,
     "by_channel": {
       "Trackside Ontario": 96,
-      "Trackside Tyson": 173,
+      "Trackside Tyson": 175,
       "Southern Ontario Railfan": 77,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 448,
-      "MJM Productions": 423,
+      "MJM Productions": 425,
       "Central Canada Railfan": 27,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 311,
-      "medium": 941,
+      "medium": 945,
       "low": 100,
       "meta": 0
     }
@@ -34,8 +34,13 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 5
+      "videos": 2,
+      "skipped": 5,
+      "high": 0,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -79,8 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 21
+      "videos": 2,
+      "skipped": 21,
+      "high": 0,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 2
     },
     {
       "channel": "Ontario Railman",
@@ -108,11 +118,123 @@
       "skipped": 0
     }
   ],
-  "total": 1352,
-  "new_this_run": 0,
+  "total": 1356,
+  "new_this_run": 4,
   "high_confidence": 311,
-  "dg_likely": 227,
+  "dg_likely": 228,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "lj2jeQqbCOg",
+      "video_url": "https://www.youtube.com/watch?v=lj2jeQqbCOg",
+      "title": "CPKC CURVING THRU THE FRASER CANYON #youtubeshorts",
+      "published_at": "2026-12-05T23:00:14Z",
+      "date": "2026-12-05",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CPKC CURVING THRU THE FRASER CANYON #youtubeshorts",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "CaUbfM0-h50",
+      "video_url": "https://www.youtube.com/watch?v=CaUbfM0-h50",
+      "title": "SD70ACE LEAD! KCSM 4095 at Meadowvale (DEC 5, 2026)",
+      "published_at": "2026-12-05T18:36:35Z",
+      "date": "2026-12-05",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "SD70ACE LEAD! KCSM 4095 at Meadowvale (DEC 5, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "uviJYsTxwzk",
+      "video_url": "https://www.youtube.com/watch?v=uviJYsTxwzk",
+      "title": "COAL TRAINS WORKING BETWEEN THE THOMPSON CANYON",
+      "published_at": "2026-12-05T18:30:08Z",
+      "date": "2026-12-05",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "gondola",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "COAL TRAINS WORKING BETWEEN THE THOMPSON CANYON",
+      "description_chars": 447,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "_yVQtIeHVoo",
+      "video_url": "https://www.youtube.com/watch?v=_yVQtIeHVoo",
+      "title": "KCSM 4095 SD70ACe leads CPKC 230",
+      "published_at": "2026-12-05T17:08:04Z",
+      "date": "2026-12-05",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 230"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 230",
+          "raw": "CPKC 230"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "KCSM 4095 SD70ACe leads CPKC 230",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
