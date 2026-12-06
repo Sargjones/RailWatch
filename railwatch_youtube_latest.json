@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T15:01:32.733512Z",
+  "generated_at": "2026-12-06T23:59:49.567374Z",
   "dedup_registry": {
-    "total": 1357,
+    "total": 1358,
     "by_channel": {
       "Trackside Ontario": 96,
-      "Trackside Tyson": 175,
+      "Trackside Tyson": 176,
       "Southern Ontario Railfan": 77,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 312,
-      "medium": 945,
+      "medium": 946,
       "low": 100,
       "meta": 0
     }
@@ -34,8 +34,13 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 6
+      "videos": 1,
+      "skipped": 6,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -104,20 +109,41 @@
     },
     {
       "channel": "Central Canada Railfan",
-      "videos": 1,
-      "skipped": 0,
-      "high": 1,
-      "medium": 0,
-      "low_meta": 0,
-      "dg_likely": 1,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 1
     }
   ],
-  "total": 1357,
+  "total": 1358,
   "new_this_run": 1,
   "high_confidence": 312,
-  "dg_likely": 229,
+  "dg_likely": 230,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "R0l4utTDsZI",
+      "video_url": "https://www.youtube.com/watch?v=R0l4utTDsZI",
+      "title": "CANADIAN NATIONAL MIXED FREIGHT THRU AUTUMN AT YALE BRITISH COLUMBIA",
+      "published_at": "2026-12-06T18:00:10Z",
+      "date": "2026-12-06",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CANADIAN NATIONAL MIXED FREIGHT THRU AUTUMN AT YALE BRITISH COLUMBIA",
+      "description_chars": 423,
+      "consist": null,
+      "location_source": "none"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
