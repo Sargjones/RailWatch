@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T23:54:47.519480Z",
-  "total_units": 661,
+  "generated_at": "2026-12-06T15:01:32.980179Z",
+  "total_units": 670,
   "min_sightings": 2,
   "by_road": {
-    "CN": 520,
+    "CN": 525,
     "VIA": 11,
-    "CP": 127,
+    "CP": 131,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -6371,6 +6371,97 @@
     },
     {
       "road": "CN",
+      "number": "3367",
+      "display": "CN 3367",
+      "sighting_count": 5,
+      "first_seen": "2026-07-27",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub",
+        "CN Oakville/Dundas Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 730",
+        "CN 149",
+        "M396"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-26",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=RqWT9H0I7vg",
+          "title": "CN Train 730 Eastbound August 26, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-26",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=RqWT9H0I7vg",
+          "title": "CN Train 730 Eastbound August 26, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-07-30",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 149",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=x_FKIL7-lT0",
+          "title": "CN Train 149 Westbound Meets CN Train 368 Eastbound July 30,",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-27",
+          "location": "Bayview Junction",
+          "subdivision": "CN Oakville/Dundas Sub",
+          "channel": "Trackside Ontario",
+          "train_symbol": "M396",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=0wQD_7Rm580",
+          "title": "CN M396 meets CN A425 at Bayview \u2022 July 27, 2026",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "3374",
       "display": "CN 3374",
       "sighting_count": 5,
@@ -10942,83 +11033,6 @@
           "video_url": "https://www.youtube.com/watch?v=ZoSDoIkfFc4",
           "title": "CN Train 149 Westbound September 11, 2026",
           "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "3367",
-      "display": "CN 3367",
-      "sighting_count": 4,
-      "first_seen": "2026-07-27",
-      "last_seen": "2026-08-26",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub",
-        "CN Oakville/Dundas Sub"
-      ],
-      "trains_led": [
-        "CN 730",
-        "CN 149",
-        "M396"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-08-26",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=RqWT9H0I7vg",
-          "title": "CN Train 730 Eastbound August 26, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-08-26",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=RqWT9H0I7vg",
-          "title": "CN Train 730 Eastbound August 26, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-07-30",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 149",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=x_FKIL7-lT0",
-          "title": "CN Train 149 Westbound Meets CN Train 368 Eastbound July 30,",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-27",
-          "location": "Bayview Junction",
-          "subdivision": "CN Oakville/Dundas Sub",
-          "channel": "Trackside Ontario",
-          "train_symbol": "M396",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=0wQD_7Rm580",
-          "title": "CN M396 meets CN A425 at Bayview \u2022 July 27, 2026",
-          "source": "text_extraction"
         }
       ]
     },
@@ -17065,6 +17079,68 @@
           "video_url": "https://www.youtube.com/watch?v=hEe_bI5-pbg",
           "title": "CN Train 149 Westbound Meets CN Train 322 Setting Off Octobe",
           "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "3815",
+      "display": "CN 3815",
+      "sighting_count": 3,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 108"
+      ],
+      "dpu_confirmed": true,
+      "roles_seen": [
+        "unknown",
+        "dpu"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-27",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 108",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=flKUh0_pQNA",
+          "title": "CN Train 108 Eastbound October 27, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-27",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 108",
+          "direction": "East",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=flKUh0_pQNA",
+          "title": "CN Train 108 Eastbound October 27, 2026",
+          "source": "description_structured"
         }
       ]
     },
@@ -25784,6 +25860,53 @@
     },
     {
       "road": "CN",
+      "number": "3366",
+      "display": "CN 3366",
+      "sighting_count": 2,
+      "first_seen": "2026-07-23",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 368"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=QTNyQjipU0E",
+          "title": "CN Train 368 Eastbound Meets CN Train 149 Westbound July 23,",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "3369",
       "display": "CN 3369",
       "sighting_count": 2,
@@ -26438,53 +26561,6 @@
           "video_url": "https://www.youtube.com/watch?v=oIW7MwdVBSU",
           "title": "CN 3813 + KKIX 3006 lead CN M305 west",
           "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "3815",
-      "display": "CN 3815",
-      "sighting_count": 2,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-10-27",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 108"
-      ],
-      "dpu_confirmed": true,
-      "roles_seen": [
-        "unknown",
-        "dpu"
-      ],
-      "sightings": [
-        {
-          "date": "2026-10-27",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 108",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=flKUh0_pQNA",
-          "title": "CN Train 108 Eastbound October 27, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-27",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 108",
-          "direction": "East",
-          "role": "dpu",
-          "dpu": true,
-          "video_url": "https://www.youtube.com/watch?v=flKUh0_pQNA",
-          "title": "CN Train 108 Eastbound October 27, 2026",
-          "source": "description_structured"
         }
       ]
     },
@@ -29299,6 +29375,53 @@
     },
     {
       "road": "CN",
+      "number": "7510",
+      "display": "CN 7510",
+      "sighting_count": 2,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 320"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-11-16",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=hBclqQjNuXU",
+          "title": "CN 2225 + CN 2666 + CN 7510 head south",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "7511",
       "display": "CN 7511",
       "sighting_count": 2,
@@ -30233,6 +30356,54 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=tfkrf55csZA",
           "title": "HERITAGE! Railfanning around Barrie, ON (JUN 14, 2026)",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "8154",
+      "display": "CN 8154",
+      "sighting_count": 2,
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Mainline Manitoba"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 118"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-08-14",
+          "location": "Winnipeg",
+          "subdivision": "CN Mainline Manitoba",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 118",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=5wpj4PFfcnY",
+          "title": "Veterans Units, SOO Line GP38 and More on CP Trains Around W",
           "source": "symbol_extraction"
         }
       ]
@@ -31834,6 +32005,100 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=AUctHQG3XdA",
           "title": "Three CPKC southbounds in a row at Palgrave, ON (JUN 3, 2026",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "9363",
+      "display": "CN 9363",
+      "sighting_count": 2,
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 101"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-10-31",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 101",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=myoZCeD3JuA",
+          "title": "SD70ACe! Railfanning the CPKC mactier sub (OCT 31, 2026)",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "9379",
+      "display": "CN 9379",
+      "sighting_count": 2,
+      "first_seen": "2026-10-20",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 240"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-10-20",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 240",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=NpjUt0JKwCM",
+          "title": "Cool Action on CP Lines Around Winnipeg - Early to Mid Octob",
           "source": "symbol_extraction"
         }
       ]
@@ -37368,6 +37633,54 @@
     },
     {
       "road": "CP",
+      "number": "7475",
+      "display": "CP 7475",
+      "sighting_count": 2,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "Z115"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-16",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z115",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=W3rVUHlozXE",
+          "title": "FALL COLOURS! Railfanning at Parry Sound, ON (OCT 16, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "7479",
       "display": "CP 7479",
       "sighting_count": 2,
@@ -38410,6 +38723,54 @@
     },
     {
       "road": "CP",
+      "number": "8154",
+      "display": "CP 8154",
+      "sighting_count": 2,
+      "first_seen": "2026-08-14",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Mainline Manitoba"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 118"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-14",
+          "location": "Winnipeg",
+          "subdivision": "CN Mainline Manitoba",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 118",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=5wpj4PFfcnY",
+          "title": "Veterans Units, SOO Line GP38 and More on CP Trains Around W",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "8156",
       "display": "CP 8156",
       "sighting_count": 2,
@@ -39206,6 +39567,100 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=AUctHQG3XdA",
           "title": "Three CPKC southbounds in a row at Palgrave, ON (JUN 3, 2026",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "9363",
+      "display": "CP 9363",
+      "sighting_count": 2,
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 101"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-31",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 101",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=myoZCeD3JuA",
+          "title": "SD70ACe! Railfanning the CPKC mactier sub (OCT 31, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "9379",
+      "display": "CP 9379",
+      "sighting_count": 2,
+      "first_seen": "2026-10-20",
+      "last_seen": "2026-12-06",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 320",
+        "CN 240"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 320",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+          "title": "CP and a Bit of CN Mainline Action Around Winnipeg - Novembe",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-20",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 240",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=NpjUt0JKwCM",
+          "title": "Cool Action on CP Lines Around Winnipeg - Early to Mid Octob",
           "source": "text_extraction"
         }
       ]

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T23:54:47.334624Z",
+  "generated_at": "2026-12-06T15:01:32.733512Z",
   "dedup_registry": {
-    "total": 1356,
+    "total": 1357,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 175,
@@ -11,36 +11,31 @@
       "Rail Fans Canada": 31,
       "Brockville RailFan": 448,
       "MJM Productions": 425,
-      "Central Canada Railfan": 27,
+      "Central Canada Railfan": 28,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
       "The Cando Railfan": 6,
       "Ontario Northland Railfan": 5
     },
     "by_confidence": {
-      "high": 311,
+      "high": 312,
       "medium": 945,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-11-28T00:00:00Z",
+  "since": "2026-11-29T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
       "videos": 0,
-      "skipped": 5
+      "skipped": 3
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 2,
-      "skipped": 5,
-      "high": 0,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 1,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 6
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -84,13 +79,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 2,
-      "skipped": 21,
-      "high": 0,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 2
+      "videos": 0,
+      "skipped": 23
     },
     {
       "channel": "Ontario Railman",
@@ -114,15 +104,181 @@
     },
     {
       "channel": "Central Canada Railfan",
-      "videos": 0,
-      "skipped": 0
+      "videos": 1,
+      "skipped": 0,
+      "high": 1,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     }
   ],
-  "total": 1356,
-  "new_this_run": 4,
-  "high_confidence": 311,
-  "dg_likely": 228,
+  "total": 1357,
+  "new_this_run": 1,
+  "high_confidence": 312,
+  "dg_likely": 229,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Central Canada Railfan",
+      "channel_id": "UCVFk5I9nWbKJp-TVbKwgajQ",
+      "video_id": "xJBX8B-bgIQ",
+      "video_url": "https://www.youtube.com/watch?v=xJBX8B-bgIQ",
+      "title": "CP and a Bit of CN Mainline Action Around Winnipeg - November 2026.",
+      "published_at": "2026-12-06T00:30:26Z",
+      "date": "2026-12-06",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CP 320",
+        "CN 8320",
+        "CP 8942",
+        "CP 118",
+        "CP 9363",
+        "CP 7551",
+        "CP 119",
+        "CP 7510",
+        "CP 7594",
+        "CP 7486",
+        "CP 100",
+        "CP 7533",
+        "CP 7475",
+        "CP 7589",
+        "CP 8154",
+        "CP 105",
+        "CP 9379",
+        "CN 2855",
+        "CN 3815",
+        "CN 3367",
+        "CN 2989",
+        "CN 3366"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 320",
+          "raw": "CP 320"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8320",
+          "raw": "CN 8320"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8942",
+          "raw": "CP 8942"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 118",
+          "raw": "CP 118"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 9363",
+          "raw": "CP 9363"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7551",
+          "raw": "CP 7551"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 119",
+          "raw": "CP 119"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7510",
+          "raw": "CP 7510"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7594",
+          "raw": "CP 7594"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7486",
+          "raw": "CP 7486"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 100",
+          "raw": "CP 100"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7533",
+          "raw": "CP 7533"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7475",
+          "raw": "CP 7475"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7589",
+          "raw": "CP 7589"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8154",
+          "raw": "CP 8154"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 105",
+          "raw": "CP 105"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 9379",
+          "raw": "CP 9379"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2855",
+          "raw": "CN 2855"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3815",
+          "raw": "CN 3815"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3367",
+          "raw": "CN 3367"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2989",
+          "raw": "CN 2989"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3366",
+          "raw": "CN 3366"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CP and a Bit of CN Mainline Action Around Winnipeg - November 2026.",
+      "description_chars": 1285,
+      "consist": null,
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
