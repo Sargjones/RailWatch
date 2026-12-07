@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:59:49.662335Z",
+  "generated_at": "2026-12-07T18:09:14.249550Z",
   "total": 65,
   "cross_observer": 4,
   "chase": 61,
@@ -992,7 +992,7 @@
       "consist_delta": null,
       "commodity": "hopper",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660056Z",
+      "correlated_at": "2026-12-07T18:09:14.247003Z",
       "confidence": "medium"
     },
     {
@@ -1037,7 +1037,7 @@
       "consist_delta": null,
       "commodity": "intermodal",
       "dg_likely": true,
-      "correlated_at": "2026-12-06T23:59:49.660174Z",
+      "correlated_at": "2026-12-07T18:09:14.247122Z",
       "confidence": "medium"
     },
     {
@@ -1087,7 +1087,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-06T23:59:49.660787Z",
+      "correlated_at": "2026-12-07T18:09:14.247572Z",
       "confidence": "medium"
     },
     {
@@ -1137,7 +1137,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-06T23:59:49.661053Z",
+      "correlated_at": "2026-12-07T18:09:14.247933Z",
       "confidence": "medium"
     },
     {
@@ -1187,188 +1187,58 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-06T23:59:49.660662Z",
+      "correlated_at": "2026-12-07T18:09:14.246690Z",
       "confidence": "low",
       "split_suspected": true
     },
     {
-      "symbol": "CN118",
+      "symbol": "CN368",
       "tier": "chase",
       "sighting_a": {
-        "location": "Brampton",
-        "date": "2026-09-18",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
+        "location": "Brockville",
+        "date": "2026-06-20",
+        "observed_at": "2026-06-20T09:19-04:00",
+        "time_precision": "observed",
+        "channel": "Brockville RailFan",
         "direction": "East",
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=Bq0VZotgbzs",
-        "title": "MONSTER ACTION! Railfanning at Lovekin, ON (SEP 18, 2026)"
+        "car_count": 64,
+        "origin": "Chicago Markham IL",
+        "destination": "Montreal Taschereau QC",
+        "video_url": "https://www.youtube.com/watch?v=3EGwjhtrzZA",
+        "title": "CN Train 276 Eastbound June 20, 2026"
       },
       "sighting_b": {
         "location": "Toronto",
-        "date": "2026-09-20",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=nCyQAo7GvLg",
-        "title": "CP 8832 + KCS 4162 lead CPKC 118 east"
-      },
-      "transit": {
-        "distance_km": 31.4,
-        "elapsed_hours": 15.84,
-        "avg_speed_kmh": 2.0,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "East",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660079Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN118",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "2026-10-16",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=KsyATgP1aa0",
-        "title": "CPKC 118 round the bend at Cascade st"
-      },
-      "sighting_b": {
-        "location": "Brampton",
-        "date": "2026-10-16",
-        "observed_at": "2026-10-16T6:34",
+        "date": "2026-06-20",
+        "observed_at": "2026-06-20T09:38-04:00",
         "time_precision": "observed",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=W3rVUHlozXE",
-        "title": "FALL COLOURS! Railfanning at Parry Sound, ON (OCT 16, 2026)"
+        "channel": "Brockville RailFan",
+        "direction": "East",
+        "car_count": 105,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC",
+        "video_url": "https://www.youtube.com/watch?v=PSD_3rDhhlU",
+        "title": "CN Train 368 Eastbound June 20, 2026"
       },
       "transit": {
-        "distance_km": 31.4,
-        "elapsed_hours": 22.5,
-        "avg_speed_kmh": 1.4,
+        "distance_km": 311.6,
+        "elapsed_hours": 0.32,
+        "avg_speed_kmh": 984.0,
         "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
+        "consist_profile": "Mixed manifest freight",
         "inferred_direction": "West",
         "direction_consistent": true,
         "time_note": null
       },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660092Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN119",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "2026-09-06",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=iB2yH3hQ1to",
-        "title": "CP 8801 + CP 8719 lead CPKC 119 north"
+      "consist_delta": {
+        "car_count_a": 64,
+        "car_count_b": 105,
+        "delta": 41,
+        "split_suspected": false
       },
-      "sighting_b": {
-        "location": "Brampton",
-        "date": "2026-09-06",
-        "observed_at": "2026-09-06T1:18",
-        "time_precision": "observed",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=EKKPu0dWZ9E",
-        "title": "THE NORTH! Railfanning at Parry Sound, ON (SEP 6, 2026)"
-      },
-      "transit": {
-        "distance_km": 31.4,
-        "elapsed_hours": 17.67,
-        "avg_speed_kmh": 1.8,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "West",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660136Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN119",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "2026-10-16",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=CLOG14xKXlM",
-        "title": "CPKC 119 thru the rocks at black rd"
-      },
-      "sighting_b": {
-        "location": "Brampton",
-        "date": "2026-10-16",
-        "observed_at": "2026-10-16T6:34",
-        "time_precision": "observed",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=W3rVUHlozXE",
-        "title": "FALL COLOURS! Railfanning at Parry Sound, ON (OCT 16, 2026)"
-      },
-      "transit": {
-        "distance_km": 31.4,
-        "elapsed_hours": 20.8,
-        "avg_speed_kmh": 1.5,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "West",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660147Z",
+      "commodity": "mixed",
+      "dg_likely": true,
+      "correlated_at": "2026-12-07T18:09:14.246715Z",
       "confidence": "low"
     },
     {
@@ -1413,7 +1283,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660330Z",
+      "correlated_at": "2026-12-07T18:09:14.246904Z",
       "confidence": "low"
     },
     {
@@ -1463,7 +1333,187 @@
       },
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660341Z",
+      "correlated_at": "2026-12-07T18:09:14.246922Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "CN118",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Brampton",
+        "date": "2026-09-18",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": "East",
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=Bq0VZotgbzs",
+        "title": "MONSTER ACTION! Railfanning at Lovekin, ON (SEP 18, 2026)"
+      },
+      "sighting_b": {
+        "location": "Toronto",
+        "date": "2026-09-20",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=nCyQAo7GvLg",
+        "title": "CP 8832 + KCS 4162 lead CPKC 118 east"
+      },
+      "transit": {
+        "distance_km": 31.4,
+        "elapsed_hours": 15.84,
+        "avg_speed_kmh": 2.0,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "East",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-07T18:09:14.247019Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "CN118",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "2026-10-16",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=KsyATgP1aa0",
+        "title": "CPKC 118 round the bend at Cascade st"
+      },
+      "sighting_b": {
+        "location": "Brampton",
+        "date": "2026-10-16",
+        "observed_at": "2026-10-16T6:34",
+        "time_precision": "observed",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=W3rVUHlozXE",
+        "title": "FALL COLOURS! Railfanning at Parry Sound, ON (OCT 16, 2026)"
+      },
+      "transit": {
+        "distance_km": 31.4,
+        "elapsed_hours": 22.5,
+        "avg_speed_kmh": 1.4,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "West",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-07T18:09:14.247029Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "CN119",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "2026-09-06",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=iB2yH3hQ1to",
+        "title": "CP 8801 + CP 8719 lead CPKC 119 north"
+      },
+      "sighting_b": {
+        "location": "Brampton",
+        "date": "2026-09-06",
+        "observed_at": "2026-09-06T1:18",
+        "time_precision": "observed",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=EKKPu0dWZ9E",
+        "title": "THE NORTH! Railfanning at Parry Sound, ON (SEP 6, 2026)"
+      },
+      "transit": {
+        "distance_km": 31.4,
+        "elapsed_hours": 17.67,
+        "avg_speed_kmh": 1.8,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "West",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-07T18:09:14.247080Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "CN119",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "2026-10-16",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=CLOG14xKXlM",
+        "title": "CPKC 119 thru the rocks at black rd"
+      },
+      "sighting_b": {
+        "location": "Brampton",
+        "date": "2026-10-16",
+        "observed_at": "2026-10-16T6:34",
+        "time_precision": "observed",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=W3rVUHlozXE",
+        "title": "FALL COLOURS! Railfanning at Parry Sound, ON (OCT 16, 2026)"
+      },
+      "transit": {
+        "distance_km": 31.4,
+        "elapsed_hours": 20.8,
+        "avg_speed_kmh": 1.5,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "West",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-07T18:09:14.247091Z",
       "confidence": "low"
     },
     {
@@ -1513,7 +1563,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660424Z",
+      "correlated_at": "2026-12-07T18:09:14.247231Z",
       "confidence": "low"
     },
     {
@@ -1563,7 +1613,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660431Z",
+      "correlated_at": "2026-12-07T18:09:14.247241Z",
       "confidence": "low"
     },
     {
@@ -1613,7 +1663,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660440Z",
+      "correlated_at": "2026-12-07T18:09:14.247251Z",
       "confidence": "low"
     },
     {
@@ -1663,7 +1713,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660448Z",
+      "correlated_at": "2026-12-07T18:09:14.247261Z",
       "confidence": "low"
     },
     {
@@ -1713,7 +1763,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660456Z",
+      "correlated_at": "2026-12-07T18:09:14.247271Z",
       "confidence": "low"
     },
     {
@@ -1763,7 +1813,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660465Z",
+      "correlated_at": "2026-12-07T18:09:14.247284Z",
       "confidence": "low"
     },
     {
@@ -1813,7 +1863,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660473Z",
+      "correlated_at": "2026-12-07T18:09:14.247294Z",
       "confidence": "low"
     },
     {
@@ -1863,7 +1913,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660483Z",
+      "correlated_at": "2026-12-07T18:09:14.247309Z",
       "confidence": "low"
     },
     {
@@ -1908,7 +1958,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660533Z",
+      "correlated_at": "2026-12-07T18:09:14.247360Z",
       "confidence": "low"
     },
     {
@@ -1953,7 +2003,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660543Z",
+      "correlated_at": "2026-12-07T18:09:14.247372Z",
       "confidence": "low"
     },
     {
@@ -1998,7 +2048,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660549Z",
+      "correlated_at": "2026-12-07T18:09:14.247383Z",
       "confidence": "low"
     },
     {
@@ -2043,7 +2093,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660556Z",
+      "correlated_at": "2026-12-07T18:09:14.247407Z",
       "confidence": "low"
     },
     {
@@ -2088,57 +2138,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660574Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN368",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Brockville",
-        "date": "2026-06-20",
-        "observed_at": "2026-06-20T09:19-04:00",
-        "time_precision": "observed",
-        "channel": "Brockville RailFan",
-        "direction": "East",
-        "car_count": 64,
-        "origin": "Chicago Markham IL",
-        "destination": "Montreal Taschereau QC",
-        "video_url": "https://www.youtube.com/watch?v=3EGwjhtrzZA",
-        "title": "CN Train 276 Eastbound June 20, 2026"
-      },
-      "sighting_b": {
-        "location": "Toronto",
-        "date": "2026-06-20",
-        "observed_at": "2026-06-20T09:38-04:00",
-        "time_precision": "observed",
-        "channel": "Brockville RailFan",
-        "direction": "East",
-        "car_count": 105,
-        "origin": "Toronto MacMillan ON",
-        "destination": "Garneau QC",
-        "video_url": "https://www.youtube.com/watch?v=PSD_3rDhhlU",
-        "title": "CN Train 368 Eastbound June 20, 2026"
-      },
-      "transit": {
-        "distance_km": 311.6,
-        "elapsed_hours": 0.32,
-        "avg_speed_kmh": 984.0,
-        "speed_plausible": false,
-        "consist_profile": "Mixed manifest freight",
-        "inferred_direction": "West",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": {
-        "car_count_a": 64,
-        "car_count_b": 105,
-        "delta": 41,
-        "split_suspected": false
-      },
-      "commodity": "mixed",
-      "dg_likely": true,
-      "correlated_at": "2026-12-06T23:59:49.660672Z",
+      "correlated_at": "2026-12-07T18:09:14.247435Z",
       "confidence": "low"
     },
     {
@@ -2183,7 +2183,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660762Z",
+      "correlated_at": "2026-12-07T18:09:14.247540Z",
       "confidence": "low"
     },
     {
@@ -2228,7 +2228,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660826Z",
+      "correlated_at": "2026-12-07T18:09:14.247627Z",
       "confidence": "medium"
     },
     {
@@ -2273,7 +2273,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660836Z",
+      "correlated_at": "2026-12-07T18:09:14.247638Z",
       "confidence": "medium"
     },
     {
@@ -2318,7 +2318,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660844Z",
+      "correlated_at": "2026-12-07T18:09:14.247649Z",
       "confidence": "low"
     },
     {
@@ -2363,7 +2363,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660850Z",
+      "correlated_at": "2026-12-07T18:09:14.247657Z",
       "confidence": "low"
     },
     {
@@ -2408,7 +2408,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660888Z",
+      "correlated_at": "2026-12-07T18:09:14.247708Z",
       "confidence": "low"
     },
     {
@@ -2453,7 +2453,7 @@
       "consist_delta": null,
       "commodity": "auto_rack",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660896Z",
+      "correlated_at": "2026-12-07T18:09:14.247723Z",
       "confidence": "low"
     },
     {
@@ -2498,7 +2498,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660919Z",
+      "correlated_at": "2026-12-07T18:09:14.247752Z",
       "confidence": "low"
     },
     {
@@ -2548,7 +2548,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660954Z",
+      "correlated_at": "2026-12-07T18:09:14.247798Z",
       "confidence": "low"
     },
     {
@@ -2593,7 +2593,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660987Z",
+      "correlated_at": "2026-12-07T18:09:14.247840Z",
       "confidence": "low"
     },
     {
@@ -2638,7 +2638,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.660999Z",
+      "correlated_at": "2026-12-07T18:09:14.247860Z",
       "confidence": "low"
     },
     {
@@ -2683,7 +2683,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661013Z",
+      "correlated_at": "2026-12-07T18:09:14.247881Z",
       "confidence": "low"
     },
     {
@@ -2728,7 +2728,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661027Z",
+      "correlated_at": "2026-12-07T18:09:14.247898Z",
       "confidence": "low"
     },
     {
@@ -2773,7 +2773,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661113Z",
+      "correlated_at": "2026-12-07T18:09:14.248013Z",
       "confidence": "low"
     },
     {
@@ -2818,7 +2818,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661124Z",
+      "correlated_at": "2026-12-07T18:09:14.248026Z",
       "confidence": "low"
     },
     {
@@ -2863,7 +2863,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661208Z",
+      "correlated_at": "2026-12-07T18:09:14.248140Z",
       "confidence": "low"
     },
     {
@@ -2908,7 +2908,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661216Z",
+      "correlated_at": "2026-12-07T18:09:14.248150Z",
       "confidence": "low"
     },
     {
@@ -2953,7 +2953,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661222Z",
+      "correlated_at": "2026-12-07T18:09:14.248159Z",
       "confidence": "low"
     },
     {
@@ -2998,7 +2998,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661261Z",
+      "correlated_at": "2026-12-07T18:09:14.248215Z",
       "confidence": "low"
     },
     {
@@ -3043,7 +3043,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661273Z",
+      "correlated_at": "2026-12-07T18:09:14.248233Z",
       "confidence": "low"
     },
     {
@@ -3088,7 +3088,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661283Z",
+      "correlated_at": "2026-12-07T18:09:14.248250Z",
       "confidence": "low"
     },
     {
@@ -3133,7 +3133,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661294Z",
+      "correlated_at": "2026-12-07T18:09:14.248265Z",
       "confidence": "low"
     },
     {
@@ -3178,7 +3178,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661307Z",
+      "correlated_at": "2026-12-07T18:09:14.248283Z",
       "confidence": "low"
     },
     {
@@ -3223,7 +3223,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661322Z",
+      "correlated_at": "2026-12-07T18:09:14.248304Z",
       "confidence": "low"
     },
     {
@@ -3268,7 +3268,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661343Z",
+      "correlated_at": "2026-12-07T18:09:14.248332Z",
       "confidence": "low"
     },
     {
@@ -3313,7 +3313,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661375Z",
+      "correlated_at": "2026-12-07T18:09:14.248973Z",
       "confidence": "low"
     },
     {
@@ -3358,7 +3358,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661391Z",
+      "correlated_at": "2026-12-07T18:09:14.248997Z",
       "confidence": "low"
     },
     {
@@ -3403,7 +3403,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661398Z",
+      "correlated_at": "2026-12-07T18:09:14.249009Z",
       "confidence": "medium"
     },
     {
@@ -3448,7 +3448,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661427Z",
+      "correlated_at": "2026-12-07T18:09:14.249047Z",
       "confidence": "low"
     },
     {
@@ -3493,7 +3493,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661436Z",
+      "correlated_at": "2026-12-07T18:09:14.249061Z",
       "confidence": "low"
     },
     {
@@ -3538,7 +3538,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.661446Z",
+      "correlated_at": "2026-12-07T18:09:14.249073Z",
       "confidence": "low"
     },
     {
@@ -3583,7 +3583,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662009Z",
+      "correlated_at": "2026-12-07T18:09:14.249085Z",
       "confidence": "low"
     },
     {
@@ -3628,7 +3628,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662023Z",
+      "correlated_at": "2026-12-07T18:09:14.249098Z",
       "confidence": "low"
     },
     {
@@ -3673,7 +3673,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662036Z",
+      "correlated_at": "2026-12-07T18:09:14.249110Z",
       "confidence": "low"
     },
     {
@@ -3718,7 +3718,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662045Z",
+      "correlated_at": "2026-12-07T18:09:14.249123Z",
       "confidence": "low"
     },
     {
@@ -3763,7 +3763,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662081Z",
+      "correlated_at": "2026-12-07T18:09:14.249192Z",
       "confidence": "low"
     },
     {
@@ -3808,7 +3808,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662207Z",
+      "correlated_at": "2026-12-07T18:09:14.249367Z",
       "confidence": "low"
     },
     {
@@ -3853,7 +3853,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662215Z",
+      "correlated_at": "2026-12-07T18:09:14.249381Z",
       "confidence": "low"
     },
     {
@@ -3898,7 +3898,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662225Z",
+      "correlated_at": "2026-12-07T18:09:14.249410Z",
       "confidence": "low"
     },
     {
@@ -3943,7 +3943,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-06T23:59:49.662234Z",
+      "correlated_at": "2026-12-07T18:09:14.249425Z",
       "confidence": "low"
     }
   ]
