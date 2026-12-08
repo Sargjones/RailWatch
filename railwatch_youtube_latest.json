@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T06:00:59.461088Z",
+  "generated_at": "2026-12-08T17:31:42.234998Z",
   "dedup_registry": {
-    "total": 1363,
+    "total": 1367,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 176,
-      "Southern Ontario Railfan": 77,
+      "Southern Ontario Railfan": 78,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 453,
+      "Brockville RailFan": 456,
       "MJM Productions": 425,
       "Central Canada Railfan": 28,
       "Winnipeg Railman": 3,
@@ -18,8 +18,8 @@
       "Ontario Northland Railfan": 5
     },
     "by_confidence": {
-      "high": 315,
-      "medium": 948,
+      "high": 316,
+      "medium": 951,
       "low": 100,
       "meta": 0
     }
@@ -39,8 +39,13 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 3
+      "videos": 1,
+      "skipped": 3,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Trackside Tristan",
@@ -64,10 +69,10 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 2,
-      "skipped": 10,
+      "videos": 3,
+      "skipped": 12,
       "high": 1,
-      "medium": 1,
+      "medium": 2,
       "low_meta": 0,
       "dg_likely": 1,
       "defaulted": 0
@@ -113,11 +118,203 @@
       "skipped": 1
     }
   ],
-  "total": 1363,
-  "new_this_run": 2,
-  "high_confidence": 315,
-  "dg_likely": 233,
+  "total": 1367,
+  "new_this_run": 4,
+  "high_confidence": 316,
+  "dg_likely": 234,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "L8OoC3Olfq8",
+      "video_url": "https://www.youtube.com/watch?v=L8OoC3Olfq8",
+      "title": "CN Train & VIA Rail Train In Newcastle ",
+      "published_at": "2026-12-08T17:05:20Z",
+      "date": "2026-12-08",
+      "location": "CN Dundas Sub",
+      "subdivision": "CN Dundas Sub",
+      "lat": 43.1,
+      "lon": -80.5,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CN Train & VIA Rail Train In Newcastle ",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "Yk2C8OGste4",
+      "video_url": "https://www.youtube.com/watch?v=Yk2C8OGste4",
+      "title": "VIA Train 61 Westbound December 8, 2026",
+      "published_at": "2026-12-08T14:43:44Z",
+      "date": "2026-12-08",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound December 8, 2026",
+      "description_chars": 221,
+      "consist": {
+        "speed_kmh": 80,
+        "speed_raw": "50 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:54",
+        "observed_tz": "EST",
+        "temperature_c": 1,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-08T08:54-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "o7PSRYSHBK4",
+      "video_url": "https://www.youtube.com/watch?v=o7PSRYSHBK4",
+      "title": "VIA Train 67 Westbound December 7, 2026",
+      "published_at": "2026-12-08T14:39:25Z",
+      "date": "2026-12-07",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 67",
+          "raw": "VIA Train 67"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 67 Westbound December 7, 2026",
+      "description_chars": 179,
+      "consist": {
+        "coaches": [
+          "Speed: 71 mph at detector 124"
+        ],
+        "car_count": 1,
+        "consist_type": "passenger",
+        "speed_kmh": 114,
+        "speed_raw": "71 mph",
+        "detector_milepost": 124,
+        "observed_time": "15:27",
+        "observed_tz": "EST",
+        "temperature_c": 4,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-07T15:27-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "Jo-kYMrGqQ8",
+      "video_url": "https://www.youtube.com/watch?v=Jo-kYMrGqQ8",
+      "title": "CN Train 532 Westbound December 7, 2026",
+      "published_at": "2026-12-08T14:33:57Z",
+      "date": "2026-12-07",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 4909",
+        "CN 4768",
+        "CN 4960"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 532",
+          "raw": "CN Train 532"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4909",
+          "raw": "CN 4909"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4768",
+          "raw": "CN 4768"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4960",
+          "raw": "CN 4960"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 532 Westbound December 7, 2026",
+      "description_chars": 226,
+      "consist": {
+        "engines": [
+          "CN 4909",
+          "CN 4768",
+          "CN 4960"
+        ],
+        "car_count": 10,
+        "consist_type": "freight",
+        "speed_kmh": 74,
+        "speed_raw": "46 mph",
+        "detector_milepost": 124,
+        "observed_time": "15:11",
+        "observed_tz": "EST",
+        "temperature_c": 4,
+        "origin": "Various customers east of Brockville ON",
+        "destination": "Brockville ON"
+      },
+      "observed_at": "2026-12-07T15:11-05:00",
+      "origin": "Various customers east of Brockville ON",
+      "destination": "Brockville ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
