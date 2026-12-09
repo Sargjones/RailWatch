@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T17:31:42.234998Z",
+  "generated_at": "2026-12-09T03:28:59.960628Z",
   "dedup_registry": {
-    "total": 1367,
+    "total": 1369,
     "by_channel": {
       "Trackside Ontario": 96,
-      "Trackside Tyson": 176,
+      "Trackside Tyson": 177,
       "Southern Ontario Railfan": 78,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 456,
-      "MJM Productions": 425,
+      "MJM Productions": 426,
       "Central Canada Railfan": 28,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -19,33 +19,33 @@
     },
     "by_confidence": {
       "high": 316,
-      "medium": 951,
+      "medium": 953,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-01T00:00:00Z",
+  "since": "2026-12-02T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
       "videos": 0,
-      "skipped": 1
+      "skipped": 0
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 5
-    },
-    {
-      "channel": "Southern Ontario Railfan",
       "videos": 1,
-      "skipped": 3,
+      "skipped": 5,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 0
+    },
+    {
+      "channel": "Southern Ontario Railfan",
+      "videos": 0,
+      "skipped": 3
     },
     {
       "channel": "Trackside Tristan",
@@ -69,13 +69,8 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 3,
-      "skipped": 12,
-      "high": 1,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 1,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 13
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -89,8 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 10
+      "videos": 1,
+      "skipped": 8,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +118,77 @@
       "skipped": 1
     }
   ],
-  "total": 1367,
-  "new_this_run": 4,
+  "total": 1369,
+  "new_this_run": 2,
   "high_confidence": 316,
   "dg_likely": 234,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "out-of-province",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "ePXiQW7wT7I",
+      "video_url": "https://www.youtube.com/watch?v=ePXiQW7wT7I",
+      "title": "CPKC FREIGHT THRU BEAUTIFUL FALL SCENERY #yohtubeshorts",
+      "published_at": "2026-12-08T23:00:28Z",
+      "date": "2026-12-08",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "intermodal",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CPKC FREIGHT THRU BEAUTIFUL FALL SCENERY #yohtubeshorts",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "dSleYfJRkWE",
+      "video_url": "https://www.youtube.com/watch?v=dSleYfJRkWE",
+      "title": "CP 8847 non-CPKC unit leads CPKC 114",
+      "published_at": "2026-12-08T21:45:02Z",
+      "date": "2026-12-08",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8847",
+        "CPKC 114"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8847",
+          "raw": "CP 8847"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 114",
+          "raw": "CPKC 114"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8847 non-CPKC unit leads CPKC 114",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
