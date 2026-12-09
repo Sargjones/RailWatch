@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T03:28:59.960628Z",
+  "generated_at": "2026-12-09T19:50:09.686559Z",
   "dedup_registry": {
-    "total": 1369,
+    "total": 1376,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 177,
@@ -9,8 +9,8 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 456,
-      "MJM Productions": 426,
+      "Brockville RailFan": 462,
+      "MJM Productions": 427,
       "Central Canada Railfan": 28,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -18,8 +18,8 @@
       "Ontario Northland Railfan": 5
     },
     "by_confidence": {
-      "high": 316,
-      "medium": 953,
+      "high": 320,
+      "medium": 956,
       "low": 100,
       "meta": 0
     }
@@ -34,13 +34,8 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 1,
-      "skipped": 5,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 6
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -69,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 13
+      "videos": 6,
+      "skipped": 13,
+      "high": 4,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 4,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -85,7 +85,7 @@
     {
       "channel": "MJM Productions",
       "videos": 1,
-      "skipped": 8,
+      "skipped": 9,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
@@ -118,11 +118,431 @@
       "skipped": 1
     }
   ],
-  "total": 1369,
-  "new_this_run": 2,
-  "high_confidence": 316,
-  "dg_likely": 234,
+  "total": 1376,
+  "new_this_run": 7,
+  "high_confidence": 320,
+  "dg_likely": 238,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "BppMOeEnCZc",
+      "video_url": "https://www.youtube.com/watch?v=BppMOeEnCZc",
+      "title": "CP 7013 heritage SD70ACU over the trestle",
+      "published_at": "2026-12-09T17:33:41Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 7013"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 7013",
+          "raw": "CP 7013"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 7013 heritage SD70ACU over the trestle",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "lhaDCq-h9xw",
+      "video_url": "https://www.youtube.com/watch?v=lhaDCq-h9xw",
+      "title": "VIA Train 61 Westbound December 9, 2026",
+      "published_at": "2026-12-09T15:37:53Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound December 9, 2026",
+      "description_chars": 221,
+      "consist": {
+        "speed_kmh": 97,
+        "speed_raw": "60 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:44",
+        "observed_tz": "EST",
+        "temperature_c": 2,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-09T08:44-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "jX3S_HovI6g",
+      "video_url": "https://www.youtube.com/watch?v=jX3S_HovI6g",
+      "title": "CN Train 368 Eastbound December 9, 2026",
+      "published_at": "2026-12-09T15:31:37Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3963",
+        "CN 3000"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3963",
+          "raw": "CN 3963"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3000",
+          "raw": "CN 3000"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Eastbound December 9, 2026",
+      "description_chars": 199,
+      "consist": {
+        "engines": [
+          "CN 3963"
+        ],
+        "dpu": [
+          "CN 3000"
+        ],
+        "car_count": 137,
+        "consist_type": "freight",
+        "speed_kmh": 32,
+        "speed_raw": "20 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:39",
+        "observed_tz": "EST",
+        "temperature_c": 2,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC"
+      },
+      "observed_at": "2026-12-09T08:39-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Garneau QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "AIwDAkFHOqw",
+      "video_url": "https://www.youtube.com/watch?v=AIwDAkFHOqw",
+      "title": "CN Train 368 Lifting December 9, 2026",
+      "published_at": "2026-12-09T15:14:02Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3963",
+        "CN 3000"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3963",
+          "raw": "CN 3963"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3000",
+          "raw": "CN 3000"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Lifting December 9, 2026",
+      "description_chars": 244,
+      "consist": {
+        "engines": [
+          "CN 3963"
+        ],
+        "dpu": [
+          "CN 3000"
+        ],
+        "car_count": 133,
+        "car_count_note": "on arrival, 4 to lift",
+        "consist_type": "freight",
+        "speed_kmh": 50,
+        "speed_raw": "31 mph",
+        "detector_milepost": 137,
+        "observed_time": "08:26",
+        "observed_tz": "EST",
+        "temperature_c": 2,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC"
+      },
+      "observed_at": "2026-12-09T08:26-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Garneau QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "XdHW073I77o",
+      "video_url": "https://www.youtube.com/watch?v=XdHW073I77o",
+      "title": "CN Train 121 Westbound December 9, 2026",
+      "published_at": "2026-12-09T15:06:36Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3379",
+        "CN 2300",
+        "CN 3899"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 121",
+          "raw": "CN Train 121"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3379",
+          "raw": "CN 3379"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2300",
+          "raw": "CN 2300"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3899",
+          "raw": "CN 3899"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 121 Westbound December 9, 2026",
+      "description_chars": 296,
+      "consist": {
+        "engines": [
+          "CN 3379",
+          "CN 2300"
+        ],
+        "dpu": [
+          "CN 3899"
+        ],
+        "car_count": 1,
+        "car_count_note": "safety inspection car (412287) + 220 (wells)",
+        "consist_type": "freight",
+        "speed_kmh": 60,
+        "speed_raw": "37 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:56",
+        "observed_tz": "EST",
+        "temperature_c": 2,
+        "origin": "Halifax Pace NS",
+        "destination": "Toronto BIT ON"
+      },
+      "observed_at": "2026-12-09T07:56-05:00",
+      "origin": "Halifax Pace NS",
+      "destination": "Toronto BIT ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "OqZoBW-bYo0",
+      "video_url": "https://www.youtube.com/watch?v=OqZoBW-bYo0",
+      "title": "CN Train 322 Eastbound December 9, 2026",
+      "published_at": "2026-12-09T14:48:14Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3822",
+        "CN 2975"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 322",
+          "raw": "CN Train 322"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3822",
+          "raw": "CN 3822"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2975",
+          "raw": "CN 2975"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 322 Eastbound December 9, 2026",
+      "description_chars": 201,
+      "consist": {
+        "engines": [
+          "CN 3822"
+        ],
+        "dpu": [
+          "CN 2975"
+        ],
+        "car_count": 128,
+        "consist_type": "freight",
+        "observed_time": "07:50",
+        "observed_tz": "EST",
+        "temperature_c": 2,
+        "origin": "Toronto MacMillan ON",
+        "destination": "St",
+        "consist_anomaly": "Lambert QC"
+      },
+      "observed_at": "2026-12-09T07:50-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "St",
+      "consist_anomaly": "Lambert QC",
+      "anomaly_flag": true,
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "XINeegKdk9A",
+      "video_url": "https://www.youtube.com/watch?v=XINeegKdk9A",
+      "title": "CN Train 713 Westbound Meets CN Train 322 Setting Off December 9, 2026",
+      "published_at": "2026-12-09T14:32:18Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3857",
+        "CN 3224",
+        "CN 3822",
+        "CN 2975"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 713",
+          "raw": "CN Train 713"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 322",
+          "raw": "CN Train 322"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3857",
+          "raw": "CN 3857"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3224",
+          "raw": "CN 3224"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3822",
+          "raw": "CN 3822"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2975",
+          "raw": "CN 2975"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN Train 713 Westbound Meets CN Train 322 Setting Off December 9, 2026",
+      "description_chars": 353,
+      "consist": {
+        "observed_time": "07:19",
+        "observed_tz": "EST",
+        "temperature_c": 2
+      },
+      "observed_at": "2026-12-09T07:19-05:00",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "out-of-province",
