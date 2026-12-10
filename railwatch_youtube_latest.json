@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T19:50:09.686559Z",
+  "generated_at": "2026-12-10T07:26:42.157500Z",
   "dedup_registry": {
-    "total": 1376,
+    "total": 1377,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 177,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 462,
-      "MJM Productions": 427,
+      "MJM Productions": 428,
       "Central Canada Railfan": 28,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -19,13 +19,13 @@
     },
     "by_confidence": {
       "high": 320,
-      "medium": 956,
+      "medium": 957,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-02T00:00:00Z",
+  "since": "2026-12-03T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -64,13 +64,8 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 6,
-      "skipped": 13,
-      "high": 4,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 4,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 18
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -85,12 +80,12 @@
     {
       "channel": "MJM Productions",
       "videos": 1,
-      "skipped": 9,
+      "skipped": 8,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 0
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +113,74 @@
       "skipped": 1
     }
   ],
-  "total": 1376,
-  "new_this_run": 7,
+  "total": 1377,
+  "new_this_run": 1,
   "high_confidence": 320,
   "dg_likely": 238,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "UaEz3IRv4d4",
+      "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+      "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+      "published_at": "2026-12-09T19:58:03Z",
+      "date": "2026-12-09",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 7013",
+        "CPKC 135",
+        "CP 8847",
+        "CP 3087",
+        "CP 6259"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 7013",
+          "raw": "CP 7013"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 135",
+          "raw": "CPKC 135"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8847",
+          "raw": "CP 8847"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 3087",
+          "raw": "CP 3087"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 6259",
+          "raw": "CP 6259"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+      "description_chars": 507,
+      "consist": {
+        "observed_time": "11:35",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-09T11:35",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",

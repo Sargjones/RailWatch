@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:50:09.844191Z",
-  "total_units": 680,
+  "generated_at": "2026-12-10T07:26:42.285877Z",
+  "total_units": 682,
   "min_sightings": 2,
   "by_road": {
-    "CN": 535,
+    "CN": 536,
     "VIA": 11,
-    "CP": 131,
+    "CP": 132,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -13096,6 +13096,81 @@
     },
     {
       "road": "CN",
+      "number": "7013",
+      "display": "CN 7013",
+      "sighting_count": 4,
+      "first_seen": "2026-08-24",
+      "last_seen": "2026-12-09",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "CN 240",
+        "CN 134"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+          "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=BppMOeEnCZc",
+          "title": "CP 7013 heritage SD70ACU over the trestle",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-10-20",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 240",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=NpjUt0JKwCM",
+          "title": "Cool Action on CP Lines Around Winnipeg - Early to Mid Octob",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-08-24",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 134",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=jfyUdiX5Twg",
+          "title": "CP 7013 heritage unit leads CPKC 134 east",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "7474",
       "display": "CN 7474",
       "sighting_count": 4,
@@ -18550,67 +18625,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=zhQa00rYM4A",
           "title": "RARE SD40-2 DUO! CP 5766 at Vaughan, ON (MAY 26, 2026)",
-          "source": "symbol_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "7013",
-      "display": "CN 7013",
-      "sighting_count": 3,
-      "first_seen": "2026-08-24",
-      "last_seen": "2026-12-09",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "CN 240",
-        "CN 134"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-09",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=BppMOeEnCZc",
-          "title": "CP 7013 heritage SD70ACU over the trestle",
-          "source": "symbol_extraction"
-        },
-        {
-          "date": "2026-10-20",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Central Canada Railfan",
-          "train_symbol": "CN 240",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=NpjUt0JKwCM",
-          "title": "Cool Action on CP Lines Around Winnipeg - Early to Mid Octob",
-          "source": "symbol_extraction"
-        },
-        {
-          "date": "2026-08-24",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 134",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=jfyUdiX5Twg",
-          "title": "CP 7013 heritage unit leads CPKC 134 east",
           "source": "symbol_extraction"
         }
       ]
@@ -32131,6 +32145,54 @@
     },
     {
       "road": "CN",
+      "number": "8847",
+      "display": "CN 8847",
+      "sighting_count": 2,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "CN 114"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+          "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-12-08",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 114",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=dSleYfJRkWE",
+          "title": "CP 8847 non-CPKC unit leads CPKC 114",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "8850",
       "display": "CN 8850",
       "sighting_count": 2,
@@ -34712,6 +34774,81 @@
     },
     {
       "road": "CP",
+      "number": "7013",
+      "display": "CP 7013",
+      "sighting_count": 4,
+      "first_seen": "2026-08-24",
+      "last_seen": "2026-12-09",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "CN 240",
+        "CN 134"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+          "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=BppMOeEnCZc",
+          "title": "CP 7013 heritage SD70ACU over the trestle",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-20",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 240",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=NpjUt0JKwCM",
+          "title": "Cool Action on CP Lines Around Winnipeg - Early to Mid Octob",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-24",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 134",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=jfyUdiX5Twg",
+          "title": "CP 7013 heritage unit leads CPKC 134 east",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "7040",
       "display": "CP 7040",
       "sighting_count": 4,
@@ -35534,6 +35671,66 @@
     },
     {
       "road": "CP",
+      "number": "3087",
+      "display": "CP 3087",
+      "sighting_count": 3,
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-09",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+          "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=6LdQtj3reHI",
+          "title": "CP 3087 south heads under the bridge",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=ZNqA4RWmiog",
+          "title": "CP 6259 + CP 3087 lead CPKC 2-H17",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "4427",
       "display": "CP 4427",
       "sighting_count": 3,
@@ -35653,18 +35850,17 @@
     },
     {
       "road": "CP",
-      "number": "7013",
-      "display": "CP 7013",
+      "number": "6259",
+      "display": "CP 6259",
       "sighting_count": 3,
-      "first_seen": "2026-08-24",
+      "first_seen": "2026-11-13",
       "last_seen": "2026-12-09",
       "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
       ],
       "trains_led": [
-        "CN 240",
-        "CN 134"
+        "CN 135"
       ],
       "dpu_confirmed": false,
       "roles_seen": [
@@ -35674,40 +35870,40 @@
         {
           "date": "2026-12-09",
           "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+          "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=pvhptlrObqs",
+          "title": "Chasing CPKC H17 north & south on the mactier sub (NOV 13, 2",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-13",
+          "location": "Toronto",
           "subdivision": "CN Kingston Sub",
           "channel": "MJM Productions",
           "train_symbol": null,
           "direction": null,
           "role": "unknown",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=BppMOeEnCZc",
-          "title": "CP 7013 heritage SD70ACU over the trestle",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-20",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Central Canada Railfan",
-          "train_symbol": "CN 240",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=NpjUt0JKwCM",
-          "title": "Cool Action on CP Lines Around Winnipeg - Early to Mid Octob",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-08-24",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 134",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=jfyUdiX5Twg",
-          "title": "CP 7013 heritage unit leads CPKC 134 east",
+          "video_url": "https://www.youtube.com/watch?v=ZNqA4RWmiog",
+          "title": "CP 6259 + CP 3087 lead CPKC 2-H17",
           "source": "text_extraction"
         }
       ]
@@ -37230,50 +37426,6 @@
     },
     {
       "road": "CP",
-      "number": "3087",
-      "display": "CP 3087",
-      "sighting_count": 2,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=6LdQtj3reHI",
-          "title": "CP 3087 south heads under the bridge",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=ZNqA4RWmiog",
-          "title": "CP 6259 + CP 3087 lead CPKC 2-H17",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
       "number": "3092",
       "display": "CP 3092",
       "sighting_count": 2,
@@ -37723,51 +37875,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=kkTqfpP9HCc",
           "title": "CP 6256 leads CPKC H78 past Drumbo",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
-      "number": "6259",
-      "display": "CP 6259",
-      "sighting_count": 2,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "corridors": [
-        "CN Kingston/Oakville Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=pvhptlrObqs",
-          "title": "Chasing CPKC H17 north & south on the mactier sub (NOV 13, 2",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=ZNqA4RWmiog",
-          "title": "CP 6259 + CP 3087 lead CPKC 2-H17",
           "source": "text_extraction"
         }
       ]
@@ -40127,6 +40234,54 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=lUG6_hLFOss",
           "title": "CP 8832 solo leads CPKC 119 thru Palgrave",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "8847",
+      "display": "CP 8847",
+      "sighting_count": 2,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "CN 114"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UaEz3IRv4d4",
+          "title": "HERITAGE! CP 7013 at Cambridge, ON (DEC 9, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-08",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 114",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=dSleYfJRkWE",
+          "title": "CP 8847 non-CPKC unit leads CPKC 114",
           "source": "text_extraction"
         }
       ]
