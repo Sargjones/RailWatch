@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T07:26:42.157500Z",
+  "generated_at": "2026-12-10T21:48:08.266117Z",
   "dedup_registry": {
-    "total": 1377,
+    "total": 1382,
     "by_channel": {
       "Trackside Ontario": 96,
       "Trackside Tyson": 177,
@@ -9,17 +9,17 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 462,
-      "MJM Productions": 428,
+      "Brockville RailFan": 465,
+      "MJM Productions": 429,
       "Central Canada Railfan": 28,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
       "The Cando Railfan": 6,
-      "Ontario Northland Railfan": 5
+      "Ontario Northland Railfan": 6
     },
     "by_confidence": {
-      "high": 320,
-      "medium": 957,
+      "high": 322,
+      "medium": 960,
       "low": 100,
       "meta": 0
     }
@@ -64,13 +64,23 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 18
+      "videos": 3,
+      "skipped": 18,
+      "high": 2,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 2,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
-      "videos": 0,
-      "skipped": 1
+      "videos": 1,
+      "skipped": 1,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "PTBO Railfanning",
@@ -80,12 +90,12 @@
     {
       "channel": "MJM Productions",
       "videos": 1,
-      "skipped": 8,
+      "skipped": 9,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 0
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -113,11 +123,262 @@
       "skipped": 1
     }
   ],
-  "total": 1377,
-  "new_this_run": 1,
-  "high_confidence": 320,
-  "dg_likely": 238,
+  "total": 1382,
+  "new_this_run": 5,
+  "high_confidence": 322,
+  "dg_likely": 240,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "sGqazOLxxNQ",
+      "video_url": "https://www.youtube.com/watch?v=sGqazOLxxNQ",
+      "title": "CN 2817 leads CN Q101 past Rathburn",
+      "published_at": "2026-12-10T19:21:16Z",
+      "date": "2026-12-10",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 2817"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 2817",
+          "raw": "CN 2817"
+        },
+        {
+          "road": "CN",
+          "symbol": "Q101",
+          "raw": "Q101"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN 2817 leads CN Q101 past Rathburn",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "84yosK0gEuE",
+      "video_url": "https://www.youtube.com/watch?v=84yosK0gEuE",
+      "title": "CN Train 371 Chased by VIA Train 61 Westbound December 10, 2026",
+      "published_at": "2026-12-10T14:29:09Z",
+      "date": "2026-12-10",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 8315",
+        "CN 3823"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 371",
+          "raw": "CN Train 371"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8315",
+          "raw": "CN 8315"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3823",
+          "raw": "CN 3823"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN Train 371 Chased by VIA Train 61 Westbound December 10, 2026",
+      "description_chars": 311,
+      "consist": {
+        "observed_time": "08:45",
+        "observed_tz": "EST",
+        "temperature_c": -1
+      },
+      "observed_at": "2026-12-10T08:45-05:00",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "zvymUnq5INY",
+      "video_url": "https://www.youtube.com/watch?v=zvymUnq5INY",
+      "title": "CN Train 875 Westbound December 10, 2026",
+      "published_at": "2026-12-10T14:22:11Z",
+      "date": "2026-12-10",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3225",
+        "CN 3094"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 875",
+          "raw": "CN Train 875"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3225",
+          "raw": "CN 3225"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3094",
+          "raw": "CN 3094"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 875 Westbound December 10, 2026",
+      "description_chars": 268,
+      "consist": {
+        "engines": [
+          "CN 3225",
+          "CN 3094"
+        ],
+        "car_count": 86,
+        "consist_type": "freight",
+        "speed_kmh": 63,
+        "speed_raw": "39 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:52",
+        "observed_tz": "EST",
+        "temperature_c": -2,
+        "origin": "Quebec City Limoilou QC",
+        "destination": "Saskatoon SK (Destinations may vary)"
+      },
+      "observed_at": "2026-12-10T07:52-05:00",
+      "origin": "Quebec City Limoilou QC",
+      "destination": "Saskatoon SK (Destinations may vary)",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "Q6h2vBTWtVU",
+      "video_url": "https://www.youtube.com/watch?v=Q6h2vBTWtVU",
+      "title": "CN Train 731 Westbound December 10, 2026",
+      "published_at": "2026-12-10T14:17:46Z",
+      "date": "2026-12-10",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3020",
+        "CN 3272"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 731",
+          "raw": "CN Train 731"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3020",
+          "raw": "CN 3020"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3272",
+          "raw": "CN 3272"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 731 Westbound December 10, 2026",
+      "description_chars": 189,
+      "consist": {
+        "engines": [
+          "CN 3020"
+        ],
+        "dpu": [
+          "CN 3272"
+        ],
+        "car_count": 201,
+        "consist_type": "freight",
+        "speed_kmh": 66,
+        "speed_raw": "41 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:34",
+        "observed_tz": "EST",
+        "temperature_c": -2,
+        "origin": "St. John NB",
+        "destination": "Yarbo SK"
+      },
+      "observed_at": "2026-12-10T07:34-05:00",
+      "origin": "St. John NB",
+      "destination": "Yarbo SK",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Ontario Northland Railfan",
+      "channel_id": "UC6X-uZ6i0sXin0PRKUCYkpw",
+      "video_id": "hLqk3v_CVN4",
+      "video_url": "https://www.youtube.com/watch?v=hLqk3v_CVN4",
+      "title": "Ontario Northland 1806 at Devils Punchbowl",
+      "published_at": "2026-12-10T11:30:29Z",
+      "date": "2026-12-10",
+      "location": "Kirkland Lake",
+      "subdivision": "Ontario Northland Railway",
+      "lat": 48.15,
+      "lon": -80.04,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Ontario Northland 1806 at Devils Punchbowl",
+      "description_chars": 111,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
