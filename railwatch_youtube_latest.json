@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T09:00:26.241075Z",
+  "generated_at": "2026-12-11T22:44:56.279801Z",
   "dedup_registry": {
-    "total": 1383,
+    "total": 1394,
     "by_channel": {
       "Trackside Ontario": 97,
       "Trackside Tyson": 177,
-      "Southern Ontario Railfan": 78,
+      "Southern Ontario Railfan": 79,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 465,
-      "MJM Productions": 429,
-      "Central Canada Railfan": 28,
+      "Brockville RailFan": 468,
+      "MJM Productions": 435,
+      "Central Canada Railfan": 29,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
       "The Cando Railfan": 6,
       "Ontario Northland Railfan": 6
     },
     "by_confidence": {
-      "high": 322,
-      "medium": 961,
+      "high": 325,
+      "medium": 969,
       "low": 100,
       "meta": 0
     }
@@ -29,13 +29,8 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 0,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 1
     },
     {
       "channel": "Trackside Tyson",
@@ -44,8 +39,13 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 2
+      "videos": 1,
+      "skipped": 2,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tristan",
@@ -69,8 +69,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 19
+      "videos": 3,
+      "skipped": 19,
+      "high": 3,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 3,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,8 +89,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 6
+      "videos": 6,
+      "skipped": 6,
+      "high": 0,
+      "medium": 6,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 5
     },
     {
       "channel": "Ontario Railman",
@@ -109,15 +119,468 @@
     },
     {
       "channel": "Central Canada Railfan",
-      "videos": 0,
-      "skipped": 1
+      "videos": 1,
+      "skipped": 1,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     }
   ],
-  "total": 1383,
-  "new_this_run": 1,
-  "high_confidence": 322,
-  "dg_likely": 240,
+  "total": 1394,
+  "new_this_run": 11,
+  "high_confidence": 325,
+  "dg_likely": 243,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "7yuzdq3QJ1w",
+      "video_url": "https://www.youtube.com/watch?v=7yuzdq3QJ1w",
+      "title": "Chasing BCOL 4642 C44-9WL south on the Bala sub (DEC 11, 2026)",
+      "published_at": "2026-12-11T21:49:57Z",
+      "date": "2026-12-11",
+      "location": "CN Bala Sub",
+      "subdivision": "CN Bala Sub",
+      "lat": 44.5,
+      "lon": -79.8,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Chasing BCOL 4642 C44-9WL south on the Bala sub (DEC 11, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "5P8iOm_LiVw",
+      "video_url": "https://www.youtube.com/watch?v=5P8iOm_LiVw",
+      "title": "BCOL 4642 rounds the bend at Quaker",
+      "published_at": "2026-12-11T17:10:31Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "BCOL 4642 rounds the bend at Quaker",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Central Canada Railfan",
+      "channel_id": "UCVFk5I9nWbKJp-TVbKwgajQ",
+      "video_id": "2Nr2LOadRQM",
+      "video_url": "https://www.youtube.com/watch?v=2Nr2LOadRQM",
+      "title": "The 2026 CPKC Holiday Train Returns to Winnipeg Manitoba! ",
+      "published_at": "2026-12-11T17:00:00Z",
+      "date": "2026-12-11",
+      "location": "Winnipeg",
+      "subdivision": "CN Mainline Manitoba",
+      "lat": 49.8951,
+      "lon": -97.1384,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 2249"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 01",
+          "raw": "CP 01"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2249",
+          "raw": "CP 2249"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "The 2026 CPKC Holiday Train Returns to Winnipeg Manitoba! ",
+      "description_chars": 479,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "icxnD7izaAk",
+      "video_url": "https://www.youtube.com/watch?v=icxnD7izaAk",
+      "title": "VIA Rail Train In Oshawa",
+      "published_at": "2026-12-11T16:36:59Z",
+      "date": "2026-12-11",
+      "location": "Oshawa",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.8971,
+      "lon": -78.8658,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "VIA Rail Train In Oshawa",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "A0HdpIdEjHg",
+      "video_url": "https://www.youtube.com/watch?v=A0HdpIdEjHg",
+      "title": "BCOL 4642 heads into Pine Orchard",
+      "published_at": "2026-12-11T16:33:53Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "BCOL 4642 heads into Pine Orchard",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "pT2PXD5MNO8",
+      "video_url": "https://www.youtube.com/watch?v=pT2PXD5MNO8",
+      "title": "BCOL 4642 C44-9WL rounds the bend",
+      "published_at": "2026-12-11T15:56:22Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "BCOL 4642 C44-9WL rounds the bend",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "uGrCxTBtDIQ",
+      "video_url": "https://www.youtube.com/watch?v=uGrCxTBtDIQ",
+      "title": "BCOL 4642 C44-9WL leads CN W912",
+      "published_at": "2026-12-11T15:50:03Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "W912",
+          "raw": "W912"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "BCOL 4642 C44-9WL leads CN W912",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "0VzSOic6314",
+      "video_url": "https://www.youtube.com/watch?v=0VzSOic6314",
+      "title": "CN Q107 meets CN W912 at Pefferlaw",
+      "published_at": "2026-12-11T15:49:31Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "Q107",
+          "raw": "Q107"
+        },
+        {
+          "road": "CN",
+          "symbol": "W912",
+          "raw": "W912"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN Q107 meets CN W912 at Pefferlaw",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "i_3ILssfEtI",
+      "video_url": "https://www.youtube.com/watch?v=i_3ILssfEtI",
+      "title": "CN Train 371 Westbound December 11, 2026",
+      "published_at": "2026-12-11T15:08:29Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3059",
+        "CN 2757"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 371",
+          "raw": "CN Train 371"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3059",
+          "raw": "CN 3059"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2757",
+          "raw": "CN 2757"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 371 Westbound December 11, 2026",
+      "description_chars": 207,
+      "consist": {
+        "engines": [
+          "CN 3059",
+          "CN 2757"
+        ],
+        "car_count": 108,
+        "consist_type": "freight",
+        "speed_kmh": 60,
+        "speed_raw": "37 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:57",
+        "observed_tz": "EST",
+        "temperature_c": 0,
+        "origin": "Montreal Taschereau QC",
+        "destination": "Toronto MacMillan ON"
+      },
+      "observed_at": "2026-12-11T08:57-05:00",
+      "origin": "Montreal Taschereau QC",
+      "destination": "Toronto MacMillan ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "UCf0EkI79oA",
+      "video_url": "https://www.youtube.com/watch?v=UCf0EkI79oA",
+      "title": "CN Train 730 Eastbound December 11, 2026",
+      "published_at": "2026-12-11T15:01:58Z",
+      "date": "2026-12-11",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3804",
+        "CN 3887",
+        "CN 2805",
+        "CN 3424"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 730",
+          "raw": "CN Train 730"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3804",
+          "raw": "CN 3804"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3887",
+          "raw": "CN 3887"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2805",
+          "raw": "CN 2805"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3424",
+          "raw": "CN 3424"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 730 Eastbound December 11, 2026",
+      "description_chars": 237,
+      "consist": {
+        "engines": [
+          "CN 3804",
+          "CN 3887"
+        ],
+        "dpu": [
+          "CN 2805",
+          "CN 3424"
+        ],
+        "car_count": 195,
+        "consist_type": "freight",
+        "speed_kmh": 51,
+        "speed_raw": "32 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:21",
+        "observed_tz": "EST",
+        "temperature_c": 0,
+        "origin": "Alwinsal or Sylvite or Yarbo SK",
+        "destination": "Saint John NB"
+      },
+      "observed_at": "2026-12-11T08:21-05:00",
+      "origin": "Alwinsal or Sylvite or Yarbo SK",
+      "destination": "Saint John NB",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "l9X2Pz3p4vQ",
+      "video_url": "https://www.youtube.com/watch?v=l9X2Pz3p4vQ",
+      "title": "CN Train X310 Eastbound December 11, 2026",
+      "published_at": "2026-12-11T14:53:17Z",
+      "date": "2026-12-11",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3817",
+        "CN 3131"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "X310",
+          "raw": "X310"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3817",
+          "raw": "CN 3817"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3131",
+          "raw": "CN 3131"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train X310 Eastbound December 11, 2026",
+      "description_chars": 199,
+      "consist": {
+        "engines": [
+          "CN 3817"
+        ],
+        "dpu": [
+          "CN 3131"
+        ],
+        "car_count": 122,
+        "consist_type": "freight",
+        "speed_kmh": 21,
+        "speed_raw": "13 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:51",
+        "observed_tz": "EST",
+        "temperature_c": -1,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Joffre QC"
+      },
+      "observed_at": "2026-12-11T07:51-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Joffre QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
