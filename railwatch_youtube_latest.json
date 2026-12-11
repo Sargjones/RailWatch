@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T21:48:08.266117Z",
+  "generated_at": "2026-12-11T09:00:26.241075Z",
   "dedup_registry": {
-    "total": 1382,
+    "total": 1383,
     "by_channel": {
-      "Trackside Ontario": 96,
+      "Trackside Ontario": 97,
       "Trackside Tyson": 177,
       "Southern Ontario Railfan": 78,
       "Trackside Tristan": 12,
@@ -19,28 +19,33 @@
     },
     "by_confidence": {
       "high": 322,
-      "medium": 960,
+      "medium": 961,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-03T00:00:00Z",
+  "since": "2026-12-04T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 0,
-      "skipped": 0
+      "videos": 1,
+      "skipped": 0,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tyson",
       "videos": 0,
-      "skipped": 6
+      "skipped": 5
     },
     {
       "channel": "Southern Ontario Railfan",
       "videos": 0,
-      "skipped": 3
+      "skipped": 2
     },
     {
       "channel": "Trackside Tristan",
@@ -64,23 +69,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 3,
-      "skipped": 18,
-      "high": 2,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 2,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 19
     },
     {
       "channel": "Ontario Northland Railfan",
-      "videos": 1,
-      "skipped": 1,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 1
     },
     {
       "channel": "PTBO Railfanning",
@@ -89,13 +84,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 9,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 6
     },
     {
       "channel": "Ontario Railman",
@@ -123,11 +113,37 @@
       "skipped": 1
     }
   ],
-  "total": 1382,
-  "new_this_run": 5,
+  "total": 1383,
+  "new_this_run": 1,
   "high_confidence": 322,
   "dg_likely": 240,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "rnqRwW6n1Lg",
+      "video_url": "https://www.youtube.com/watch?v=rnqRwW6n1Lg",
+      "title": "Tuesday Morning at Bayview \u2022 December 1, 2026",
+      "published_at": "2026-12-11T04:04:11Z",
+      "date": "2026-12-01",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Tuesday Morning at Bayview \u2022 December 1, 2026",
+      "description_chars": 125,
+      "consist": null,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
