@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T22:44:56.279801Z",
+  "generated_at": "2026-12-12T09:16:05.832670Z",
   "dedup_registry": {
-    "total": 1394,
+    "total": 1397,
     "by_channel": {
       "Trackside Ontario": 97,
-      "Trackside Tyson": 177,
+      "Trackside Tyson": 180,
       "Southern Ontario Railfan": 79,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
@@ -19,13 +19,13 @@
     },
     "by_confidence": {
       "high": 325,
-      "medium": 969,
+      "medium": 972,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-04T00:00:00Z",
+  "since": "2026-12-05T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -34,18 +34,18 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 5
+      "videos": 3,
+      "skipped": 4,
+      "high": 0,
+      "medium": 3,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 1,
-      "skipped": 2,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 2
     },
     {
       "channel": "Trackside Tristan",
@@ -69,13 +69,8 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 3,
-      "skipped": 19,
-      "high": 3,
-      "medium": 0,
-      "low_meta": 0,
-      "dg_likely": 3,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 20
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -89,13 +84,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 6,
-      "skipped": 6,
-      "high": 0,
-      "medium": 6,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 5
+      "videos": 0,
+      "skipped": 12
     },
     {
       "channel": "Ontario Railman",
@@ -119,20 +109,67 @@
     },
     {
       "channel": "Central Canada Railfan",
-      "videos": 1,
-      "skipped": 1,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 2
     }
   ],
-  "total": 1394,
-  "new_this_run": 11,
+  "total": 1397,
+  "new_this_run": 3,
   "high_confidence": 325,
-  "dg_likely": 243,
+  "dg_likely": 244,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "_4MI6B4-Qh0",
+      "video_url": "https://www.youtube.com/watch?v=_4MI6B4-Qh0",
+      "title": "HEAVY COAL TRAIN SNAKING THRU CANYON #youtubeshorts",
+      "published_at": "2026-12-12T00:45:17Z",
+      "date": "2026-12-12",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "gondola",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "HEAVY COAL TRAIN SNAKING THRU CANYON #youtubeshorts",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "KJEIlu0jM2c",
+      "video_url": "https://www.youtube.com/watch?v=KJEIlu0jM2c",
+      "title": "TRAIN ACTION THRU DOUBLE RAINBOW IN THE THOMPSON CANYON!",
+      "published_at": "2026-12-12T00:12:00Z",
+      "date": "2026-12-12",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "TRAIN ACTION THRU DOUBLE RAINBOW IN THE THOMPSON CANYON!",
+      "description_chars": 517,
+      "consist": null,
+      "location_source": "none"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
@@ -606,6 +643,32 @@
       "description_chars": 125,
       "consist": null,
       "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "_P-79ruK8_Y",
+      "video_url": "https://www.youtube.com/watch?v=_P-79ruK8_Y",
+      "title": "CANADIAN RAILS THRU AUTUMN TREES IN THE MIGHTY FRASER CANYON",
+      "published_at": "2026-12-10T20:30:41Z",
+      "date": "2026-12-10",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "auto_rack",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CANADIAN RAILS THRU AUTUMN TREES IN THE MIGHTY FRASER CANYON",
+      "description_chars": 491,
+      "consist": null,
+      "location_source": "none"
     },
     {
       "source": "youtube",
