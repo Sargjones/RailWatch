@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T09:16:05.832670Z",
+  "generated_at": "2026-12-12T21:25:24.387010Z",
   "dedup_registry": {
-    "total": 1397,
+    "total": 1400,
     "by_channel": {
       "Trackside Ontario": 97,
       "Trackside Tyson": 180,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 468,
-      "MJM Productions": 435,
+      "MJM Productions": 438,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 3,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 325,
-      "medium": 972,
+      "medium": 975,
       "low": 100,
       "meta": 0
     }
@@ -34,13 +34,8 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 3,
-      "skipped": 4,
-      "high": 0,
-      "medium": 3,
-      "low_meta": 0,
-      "dg_likely": 1,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 7
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -84,8 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 12
+      "videos": 3,
+      "skipped": 12,
+      "high": 0,
+      "medium": 3,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 3
     },
     {
       "channel": "Ontario Railman",
@@ -113,11 +113,129 @@
       "skipped": 2
     }
   ],
-  "total": 1397,
+  "total": 1400,
   "new_this_run": 3,
   "high_confidence": 325,
   "dg_likely": 244,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "7iUbelf7msk",
+      "video_url": "https://www.youtube.com/watch?v=7iUbelf7msk",
+      "title": "EJ&E HERITAGE! CN 3023 at Stewarttown, ON (DEC 12, 2026)",
+      "published_at": "2026-12-12T18:29:45Z",
+      "date": "2026-12-12",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3023"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 3023",
+          "raw": "CN 3023"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "EJ&E HERITAGE! CN 3023 at Stewarttown, ON (DEC 12, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "yFzHsFXxEZY",
+      "video_url": "https://www.youtube.com/watch?v=yFzHsFXxEZY",
+      "title": "CN 3196 + CN 8342 lead CN A422 east",
+      "published_at": "2026-12-12T17:05:13Z",
+      "date": "2026-12-12",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3196",
+        "CN 8342"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 3196",
+          "raw": "CN 3196"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8342",
+          "raw": "CN 8342"
+        },
+        {
+          "road": "CN",
+          "symbol": "A422",
+          "raw": "A422"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN 3196 + CN 8342 lead CN A422 east",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "ezoQDDR9R_E",
+      "video_url": "https://www.youtube.com/watch?v=ezoQDDR9R_E",
+      "title": "CN 3023 EJ&E heritage leads CN M397 west",
+      "published_at": "2026-12-12T17:00:01Z",
+      "date": "2026-12-12",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3023"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 3023",
+          "raw": "CN 3023"
+        },
+        {
+          "road": "CN",
+          "symbol": "M397",
+          "raw": "M397"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN 3023 EJ&E heritage leads CN M397 west",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
