@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-12T21:25:24.387010Z",
+  "generated_at": "2026-12-13T07:24:22.348142Z",
   "dedup_registry": {
-    "total": 1400,
+    "total": 1403,
     "by_channel": {
       "Trackside Ontario": 97,
-      "Trackside Tyson": 180,
-      "Southern Ontario Railfan": 79,
+      "Trackside Tyson": 181,
+      "Southern Ontario Railfan": 80,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 468,
       "MJM Productions": 438,
       "Central Canada Railfan": 29,
-      "Winnipeg Railman": 3,
+      "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
       "The Cando Railfan": 6,
       "Ontario Northland Railfan": 6
     },
     "by_confidence": {
       "high": 325,
-      "medium": 975,
+      "medium": 978,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-05T00:00:00Z",
+  "since": "2026-12-06T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -34,13 +34,23 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 7
+      "videos": 1,
+      "skipped": 5,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 2
+      "videos": 1,
+      "skipped": 2,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Trackside Tristan",
@@ -79,13 +89,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 3,
-      "skipped": 12,
-      "high": 0,
-      "medium": 3,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 3
+      "videos": 0,
+      "skipped": 13
     },
     {
       "channel": "Ontario Railman",
@@ -94,8 +99,13 @@
     },
     {
       "channel": "Winnipeg Railman",
-      "videos": 0,
-      "skipped": 0
+      "videos": 1,
+      "skipped": 0,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "The Cando Railfan",
@@ -113,11 +123,89 @@
       "skipped": 2
     }
   ],
-  "total": 1400,
+  "total": 1403,
   "new_this_run": 3,
   "high_confidence": 325,
   "dg_likely": 244,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Winnipeg Railman",
+      "channel_id": "UC9YbK-DpLdF7RlAPXHXa1KA",
+      "video_id": "4_ufRbK3gjE",
+      "video_url": "https://www.youtube.com/watch?v=4_ufRbK3gjE",
+      "title": "CPKC Holiday Train at Rennie, Manitoba! (12/03/2026)",
+      "published_at": "2026-12-12T23:38:07Z",
+      "date": "2026-03-12",
+      "location": "Winnipeg",
+      "subdivision": "CN Mainline Manitoba",
+      "lat": 49.8951,
+      "lon": -97.1384,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CPKC Holiday Train at Rennie, Manitoba! (12/03/2026)",
+      "description_chars": 118,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "PwS_1RLiJME",
+      "video_url": "https://www.youtube.com/watch?v=PwS_1RLiJME",
+      "title": "CN Train In Markham",
+      "published_at": "2026-12-12T23:35:06Z",
+      "date": "2026-12-12",
+      "location": "CN Dundas Sub",
+      "subdivision": "CN Dundas Sub",
+      "lat": 43.1,
+      "lon": -80.5,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CN Train In Markham",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "luYUnE4OFsI",
+      "video_url": "https://www.youtube.com/watch?v=luYUnE4OFsI",
+      "title": "COLORFUL CPKC DOUBLE STACK #youtubeshorts",
+      "published_at": "2026-12-12T23:00:23Z",
+      "date": "2026-12-12",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "intermodal",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "COLORFUL CPKC DOUBLE STACK #youtubeshorts",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "none"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
