@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T07:24:22.348142Z",
+  "generated_at": "2026-12-13T20:45:23.197627Z",
   "dedup_registry": {
-    "total": 1403,
+    "total": 1404,
     "by_channel": {
       "Trackside Ontario": 97,
       "Trackside Tyson": 181,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 468,
-      "MJM Productions": 438,
+      "MJM Productions": 439,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 325,
-      "medium": 978,
+      "medium": 979,
       "low": 100,
       "meta": 0
     }
@@ -34,23 +34,13 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 1,
-      "skipped": 5,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 6
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 1,
-      "skipped": 2,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 3
     },
     {
       "channel": "Trackside Tristan",
@@ -89,8 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 13
+      "videos": 1,
+      "skipped": 13,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -99,13 +94,8 @@
     },
     {
       "channel": "Winnipeg Railman",
-      "videos": 1,
-      "skipped": 0,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 1
     },
     {
       "channel": "The Cando Railfan",
@@ -123,11 +113,51 @@
       "skipped": 2
     }
   ],
-  "total": 1403,
-  "new_this_run": 3,
+  "total": 1404,
+  "new_this_run": 1,
   "high_confidence": 325,
   "dg_likely": 244,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "WA-YFydsSYw",
+      "video_url": "https://www.youtube.com/watch?v=WA-YFydsSYw",
+      "title": "CP 4522 + CP 2242 lead CPKC H17 north",
+      "published_at": "2026-12-13T16:16:14Z",
+      "date": "2026-12-13",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 4522",
+        "CP 2242"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 4522",
+          "raw": "CP 4522"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 2242",
+          "raw": "CP 2242"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 4522 + CP 2242 lead CPKC H17 north",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
