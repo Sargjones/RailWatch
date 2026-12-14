@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T20:45:23.197627Z",
+  "generated_at": "2026-12-14T07:31:05.838023Z",
   "dedup_registry": {
-    "total": 1404,
+    "total": 1406,
     "by_channel": {
-      "Trackside Ontario": 97,
+      "Trackside Ontario": 98,
       "Trackside Tyson": 181,
       "Southern Ontario Railfan": 80,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 468,
-      "MJM Productions": 439,
+      "MJM Productions": 440,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,23 +19,28 @@
     },
     "by_confidence": {
       "high": 325,
-      "medium": 979,
+      "medium": 981,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-06T00:00:00Z",
+  "since": "2026-12-07T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 0,
-      "skipped": 1
+      "videos": 1,
+      "skipped": 1,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tyson",
       "videos": 0,
-      "skipped": 6
+      "skipped": 5
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -80,12 +85,12 @@
     {
       "channel": "MJM Productions",
       "videos": 1,
-      "skipped": 13,
+      "skipped": 14,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 0
     },
     {
       "channel": "Ontario Railman",
@@ -110,14 +115,85 @@
     {
       "channel": "Central Canada Railfan",
       "videos": 0,
-      "skipped": 2
+      "skipped": 1
     }
   ],
-  "total": 1404,
-  "new_this_run": 1,
+  "total": 1406,
+  "new_this_run": 2,
   "high_confidence": 325,
   "dg_likely": 244,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "0-sye7L25hc",
+      "video_url": "https://www.youtube.com/watch?v=0-sye7L25hc",
+      "title": "Tuesday Morning at Bayview \u2022 December 8, 2026",
+      "published_at": "2026-12-14T02:43:29Z",
+      "date": "2026-12-08",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Tuesday Morning at Bayview \u2022 December 8, 2026",
+      "description_chars": 125,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "AKfmTXJutB4",
+      "video_url": "https://www.youtube.com/watch?v=AKfmTXJutB4",
+      "title": "GP38-2 LEAD! CP 4522 at Caledon, ON (DEC 13, 2026)",
+      "published_at": "2026-12-13T22:06:06Z",
+      "date": "2026-12-13",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 4522",
+        "CP 2242"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 4522",
+          "raw": "CP 4522"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 2242",
+          "raw": "CP 2242"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "GP38-2 LEAD! CP 4522 at Caledon, ON (DEC 13, 2026)",
+      "description_chars": 448,
+      "consist": {
+        "observed_time": "10:32",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-13T10:32",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",

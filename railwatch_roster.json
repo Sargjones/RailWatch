@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T20:45:23.392118Z",
-  "total_units": 690,
+  "generated_at": "2026-12-14T07:31:05.973240Z",
+  "total_units": 692,
   "min_sightings": 2,
   "by_road": {
-    "CN": 543,
+    "CN": 544,
     "VIA": 11,
-    "CP": 133,
+    "CP": 134,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -28994,6 +28994,51 @@
     },
     {
       "road": "CN",
+      "number": "4522",
+      "display": "CN 4522",
+      "sighting_count": 2,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=AKfmTXJutB4",
+          "title": "GP38-2 LEAD! CP 4522 at Caledon, ON (DEC 13, 2026)",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-12-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=WA-YFydsSYw",
+          "title": "CP 4522 + CP 2242 lead CPKC H17 north",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "4762",
       "display": "CN 4762",
       "sighting_count": 2,
@@ -34413,6 +34458,107 @@
     },
     {
       "road": "CP",
+      "number": "4522",
+      "display": "CP 4522",
+      "sighting_count": 6,
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub",
+        "CN Halton Sub"
+      ],
+      "trains_led": [
+        "CN 119",
+        "CN 112"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=AKfmTXJutB4",
+          "title": "GP38-2 LEAD! CP 4522 at Caledon, ON (DEC 13, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=WA-YFydsSYw",
+          "title": "CP 4522 + CP 2242 lead CPKC H17 north",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-06",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 119",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=EKKPu0dWZ9E",
+          "title": "THE NORTH! Railfanning at Parry Sound, ON (SEP 6, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Z0HMbkVIpSE",
+          "title": "CP 3042 + CP 4522 lead CPKC H17 north",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 112",
+          "direction": "North",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=KIrSGnCh8wE",
+          "title": "Early morning trains pass through Palgrave, ON (AUG 9, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-09",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=oOt9QVZXZQs",
+          "title": "CP 3055 + CP 4522 lead CPKC H17 north",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "4432",
       "display": "CP 4432",
       "sighting_count": 5,
@@ -34495,94 +34641,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=45IVMjIIwRg",
           "title": "Busy Evening of CP Trains on The Keewatin Sub. (6/25/2026)",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
-      "number": "4522",
-      "display": "CP 4522",
-      "sighting_count": 5,
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Halton Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "CN 119",
-        "CN 112"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=WA-YFydsSYw",
-          "title": "CP 4522 + CP 2242 lead CPKC H17 north",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-06",
-          "location": "Brampton",
-          "subdivision": "CN Halton Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 119",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=EKKPu0dWZ9E",
-          "title": "THE NORTH! Railfanning at Parry Sound, ON (SEP 6, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-06",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=Z0HMbkVIpSE",
-          "title": "CP 3042 + CP 4522 lead CPKC H17 north",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-08-09",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 112",
-          "direction": "North",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=KIrSGnCh8wE",
-          "title": "Early morning trains pass through Palgrave, ON (AUG 9, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-08-09",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=oOt9QVZXZQs",
-          "title": "CP 3055 + CP 4522 lead CPKC H17 north",
           "source": "text_extraction"
         }
       ]
@@ -37610,6 +37668,51 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=MgFcBaGoPXs",
           "title": "Various CP Freight Trains Around Winnipeg - Late August 2026",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "2242",
+      "display": "CP 2242",
+      "sighting_count": 2,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=AKfmTXJutB4",
+          "title": "GP38-2 LEAD! CP 4522 at Caledon, ON (DEC 13, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=WA-YFydsSYw",
+          "title": "CP 4522 + CP 2242 lead CPKC H17 north",
           "source": "text_extraction"
         }
       ]
