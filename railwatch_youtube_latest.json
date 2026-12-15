@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T07:31:05.838023Z",
+  "generated_at": "2026-12-15T00:11:12.329534Z",
   "dedup_registry": {
-    "total": 1406,
+    "total": 1409,
     "by_channel": {
       "Trackside Ontario": 98,
       "Trackside Tyson": 181,
@@ -9,7 +9,7 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 468,
+      "Brockville RailFan": 471,
       "MJM Productions": 440,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
@@ -18,24 +18,19 @@
       "Ontario Northland Railfan": 6
     },
     "by_confidence": {
-      "high": 325,
+      "high": 328,
       "medium": 981,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-07T00:00:00Z",
+  "since": "2026-12-08T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 1,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 2
     },
     {
       "channel": "Trackside Tyson",
@@ -69,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 20
+      "videos": 3,
+      "skipped": 15,
+      "high": 3,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 3,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,13 +84,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 14,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 15
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +113,223 @@
       "skipped": 1
     }
   ],
-  "total": 1406,
-  "new_this_run": 2,
-  "high_confidence": 325,
-  "dg_likely": 244,
+  "total": 1409,
+  "new_this_run": 3,
+  "high_confidence": 328,
+  "dg_likely": 247,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "Omn-zkPJ0ak",
+      "video_url": "https://www.youtube.com/watch?v=Omn-zkPJ0ak",
+      "title": "CN Train 368 Eastbound December 14, 2026",
+      "published_at": "2026-12-14T14:31:43Z",
+      "date": "2026-12-14",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 2821",
+        "CN 8336"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2821",
+          "raw": "CN 2821"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8336",
+          "raw": "CN 8336"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Eastbound December 14, 2026",
+      "description_chars": 324,
+      "consist": {
+        "engines": [
+          "CN 2821"
+        ],
+        "dpu": [
+          "CN 8336"
+        ],
+        "car_count": 153,
+        "consist_type": "freight",
+        "speed_kmh": 34,
+        "speed_raw": "21 mph",
+        "detector_milepost": 137,
+        "observed_time": "08:34",
+        "observed_tz": "EST",
+        "temperature_c": 6,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC"
+      },
+      "observed_at": "2026-12-14T08:34-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Garneau QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "yyYrl9cCP4k",
+      "video_url": "https://www.youtube.com/watch?v=yyYrl9cCP4k",
+      "title": "CN Train 730 Eastbound December 14, 2026",
+      "published_at": "2026-12-14T14:23:00Z",
+      "date": "2026-12-14",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3367",
+        "CN 2913",
+        "CN 3815",
+        "CN 8307"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 730",
+          "raw": "CN Train 730"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3367",
+          "raw": "CN 3367"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2913",
+          "raw": "CN 2913"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3815",
+          "raw": "CN 3815"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8307",
+          "raw": "CN 8307"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 730 Eastbound December 14, 2026",
+      "description_chars": 235,
+      "consist": {
+        "engines": [
+          "CN 3367",
+          "CN 2913"
+        ],
+        "dpu": [
+          "CN 3815",
+          "CN 8307"
+        ],
+        "car_count": 192,
+        "consist_type": "freight",
+        "speed_kmh": 51,
+        "speed_raw": "32 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:38",
+        "observed_tz": "EST",
+        "temperature_c": 5,
+        "origin": "Alwinsal or Sylvite or Yarbo SK",
+        "destination": "Saint John NB"
+      },
+      "observed_at": "2026-12-14T07:38-05:00",
+      "origin": "Alwinsal or Sylvite or Yarbo SK",
+      "destination": "Saint John NB",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "1TtlfSBgSZ4",
+      "video_url": "https://www.youtube.com/watch?v=1TtlfSBgSZ4",
+      "title": "CN Train 731 Westbound December 14, 2026",
+      "published_at": "2026-12-14T14:09:19Z",
+      "date": "2026-12-14",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3156",
+        "CN 3969"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 731",
+          "raw": "CN Train 731"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3156",
+          "raw": "CN 3156"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3969",
+          "raw": "CN 3969"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 731 Westbound December 14, 2026",
+      "description_chars": 232,
+      "consist": {
+        "engines": [
+          "CN 3156"
+        ],
+        "dpu": [
+          "CN 3969"
+        ],
+        "car_count": 192,
+        "consist_type": "freight",
+        "speed_kmh": 53,
+        "speed_raw": "33 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:23",
+        "observed_tz": "EST",
+        "temperature_c": 5,
+        "origin": "St. John NB",
+        "destination": "Yarbo SK"
+      },
+      "observed_at": "2026-12-14T07:23-05:00",
+      "origin": "St. John NB",
+      "destination": "Yarbo SK",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
