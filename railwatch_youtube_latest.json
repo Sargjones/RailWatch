@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T08:24:32.843886Z",
+  "generated_at": "2026-12-16T16:36:08.439847Z",
   "dedup_registry": {
-    "total": 1413,
+    "total": 1416,
     "by_channel": {
       "Trackside Ontario": 99,
       "Trackside Tyson": 181,
@@ -9,7 +9,7 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 473,
+      "Brockville RailFan": 476,
       "MJM Productions": 440,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
@@ -18,7 +18,7 @@
       "Ontario Northland Railfan": 6
     },
     "by_confidence": {
-      "high": 329,
+      "high": 332,
       "medium": 984,
       "low": 100,
       "meta": 0
@@ -64,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 17
+      "videos": 3,
+      "skipped": 17,
+      "high": 3,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 2,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -108,11 +113,211 @@
       "skipped": 1
     }
   ],
-  "total": 1413,
-  "new_this_run": 0,
-  "high_confidence": 329,
-  "dg_likely": 248,
+  "total": 1416,
+  "new_this_run": 3,
+  "high_confidence": 332,
+  "dg_likely": 250,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "RMGC6DrfzTY",
+      "video_url": "https://www.youtube.com/watch?v=RMGC6DrfzTY",
+      "title": "VIA Train 61 Westbound December 16, 2026",
+      "published_at": "2026-12-16T15:04:59Z",
+      "date": "2026-12-16",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "VIA Train 61 Westbound December 16, 2026",
+      "description_chars": 219,
+      "consist": {
+        "car_count": 2331,
+        "car_count_note": "(Cab-Coach), 2831, 2931, 2731, 2631, 2230",
+        "consist_type": "freight",
+        "speed_kmh": 58,
+        "speed_raw": "36 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:56",
+        "observed_tz": "EST",
+        "temperature_c": -1,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-16T08:56-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "0aOfJKyKe1g",
+      "video_url": "https://www.youtube.com/watch?v=0aOfJKyKe1g",
+      "title": "CN Train 126 Eastbound Meets CN Train 149 Westbound December 16, 2026",
+      "published_at": "2026-12-16T14:56:58Z",
+      "date": "2026-12-16",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "East",
+      "commodity_type": "intermodal",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3245",
+        "CN 3916",
+        "CN 0011",
+        "CN 3351",
+        "CN 2784",
+        "CN 0022"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 126",
+          "raw": "CN Train 126"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 149",
+          "raw": "CN Train 149"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3245",
+          "raw": "CN 3245"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3916",
+          "raw": "CN 3916"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 0011",
+          "raw": "CN 0011"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3351",
+          "raw": "CN 3351"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2784",
+          "raw": "CN 2784"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 0022",
+          "raw": "CN 0022"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 126 Eastbound Meets CN Train 149 Westbound December 16, 2026",
+      "description_chars": 535,
+      "consist": {
+        "speed_kmh": 63,
+        "speed_raw": "39 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:48",
+        "observed_tz": "EST",
+        "temperature_c": -1
+      },
+      "observed_at": "2026-12-16T08:48-05:00",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "4ZcRpdcVVzI",
+      "video_url": "https://www.youtube.com/watch?v=4ZcRpdcVVzI",
+      "title": "CN Train 322 Eastbound December 16, 2026",
+      "published_at": "2026-12-16T14:33:41Z",
+      "date": "2026-12-16",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3837",
+        "CN 2754"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 322",
+          "raw": "CN Train 322"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3837",
+          "raw": "CN 3837"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2754",
+          "raw": "CN 2754"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 322 Eastbound December 16, 2026",
+      "description_chars": 204,
+      "consist": {
+        "engines": [
+          "CN 3837"
+        ],
+        "dpu": [
+          "CN 2754"
+        ],
+        "car_count": 107,
+        "consist_type": "freight",
+        "speed_kmh": 47,
+        "speed_raw": "29 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:49",
+        "observed_tz": "EST",
+        "temperature_c": -1,
+        "origin": "Toronto MacMillan ON",
+        "destination": "St",
+        "consist_anomaly": "Lambert QC"
+      },
+      "observed_at": "2026-12-16T07:49-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "St",
+      "consist_anomaly": "Lambert QC",
+      "anomaly_flag": true,
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",

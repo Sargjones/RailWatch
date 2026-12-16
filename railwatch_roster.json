@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T08:24:33.031789Z",
-  "total_units": 696,
+  "generated_at": "2026-12-16T16:36:08.617559Z",
+  "total_units": 698,
   "min_sightings": 2,
   "by_road": {
-    "CN": 548,
+    "CN": 550,
     "VIA": 11,
     "CP": 134,
     "CPKC": 1,
@@ -1626,6 +1626,135 @@
     },
     {
       "road": "CN",
+      "number": "3351",
+      "display": "CN 3351",
+      "sighting_count": 8,
+      "first_seen": "2026-05-27",
+      "last_seen": "2026-12-16",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 126",
+        "CN 368",
+        "Z111",
+        "CN 149"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-16",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 126",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=0aOfJKyKe1g",
+          "title": "CN Train 126 Eastbound Meets CN Train 149 Westbound December",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-02",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=PoNaFeFENhg",
+          "title": "CN Train 368 Eastbound November 2, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-02",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=PoNaFeFENhg",
+          "title": "CN Train 368 Eastbound November 2, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-11-02",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=FCWgQbHYquM",
+          "title": "CN Train 368 Lifting November 2, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-02",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": null,
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=FCWgQbHYquM",
+          "title": "CN Train 368 Lifting November 2, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-08-18",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=F2NeKDzYhBc",
+          "title": "CN Train 368 Eastbound Meets CN Train 305 Westbound August 1",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-06",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "Z111",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=j_UZCAejMdA",
+          "title": "CN Trains on The Mainline at St. James Junction and A Bit Ar",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-05-27",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 149",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=HGuKH3q7fA8",
+          "title": "CN Train 149 Westbound May 27, 2026",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "3379",
       "display": "CN 3379",
       "sighting_count": 8,
@@ -2821,121 +2950,6 @@
           "video_url": "https://www.youtube.com/watch?v=XJnQysXgQr4",
           "title": "CN Train 322 Eastbound October 26, 2025",
           "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "3351",
-      "display": "CN 3351",
-      "sighting_count": 7,
-      "first_seen": "2026-05-27",
-      "last_seen": "2026-11-02",
-      "corridors": [
-        "CN Kingston/Oakville Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 368",
-        "Z111",
-        "CN 149"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-02",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=PoNaFeFENhg",
-          "title": "CN Train 368 Eastbound November 2, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-02",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=PoNaFeFENhg",
-          "title": "CN Train 368 Eastbound November 2, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-11-02",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=FCWgQbHYquM",
-          "title": "CN Train 368 Lifting November 2, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-02",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": null,
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=FCWgQbHYquM",
-          "title": "CN Train 368 Lifting November 2, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-08-18",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=F2NeKDzYhBc",
-          "title": "CN Train 368 Eastbound Meets CN Train 305 Westbound August 1",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-08-06",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Central Canada Railfan",
-          "train_symbol": "Z111",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=j_UZCAejMdA",
-          "title": "CN Trains on The Mainline at St. James Junction and A Bit Ar",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-05-27",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 149",
-          "direction": "West",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=HGuKH3q7fA8",
-          "title": "CN Train 149 Westbound May 27, 2026",
-          "source": "text_extraction"
         }
       ]
     },
@@ -15746,6 +15760,67 @@
     },
     {
       "road": "CN",
+      "number": "2784",
+      "display": "CN 2784",
+      "sighting_count": 3,
+      "first_seen": "2026-07-14",
+      "last_seen": "2026-12-16",
+      "corridors": [
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 126",
+        "CN 149"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-16",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 126",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=0aOfJKyKe1g",
+          "title": "CN Train 126 Eastbound Meets CN Train 149 Westbound December",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-14",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 149",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=JNfSfUH6bTw",
+          "title": "CN Train 149 Westbound July 14, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-14",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 149",
+          "direction": "West",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=JNfSfUH6bTw",
+          "title": "CN Train 149 Westbound July 14, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "2789",
       "display": "CN 2789",
       "sighting_count": 3,
@@ -22779,6 +22854,53 @@
     },
     {
       "road": "CN",
+      "number": "2754",
+      "display": "CN 2754",
+      "sighting_count": 2,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 322"
+      ],
+      "dpu_confirmed": true,
+      "roles_seen": [
+        "unknown",
+        "dpu"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-16",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4ZcRpdcVVzI",
+          "title": "CN Train 322 Eastbound December 16, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-16",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=4ZcRpdcVVzI",
+          "title": "CN Train 322 Eastbound December 16, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "2755",
       "display": "CN 2755",
       "sighting_count": 2,
@@ -23150,53 +23272,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=qBMH8jrpBow",
           "title": "CN Train 121 Westbound November 12, 2026",
-          "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "2784",
-      "display": "CN 2784",
-      "sighting_count": 2,
-      "first_seen": "2026-07-14",
-      "last_seen": "2026-07-14",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 149"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-07-14",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 149",
-          "direction": "West",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=JNfSfUH6bTw",
-          "title": "CN Train 149 Westbound July 14, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-14",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 149",
-          "direction": "West",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=JNfSfUH6bTw",
-          "title": "CN Train 149 Westbound July 14, 2026",
           "source": "description_structured"
         }
       ]
@@ -28186,6 +28261,53 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=B6tnA_BLK4U",
           "title": "CN Train 730 Eastbound July 27, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "3837",
+      "display": "CN 3837",
+      "sighting_count": 2,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 322"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-16",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4ZcRpdcVVzI",
+          "title": "CN Train 322 Eastbound December 16, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-16",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4ZcRpdcVVzI",
+          "title": "CN Train 322 Eastbound December 16, 2026",
           "source": "description_structured"
         }
       ]
