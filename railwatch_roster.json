@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:46:03.573217Z",
+  "generated_at": "2026-12-16T01:49:04.661960Z",
   "total_units": 696,
   "min_sightings": 2,
   "by_road": {
@@ -6752,6 +6752,96 @@
     },
     {
       "road": "CN",
+      "number": "3196",
+      "display": "CN 3196",
+      "sighting_count": 5,
+      "first_seen": "2026-04-07",
+      "last_seen": "2026-12-15",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 368",
+        "A422",
+        "CN 126",
+        "CN 321"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-15",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=2C5oju0yF6c",
+          "title": "CN Train 368 Eastbound December 15, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-15",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=2C5oju0yF6c",
+          "title": "CN Train 368 Eastbound December 15, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-12-12",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "A422",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=yFzHsFXxEZY",
+          "title": "CN 3196 + CN 8342 lead CN A422 east",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-07",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 126",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=g-gaZd_gnp0",
+          "title": "CN Train 126 Eastbound Meets CN Train 149 Westbound August 7",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-04-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 321",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=AwcRw6RZQe0",
+          "title": "CP Rail and CN Trains In Western Manitoba! (7/4/2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "3231",
       "display": "CN 3231",
       "sighting_count": 5,
@@ -8068,6 +8158,96 @@
           "video_url": "https://www.youtube.com/watch?v=xkz6N3oSKJs",
           "title": "CN Train 368 Lifting September 7, 2026",
           "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "8342",
+      "display": "CN 8342",
+      "sighting_count": 5,
+      "first_seen": "2026-09-03",
+      "last_seen": "2026-12-15",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub",
+        "CN Halton Sub"
+      ],
+      "trains_led": [
+        "CN 368",
+        "A422",
+        "Z112"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-15",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=2C5oju0yF6c",
+          "title": "CN Train 368 Eastbound December 15, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-15",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=2C5oju0yF6c",
+          "title": "CN Train 368 Eastbound December 15, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-12-12",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "A422",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=yFzHsFXxEZY",
+          "title": "CN 3196 + CN 8342 lead CN A422 east",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-03",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z112",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=W27SI6hd8No",
+          "title": "SD75IACC LEAD! CN 8342 at West Franklin, ON (SEP 3, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z112",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=3I90DFPsT0o",
+          "title": "CN 8342 SD75IACC leads CN Z112 south",
+          "source": "text_extraction"
         }
       ]
     },
@@ -17591,68 +17771,6 @@
     },
     {
       "road": "CN",
-      "number": "3196",
-      "display": "CN 3196",
-      "sighting_count": 3,
-      "first_seen": "2026-04-07",
-      "last_seen": "2026-12-12",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "A422",
-        "CN 126",
-        "CN 321"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-12",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "A422",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=yFzHsFXxEZY",
-          "title": "CN 3196 + CN 8342 lead CN A422 east",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-08-07",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 126",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=g-gaZd_gnp0",
-          "title": "CN Train 126 Eastbound Meets CN Train 149 Westbound August 7",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-04-07",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Central Canada Railfan",
-          "train_symbol": "CN 321",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=AwcRw6RZQe0",
-          "title": "CP Rail and CN Trains In Western Manitoba! (7/4/2026)",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
       "number": "3197",
       "display": "CN 3197",
       "sighting_count": 3,
@@ -20347,67 +20465,6 @@
           "video_url": "https://www.youtube.com/watch?v=v8CUHqpo6V0",
           "title": "CN Train 305 Westbound June 25, 2026",
           "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "8342",
-      "display": "CN 8342",
-      "sighting_count": 3,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-12-12",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Halton Sub"
-      ],
-      "trains_led": [
-        "A422",
-        "Z112"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-12",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "A422",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=yFzHsFXxEZY",
-          "title": "CN 3196 + CN 8342 lead CN A422 east",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-03",
-          "location": "Brampton",
-          "subdivision": "CN Halton Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z112",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=W27SI6hd8No",
-          "title": "SD75IACC LEAD! CN 8342 at West Franklin, ON (SEP 3, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-03",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z112",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=3I90DFPsT0o",
-          "title": "CN 8342 SD75IACC leads CN Z112 south",
-          "source": "text_extraction"
         }
       ]
     },

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T13:46:03.419382Z",
+  "generated_at": "2026-12-16T01:49:04.497890Z",
   "dedup_registry": {
-    "total": 1409,
+    "total": 1413,
     "by_channel": {
-      "Trackside Ontario": 98,
+      "Trackside Ontario": 99,
       "Trackside Tyson": 181,
-      "Southern Ontario Railfan": 80,
+      "Southern Ontario Railfan": 81,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
-      "Brockville RailFan": 471,
+      "Brockville RailFan": 473,
       "MJM Productions": 440,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
@@ -18,29 +18,39 @@
       "Ontario Northland Railfan": 6
     },
     "by_confidence": {
-      "high": 328,
-      "medium": 981,
+      "high": 329,
+      "medium": 984,
       "low": 100,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-08T00:00:00Z",
+  "since": "2026-12-09T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 0,
-      "skipped": 2
+      "videos": 1,
+      "skipped": 2,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tyson",
       "videos": 0,
-      "skipped": 5
+      "skipped": 4
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 3
+      "videos": 1,
+      "skipped": 2,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Trackside Tristan",
@@ -64,8 +74,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 18
+      "videos": 2,
+      "skipped": 15,
+      "high": 1,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -80,7 +95,7 @@
     {
       "channel": "MJM Productions",
       "videos": 0,
-      "skipped": 15
+      "skipped": 14
     },
     {
       "channel": "Ontario Railman",
@@ -108,11 +123,177 @@
       "skipped": 1
     }
   ],
-  "total": 1409,
-  "new_this_run": 0,
-  "high_confidence": 328,
-  "dg_likely": 247,
+  "total": 1413,
+  "new_this_run": 4,
+  "high_confidence": 329,
+  "dg_likely": 248,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "OtLds48NCBI",
+      "video_url": "https://www.youtube.com/watch?v=OtLds48NCBI",
+      "title": "(First Nightshot Train Video in Newcastle) CN Train In Newcastle",
+      "published_at": "2026-12-15T23:16:29Z",
+      "date": "2026-12-15",
+      "location": "CN Dundas Sub",
+      "subdivision": "CN Dundas Sub",
+      "lat": 43.1,
+      "lon": -80.5,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "(First Nightshot Train Video in Newcastle) CN Train In Newcastle",
+      "description_chars": 190,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "mwUrWXA5Zr0",
+      "video_url": "https://www.youtube.com/watch?v=mwUrWXA5Zr0",
+      "title": "Monday Morning at Bayview (Rainy Day ASMR) \u2022 December 14, 2026",
+      "published_at": "2026-12-15T17:53:23Z",
+      "date": "2026-12-14",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Monday Morning at Bayview (Rainy Day ASMR) \u2022 December 14, 2026",
+      "description_chars": 126,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "H4XS-tllfAo",
+      "video_url": "https://www.youtube.com/watch?v=H4XS-tllfAo",
+      "title": "VIA Train 61, Westbound December 15, 2026",
+      "published_at": "2026-12-15T14:44:53Z",
+      "date": "2026-12-15",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61, Westbound December 15, 2026",
+      "description_chars": 348,
+      "consist": {
+        "coaches": [
+          "Speed: 65 mph at detector 124"
+        ],
+        "car_count": 1,
+        "consist_type": "passenger",
+        "speed_kmh": 105,
+        "speed_raw": "65 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:53",
+        "observed_tz": "EST",
+        "temperature_c": 8,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-15T08:53-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "2C5oju0yF6c",
+      "video_url": "https://www.youtube.com/watch?v=2C5oju0yF6c",
+      "title": "CN Train 368 Eastbound December 15, 2026",
+      "published_at": "2026-12-15T14:37:05Z",
+      "date": "2026-12-15",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3196",
+        "CN 8342"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3196",
+          "raw": "CN 3196"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8342",
+          "raw": "CN 8342"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Eastbound December 15, 2026",
+      "description_chars": 195,
+      "consist": {
+        "engines": [
+          "CN 3196",
+          "CN 8342"
+        ],
+        "car_count": 127,
+        "consist_type": "freight",
+        "speed_kmh": 26,
+        "speed_raw": "16 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:14",
+        "observed_tz": "EST",
+        "temperature_c": 8,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC"
+      },
+      "observed_at": "2026-12-15T08:14-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Garneau QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
