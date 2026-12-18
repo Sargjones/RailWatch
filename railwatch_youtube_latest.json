@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T11:52:21.259464Z",
+  "generated_at": "2026-12-18T21:43:36.459692Z",
   "dedup_registry": {
-    "total": 1419,
+    "total": 1421,
     "by_channel": {
       "Trackside Ontario": 99,
       "Trackside Tyson": 181,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 31,
       "Brockville RailFan": 479,
-      "MJM Productions": 440,
+      "MJM Productions": 442,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 334,
-      "medium": 985,
+      "medium": 987,
       "low": 100,
       "meta": 0
     }
@@ -79,8 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 11
+      "videos": 2,
+      "skipped": 11,
+      "high": 0,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 2
     },
     {
       "channel": "Ontario Railman",
@@ -108,11 +113,79 @@
       "skipped": 1
     }
   ],
-  "total": 1419,
-  "new_this_run": 0,
+  "total": 1421,
+  "new_this_run": 2,
   "high_confidence": 334,
   "dg_likely": 251,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "i4XPkzxop7w",
+      "video_url": "https://www.youtube.com/watch?v=i4XPkzxop7w",
+      "title": "MASSIVE TRAIN! CP 8118 at Caledon, ON (DEC 18, 2026)",
+      "published_at": "2026-12-18T21:38:53Z",
+      "date": "2026-12-18",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8118"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8118",
+          "raw": "CP 8118"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "MASSIVE TRAIN! CP 8118 at Caledon, ON (DEC 18, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "uL9Wdw6j2RQ",
+      "video_url": "https://www.youtube.com/watch?v=uL9Wdw6j2RQ",
+      "title": "CP 8118 + KCSM 4895 + KCSM 4760 lead 114",
+      "published_at": "2026-12-18T18:47:55Z",
+      "date": "2026-12-18",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8118"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8118",
+          "raw": "CP 8118"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8118 + KCSM 4895 + KCSM 4760 lead 114",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
