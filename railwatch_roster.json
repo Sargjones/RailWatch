@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T11:28:59.369540Z",
-  "total_units": 702,
+  "generated_at": "2026-12-20T21:17:36.490752Z",
+  "total_units": 704,
   "min_sightings": 2,
   "by_road": {
-    "CN": 553,
+    "CN": 554,
     "VIA": 11,
-    "CP": 135,
+    "CP": 136,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -31507,6 +31507,53 @@
     },
     {
       "road": "CN",
+      "number": "7504",
+      "display": "CN 7504",
+      "sighting_count": 2,
+      "first_seen": "2026-08-07",
+      "last_seen": "2026-12-20",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 100"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-20",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=0Gi6QJ2WVtE",
+          "title": "FIRST SNOWFALL! CP 7504 heads south",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-08-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 100",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=RRV2pkd28nY",
+          "title": "Another Busy Evening On The CP Keewatin Subdivision w/ Tripl",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "7510",
       "display": "CN 7510",
       "sighting_count": 2,
@@ -40266,6 +40313,53 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=v1Op_VKXMnM",
           "title": "CP 7456 + CP 7490 lead CPKC 132 east",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "7504",
+      "display": "CP 7504",
+      "sighting_count": 2,
+      "first_seen": "2026-08-07",
+      "last_seen": "2026-12-20",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 100"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-20",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=0Gi6QJ2WVtE",
+          "title": "FIRST SNOWFALL! CP 7504 heads south",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 100",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=RRV2pkd28nY",
+          "title": "Another Busy Evening On The CP Keewatin Subdivision w/ Tripl",
           "source": "text_extraction"
         }
       ]

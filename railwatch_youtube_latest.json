@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T11:28:59.209976Z",
+  "generated_at": "2026-12-20T21:17:36.292378Z",
   "dedup_registry": {
-    "total": 1430,
+    "total": 1432,
     "by_channel": {
       "Trackside Ontario": 101,
       "Trackside Tyson": 183,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 32,
       "Brockville RailFan": 479,
-      "MJM Productions": 442,
+      "MJM Productions": 444,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 334,
-      "medium": 995,
+      "medium": 997,
       "low": 101,
       "meta": 0
     }
@@ -29,33 +29,18 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 3,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 4
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 1,
-      "skipped": 2,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 3
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 2,
-      "skipped": 3,
-      "high": 0,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 5
     },
     {
       "channel": "Trackside Tristan",
@@ -94,8 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 4
+      "videos": 2,
+      "skipped": 4,
+      "high": 0,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 2
     },
     {
       "channel": "Ontario Railman",
@@ -123,11 +113,85 @@
       "skipped": 0
     }
   ],
-  "total": 1430,
-  "new_this_run": 4,
+  "total": 1432,
+  "new_this_run": 2,
   "high_confidence": 334,
   "dg_likely": 251,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "DxgCBlmFX74",
+      "video_url": "https://www.youtube.com/watch?v=DxgCBlmFX74",
+      "title": "CP 8887 leads CPKC 421 thru Bolton",
+      "published_at": "2026-12-20T19:17:57Z",
+      "date": "2026-12-20",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8887",
+        "CPKC 421"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8887",
+          "raw": "CP 8887"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 421",
+          "raw": "CPKC 421"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8887 leads CPKC 421 thru Bolton",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "0Gi6QJ2WVtE",
+      "video_url": "https://www.youtube.com/watch?v=0Gi6QJ2WVtE",
+      "title": "FIRST SNOWFALL! CP 7504 heads south",
+      "published_at": "2026-12-20T13:24:52Z",
+      "date": "2026-12-20",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 7504"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 7504",
+          "raw": "CP 7504"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "FIRST SNOWFALL! CP 7504 heads south",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
