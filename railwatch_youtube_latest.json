@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T21:00:45.686086Z",
+  "generated_at": "2026-12-20T11:28:59.209976Z",
   "dedup_registry": {
-    "total": 1426,
+    "total": 1430,
     "by_channel": {
-      "Trackside Ontario": 100,
-      "Trackside Tyson": 182,
-      "Southern Ontario Railfan": 83,
+      "Trackside Ontario": 101,
+      "Trackside Tyson": 183,
+      "Southern Ontario Railfan": 85,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 32,
@@ -19,18 +19,18 @@
     },
     "by_confidence": {
       "high": 334,
-      "medium": 991,
+      "medium": 995,
       "low": 101,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-12T00:00:00Z",
+  "since": "2026-12-13T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
       "videos": 1,
-      "skipped": 2,
+      "skipped": 3,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
@@ -40,22 +40,22 @@
     {
       "channel": "Trackside Tyson",
       "videos": 1,
-      "skipped": 4,
+      "skipped": 2,
       "high": 0,
-      "medium": 0,
-      "low_meta": 1,
+      "medium": 1,
+      "low_meta": 0,
       "dg_likely": 0,
       "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
       "videos": 2,
-      "skipped": 2,
+      "skipped": 3,
       "high": 0,
       "medium": 2,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 2
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tristan",
@@ -74,13 +74,8 @@
     },
     {
       "channel": "Rail Fans Canada",
-      "videos": 1,
-      "skipped": 0,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 1
     },
     {
       "channel": "Brockville RailFan",
@@ -100,7 +95,7 @@
     {
       "channel": "MJM Productions",
       "videos": 0,
-      "skipped": 7
+      "skipped": 4
     },
     {
       "channel": "Ontario Railman",
@@ -110,7 +105,7 @@
     {
       "channel": "Winnipeg Railman",
       "videos": 0,
-      "skipped": 1
+      "skipped": 0
     },
     {
       "channel": "The Cando Railfan",
@@ -128,11 +123,89 @@
       "skipped": 0
     }
   ],
-  "total": 1426,
-  "new_this_run": 5,
+  "total": 1430,
+  "new_this_run": 4,
   "high_confidence": 334,
   "dg_likely": 251,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "0kfGY6n7KUI",
+      "video_url": "https://www.youtube.com/watch?v=0kfGY6n7KUI",
+      "title": "Saturday Morning at Bayview (First Snow \u2744\ufe0f) \u2022 December 19,  2026",
+      "published_at": "2026-12-19T22:57:53Z",
+      "date": "2026-12-19",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Saturday Morning at Bayview (First Snow \u2744\ufe0f) \u2022 December 19,  2026",
+      "description_chars": 126,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "9LTE-0RSreU",
+      "video_url": "https://www.youtube.com/watch?v=9LTE-0RSreU",
+      "title": "Two VIA Rail Trains Arriving/Departing Oshawa",
+      "published_at": "2026-12-19T21:15:46Z",
+      "date": "2026-12-19",
+      "location": "Oshawa",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.8971,
+      "lon": -78.8658,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Two VIA Rail Trains Arriving/Departing Oshawa",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "XVNEvDUUpXY",
+      "video_url": "https://www.youtube.com/watch?v=XVNEvDUUpXY",
+      "title": "VIA Rail Train Departing Oshawa ",
+      "published_at": "2026-12-19T21:14:00Z",
+      "date": "2026-12-19",
+      "location": "Oshawa",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.8971,
+      "lon": -78.8658,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "VIA Rail Train Departing Oshawa ",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
@@ -330,6 +403,32 @@
       "description_chars": 0,
       "consist": null,
       "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "FXlY9nX9j6k",
+      "video_url": "https://www.youtube.com/watch?v=FXlY9nX9j6k",
+      "title": "BIG LASHUP PULLS GRAIN TRAIN THRU CURVES ALONG TRANS CANADA HWY",
+      "published_at": "2026-12-17T19:46:17Z",
+      "date": "2026-12-17",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "hopper",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "BIG LASHUP PULLS GRAIN TRAIN THRU CURVES ALONG TRANS CANADA HWY",
+      "description_chars": 429,
+      "consist": null,
+      "location_source": "none"
     },
     {
       "source": "youtube",
