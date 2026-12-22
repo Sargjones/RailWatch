@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:19:35.956459Z",
+  "generated_at": "2026-12-22T22:51:15.593276Z",
   "dedup_registry": {
-    "total": 1440,
+    "total": 1445,
     "by_channel": {
       "Trackside Ontario": 103,
       "Trackside Tyson": 183,
@@ -9,8 +9,8 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 33,
-      "Brockville RailFan": 483,
-      "MJM Productions": 445,
+      "Brockville RailFan": 485,
+      "MJM Productions": 448,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -18,8 +18,8 @@
       "Ontario Northland Railfan": 6
     },
     "by_confidence": {
-      "high": 338,
-      "medium": 1001,
+      "high": 339,
+      "medium": 1005,
       "low": 101,
       "meta": 0
     }
@@ -29,13 +29,8 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 2,
-      "skipped": 3,
-      "high": 0,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 5
     },
     {
       "channel": "Trackside Tyson",
@@ -69,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 12
+      "videos": 2,
+      "skipped": 12,
+      "high": 1,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,8 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 5
+      "videos": 3,
+      "skipped": 5,
+      "high": 0,
+      "medium": 3,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 3
     },
     {
       "channel": "Ontario Railman",
@@ -113,11 +118,241 @@
       "skipped": 0
     }
   ],
-  "total": 1440,
-  "new_this_run": 2,
-  "high_confidence": 338,
-  "dg_likely": 254,
+  "total": 1445,
+  "new_this_run": 5,
+  "high_confidence": 339,
+  "dg_likely": 255,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "X6_FntyWquA",
+      "video_url": "https://www.youtube.com/watch?v=X6_FntyWquA",
+      "title": "CPKC 132 flying under the mile 21.1 signals",
+      "published_at": "2026-12-22T18:36:44Z",
+      "date": "2026-12-22",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 132"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 132",
+          "raw": "CPKC 132"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CPKC 132 flying under the mile 21.1 signals",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "yurr1t6FWRc",
+      "video_url": "https://www.youtube.com/watch?v=yurr1t6FWRc",
+      "title": "KCSM 4753 + KCS 4041 lead CPKC 236",
+      "published_at": "2026-12-22T18:35:24Z",
+      "date": "2026-12-22",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 236"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 236",
+          "raw": "CPKC 236"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "KCSM 4753 + KCS 4041 lead CPKC 236",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "MiZQkDX4Cuk",
+      "video_url": "https://www.youtube.com/watch?v=MiZQkDX4Cuk",
+      "title": "CP 8159 + CP 8621 lead CPKC 135 west",
+      "published_at": "2026-12-22T17:22:38Z",
+      "date": "2026-12-22",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8159",
+        "CP 8621",
+        "CPKC 135"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8159",
+          "raw": "CP 8159"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 8621",
+          "raw": "CP 8621"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 135",
+          "raw": "CPKC 135"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8159 + CP 8621 lead CPKC 135 west",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "_-G9p5ZOorA",
+      "video_url": "https://www.youtube.com/watch?v=_-G9p5ZOorA",
+      "title": "VIA Train 61 Westbound December 22, 2026",
+      "published_at": "2026-12-22T14:25:35Z",
+      "date": "2026-12-22",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound December 22, 2026",
+      "description_chars": 179,
+      "consist": {
+        "coaches": [
+          "Speed: 60 mph at detector 124"
+        ],
+        "car_count": 1,
+        "consist_type": "passenger",
+        "speed_kmh": 97,
+        "speed_raw": "60 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:47",
+        "observed_tz": "EST",
+        "temperature_c": -2,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-22T08:47-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "1qxttKo4_XI",
+      "video_url": "https://www.youtube.com/watch?v=1qxttKo4_XI",
+      "title": "CN Train 731 Westbound December 22, 2026",
+      "published_at": "2026-12-22T14:21:42Z",
+      "date": "2026-12-22",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3887",
+        "CN 3955"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 731",
+          "raw": "CN Train 731"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3887",
+          "raw": "CN 3887"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3955",
+          "raw": "CN 3955"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 731 Westbound December 22, 2026",
+      "description_chars": 189,
+      "consist": {
+        "engines": [
+          "CN 3887"
+        ],
+        "dpu": [
+          "CN 3955"
+        ],
+        "car_count": 209,
+        "consist_type": "freight",
+        "speed_kmh": 58,
+        "speed_raw": "36 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:28",
+        "observed_tz": "EST",
+        "temperature_c": -3,
+        "origin": "St. John NB",
+        "destination": "Yarbo SK"
+      },
+      "observed_at": "2026-12-22T08:28-05:00",
+      "origin": "St. John NB",
+      "destination": "Yarbo SK",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",

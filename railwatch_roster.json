@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:19:36.125901Z",
+  "generated_at": "2026-12-22T22:51:15.800794Z",
   "total_units": 709,
   "min_sightings": 2,
   "by_road": {
@@ -923,6 +923,161 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=tALiqTGcKDQ",
           "title": "CN Train 368 Starting Their Lift, July 15, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "3955",
+      "display": "CN 3955",
+      "sighting_count": 10,
+      "first_seen": "2026-07-03",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 731",
+        "CN 368",
+        "CN 322"
+      ],
+      "dpu_confirmed": true,
+      "roles_seen": [
+        "unknown",
+        "dpu",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 731",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=1qxttKo4_XI",
+          "title": "CN Train 731 Westbound December 22, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 731",
+          "direction": "West",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=1qxttKo4_XI",
+          "title": "CN Train 731 Westbound December 22, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-11-16",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 731",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=kz02eQHFfhI",
+          "title": "CN Train 731 Westbound November 16, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-16",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 731",
+          "direction": "West",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=kz02eQHFfhI",
+          "title": "CN Train 731 Westbound November 16, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-10-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=F3lTjLChw3k",
+          "title": "CN Train 368 Eastbound October 19, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": "East",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=F3lTjLChw3k",
+          "title": "CN Train 368 Eastbound October 19, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-10-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=qbbn0vWzWSA",
+          "title": "CN Train 368 Lifting October 19, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 368",
+          "direction": null,
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=qbbn0vWzWSA",
+          "title": "CN Train 368 Lifting October 19, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-07-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=b-ZeU1tmD98",
+          "title": "CN Train 322 Eastbound July 3, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 322",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=b-ZeU1tmD98",
+          "title": "CN Train 322 Eastbound July 3, 2026",
           "source": "description_structured"
         }
       ]
@@ -2135,135 +2290,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=b6iBAeHqGMQ",
           "title": "CN Train 730 Eastbound June 23, 2026",
-          "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "3955",
-      "display": "CN 3955",
-      "sighting_count": 8,
-      "first_seen": "2026-07-03",
-      "last_seen": "2026-11-16",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "CN 731",
-        "CN 368",
-        "CN 322"
-      ],
-      "dpu_confirmed": true,
-      "roles_seen": [
-        "unknown",
-        "lead",
-        "dpu"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-16",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 731",
-          "direction": "West",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=kz02eQHFfhI",
-          "title": "CN Train 731 Westbound November 16, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-16",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 731",
-          "direction": "West",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=kz02eQHFfhI",
-          "title": "CN Train 731 Westbound November 16, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-10-19",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=F3lTjLChw3k",
-          "title": "CN Train 368 Eastbound October 19, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-19",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": "East",
-          "role": "dpu",
-          "dpu": true,
-          "video_url": "https://www.youtube.com/watch?v=F3lTjLChw3k",
-          "title": "CN Train 368 Eastbound October 19, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-10-19",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=qbbn0vWzWSA",
-          "title": "CN Train 368 Lifting October 19, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-19",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 368",
-          "direction": null,
-          "role": "dpu",
-          "dpu": true,
-          "video_url": "https://www.youtube.com/watch?v=qbbn0vWzWSA",
-          "title": "CN Train 368 Lifting October 19, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-07-03",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 322",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=b-ZeU1tmD98",
-          "title": "CN Train 322 Eastbound July 3, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-03",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 322",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=b-ZeU1tmD98",
-          "title": "CN Train 322 Eastbound July 3, 2026",
           "source": "description_structured"
         }
       ]
@@ -12946,6 +12972,80 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=5qCZnT2cyzU",
           "title": "CN Train 322 Setting Off September 8, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "3887",
+      "display": "CN 3887",
+      "sighting_count": 4,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 731",
+        "CN 730"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 731",
+          "direction": "West",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=1qxttKo4_XI",
+          "title": "CN Train 731 Westbound December 22, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 731",
+          "direction": "West",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=1qxttKo4_XI",
+          "title": "CN Train 731 Westbound December 22, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-12-11",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UCf0EkI79oA",
+          "title": "CN Train 730 Eastbound December 11, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-11",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=UCf0EkI79oA",
+          "title": "CN Train 730 Eastbound December 11, 2026",
           "source": "description_structured"
         }
       ]
@@ -29233,53 +29333,6 @@
     },
     {
       "road": "CN",
-      "number": "3887",
-      "display": "CN 3887",
-      "sighting_count": 2,
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 730"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-11",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=UCf0EkI79oA",
-          "title": "CN Train 730 Eastbound December 11, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-12-11",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=UCf0EkI79oA",
-          "title": "CN Train 730 Eastbound December 11, 2026",
-          "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
       "number": "3899",
       "display": "CN 3899",
       "sighting_count": 2,
@@ -35637,6 +35690,107 @@
     },
     {
       "road": "CP",
+      "number": "8621",
+      "display": "CP 8621",
+      "sighting_count": 6,
+      "first_seen": "2026-07-21",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "CN 119",
+        "CN 132"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=MiZQkDX4Cuk",
+          "title": "CP 8159 + CP 8621 lead CPKC 135 west",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 119",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=GZ7M_WMCsrM",
+          "title": "Railfanning CPKC at Kleinburg, ON (OCT 23, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4N_qW7M2_rk",
+          "title": "CP 3023 + CP 4427 + CP 8621 lead H17",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-12",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=gxnQK03bXnk",
+          "title": "CP 8621 + KCSM 4914 rip through Milton",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-21",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 132",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=P1pObQVxInU",
+          "title": "AC4400 LEADERS! Railfanning at Pickering, ON (JUL 21, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-21",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=e0OdcxnKlU0",
+          "title": "CP 8621 + CP 8637 lead CPKC H19 east",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "4432",
       "display": "CP 4432",
       "sighting_count": 5,
@@ -35984,93 +36138,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=tfkrf55csZA",
           "title": "HERITAGE! Railfanning around Barrie, ON (JUN 14, 2026)",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
-      "number": "8621",
-      "display": "CP 8621",
-      "sighting_count": 5,
-      "first_seen": "2026-07-21",
-      "last_seen": "2026-10-23",
-      "corridors": [
-        "CN Kingston/Oakville Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 119",
-        "CN 132"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-10-23",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 119",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=GZ7M_WMCsrM",
-          "title": "Railfanning CPKC at Kleinburg, ON (OCT 23, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=4N_qW7M2_rk",
-          "title": "CP 3023 + CP 4427 + CP 8621 lead H17",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-12",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=gxnQK03bXnk",
-          "title": "CP 8621 + KCSM 4914 rip through Milton",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-21",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 132",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=P1pObQVxInU",
-          "title": "AC4400 LEADERS! Railfanning at Pickering, ON (JUL 21, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-21",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=e0OdcxnKlU0",
-          "title": "CP 8621 + CP 8637 lead CPKC H19 east",
           "source": "text_extraction"
         }
       ]
