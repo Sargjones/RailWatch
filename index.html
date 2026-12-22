@@ -1138,16 +1138,17 @@ function renderMap() {
     zoomControl: true,
   });
 
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    attribution: '© OpenStreetMap · © CARTO',
+  // OpenStreetMap standard tiles (CARTO basemaps now require an API key).
+  // Darkened with the CSS filter below to match the RailWatch theme.
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     maxZoom: 19,
-    subdomains: 'abcd',
   }).addTo(map);
 
   if (!document.getElementById('map-water-filter')) {
     const s = document.createElement('style');
     s.id = 'map-water-filter';
-    s.textContent = '#corridor-map .leaflet-tile-pane { filter: brightness(1.18) saturate(1.5); }';
+    s.textContent = '#corridor-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.35); }';
     document.head.appendChild(s);
   }
 
