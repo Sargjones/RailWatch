@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T12:58:17.280414Z",
-  "total_units": 715,
+  "generated_at": "2026-12-23T22:42:18.122805Z",
+  "total_units": 718,
   "min_sightings": 2,
   "by_road": {
-    "CN": 560,
+    "CN": 561,
     "VIA": 11,
-    "CP": 141,
+    "CP": 143,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -12606,6 +12606,82 @@
     },
     {
       "road": "CN",
+      "number": "3399",
+      "display": "CN 3399",
+      "sighting_count": 4,
+      "first_seen": "2026-06-23",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "M394",
+        "CN 109",
+        "CN 730"
+      ],
+      "dpu_confirmed": true,
+      "roles_seen": [
+        "unknown",
+        "dpu"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "M394",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7uxbGxh2CV4",
+          "title": "CN 3399 + CN 2857 lead CN M394 east",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-06-29",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 109",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=T0tBoWJGz3E",
+          "title": "CN Train 109 Westbound Meets CN Train 368 Eastbound June 29,",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-06-23",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=b6iBAeHqGMQ",
+          "title": "CN Train 730 Eastbound June 23, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-06-23",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "dpu",
+          "dpu": true,
+          "video_url": "https://www.youtube.com/watch?v=b6iBAeHqGMQ",
+          "title": "CN Train 730 Eastbound June 23, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "3401",
       "display": "CN 3401",
       "sighting_count": 4,
@@ -16802,6 +16878,67 @@
     },
     {
       "road": "CN",
+      "number": "2857",
+      "display": "CN 2857",
+      "sighting_count": 3,
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "M394",
+        "CN 278"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "M394",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7uxbGxh2CV4",
+          "title": "CN 3399 + CN 2857 lead CN M394 east",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-04",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 278",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=HnRVvjYySQM",
+          "title": "CN Train 278 Eastbound November 4, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-04",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 278",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=HnRVvjYySQM",
+          "title": "CN Train 278 Eastbound November 4, 2026",
+          "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "2867",
       "display": "CN 2867",
       "sighting_count": 3,
@@ -18757,68 +18894,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=kkUJdpd5mkY",
           "title": "CN Train 310 Eastbound July 28, 2026",
-          "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "3399",
-      "display": "CN 3399",
-      "sighting_count": 3,
-      "first_seen": "2026-06-23",
-      "last_seen": "2026-06-29",
-      "corridors": [
-        "CN Kingston/Oakville Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 109",
-        "CN 730"
-      ],
-      "dpu_confirmed": true,
-      "roles_seen": [
-        "unknown",
-        "dpu"
-      ],
-      "sightings": [
-        {
-          "date": "2026-06-29",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 109",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=T0tBoWJGz3E",
-          "title": "CN Train 109 Westbound Meets CN Train 368 Eastbound June 29,",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-06-23",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=b6iBAeHqGMQ",
-          "title": "CN Train 730 Eastbound June 23, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-06-23",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "dpu",
-          "dpu": true,
-          "video_url": "https://www.youtube.com/watch?v=b6iBAeHqGMQ",
-          "title": "CN Train 730 Eastbound June 23, 2026",
           "source": "description_structured"
         }
       ]
@@ -21151,6 +21226,63 @@
           "video_url": "https://www.youtube.com/watch?v=SMK86J70yq0",
           "title": "Quartet of CN Freight Trains over Bridges and Curves Near Sc",
           "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "8637",
+      "display": "CN 8637",
+      "sighting_count": 3,
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub"
+      ],
+      "trains_led": [],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=i8WycxuxGxg",
+          "title": "CP 8637 + CP 6055 + CP 6242 lead H17",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-11-26",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=-t2lS6elcZg",
+          "title": "K5LA HORN! CP 8637 at Palgrave, ON (NOV 26, 2026)",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-11-26",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=eK8yMqNqrHg",
+          "title": "CP 8637 blasting its K5LA horn thru Palgrave",
+          "source": "symbol_extraction"
         }
       ]
     },
@@ -24479,53 +24611,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=OasOTFp84ec",
           "title": "CN Train X126 Eastbound September 24, 2026",
-          "source": "description_structured"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "2857",
-      "display": "CN 2857",
-      "sighting_count": 2,
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 278"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-04",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 278",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=HnRVvjYySQM",
-          "title": "CN Train 278 Eastbound November 4, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-04",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 278",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=HnRVvjYySQM",
-          "title": "CN Train 278 Eastbound November 4, 2026",
           "source": "description_structured"
         }
       ]
@@ -33450,50 +33535,6 @@
     },
     {
       "road": "CN",
-      "number": "8637",
-      "display": "CN 8637",
-      "sighting_count": 2,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "corridors": [
-        "CN Kingston Sub"
-      ],
-      "trains_led": [],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-26",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=-t2lS6elcZg",
-          "title": "K5LA HORN! CP 8637 at Palgrave, ON (NOV 26, 2026)",
-          "source": "symbol_extraction"
-        },
-        {
-          "date": "2026-11-26",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=eK8yMqNqrHg",
-          "title": "CP 8637 blasting its K5LA horn thru Palgrave",
-          "source": "symbol_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
       "number": "8648",
       "display": "CN 8648",
       "sighting_count": 2,
@@ -34060,6 +34101,54 @@
           "video_url": "https://www.youtube.com/watch?v=Urg_odAJ3T4",
           "title": "CN Train 278 Eastbound November 3, 2026",
           "source": "description_structured"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "8871",
+      "display": "CN 8871",
+      "sighting_count": 2,
+      "first_seen": "2026-08-26",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub",
+        "CPKC MacTier Sub"
+      ],
+      "trains_led": [
+        "CN 420",
+        "CN 100"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 420",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=OkNmjiYaIrI",
+          "title": "CP 8871 leads CPKC 420 south in the rain",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-08-26",
+          "location": "MacTier",
+          "subdivision": "CPKC MacTier Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 100",
+          "direction": "South",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=5aXBZqt3xVk",
+          "title": "Chasing CP 9804 AC4400CW south on the Mactier sub (AUG 26, 2",
+          "source": "symbol_extraction"
         }
       ]
     },
@@ -35899,6 +35988,106 @@
     },
     {
       "road": "CP",
+      "number": "8637",
+      "display": "CP 8637",
+      "sighting_count": 6,
+      "first_seen": "2026-07-21",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 119",
+        "CN 132"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=i8WycxuxGxg",
+          "title": "CP 8637 + CP 6055 + CP 6242 lead H17",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-26",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=-t2lS6elcZg",
+          "title": "K5LA HORN! CP 8637 at Palgrave, ON (NOV 26, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-26",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=eK8yMqNqrHg",
+          "title": "CP 8637 blasting its K5LA horn thru Palgrave",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 119",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=GZ7M_WMCsrM",
+          "title": "Railfanning CPKC at Kleinburg, ON (OCT 23, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-21",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 132",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=P1pObQVxInU",
+          "title": "AC4400 LEADERS! Railfanning at Pickering, ON (JUL 21, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-21",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=e0OdcxnKlU0",
+          "title": "CP 8621 + CP 8637 lead CPKC H19 east",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "4432",
       "display": "CP 4432",
       "sighting_count": 5,
@@ -36246,93 +36435,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=tfkrf55csZA",
           "title": "HERITAGE! Railfanning around Barrie, ON (JUN 14, 2026)",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
-      "number": "8637",
-      "display": "CP 8637",
-      "sighting_count": 5,
-      "first_seen": "2026-07-21",
-      "last_seen": "2026-11-26",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "CN 119",
-        "CN 132"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-11-26",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=-t2lS6elcZg",
-          "title": "K5LA HORN! CP 8637 at Palgrave, ON (NOV 26, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-11-26",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=eK8yMqNqrHg",
-          "title": "CP 8637 blasting its K5LA horn thru Palgrave",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-23",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 119",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=GZ7M_WMCsrM",
-          "title": "Railfanning CPKC at Kleinburg, ON (OCT 23, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-21",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 132",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=P1pObQVxInU",
-          "title": "AC4400 LEADERS! Railfanning at Pickering, ON (JUL 21, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-21",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=e0OdcxnKlU0",
-          "title": "CP 8621 + CP 8637 lead CPKC H19 east",
           "source": "text_extraction"
         }
       ]
@@ -39806,6 +39908,50 @@
     },
     {
       "road": "CP",
+      "number": "6242",
+      "display": "CP 6242",
+      "sighting_count": 2,
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub"
+      ],
+      "trains_led": [],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=i8WycxuxGxg",
+          "title": "CP 8637 + CP 6055 + CP 6242 lead H17",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-11-19",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=I_yqd5ZEUY0",
+          "title": "CP 6242 + CP 6256 departing Palgrave south",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "6256",
       "display": "CP 6256",
       "sighting_count": 2,
@@ -42533,6 +42679,54 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=dSleYfJRkWE",
           "title": "CP 8847 non-CPKC unit leads CPKC 114",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "8871",
+      "display": "CP 8871",
+      "sighting_count": 2,
+      "first_seen": "2026-08-26",
+      "last_seen": "2026-12-23",
+      "corridors": [
+        "CN Kingston Sub",
+        "CPKC MacTier Sub"
+      ],
+      "trains_led": [
+        "CN 420",
+        "CN 100"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 420",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=OkNmjiYaIrI",
+          "title": "CP 8871 leads CPKC 420 south in the rain",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-26",
+          "location": "MacTier",
+          "subdivision": "CPKC MacTier Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 100",
+          "direction": "South",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=5aXBZqt3xVk",
+          "title": "Chasing CP 9804 AC4400CW south on the Mactier sub (AUG 26, 2",
           "source": "text_extraction"
         }
       ]

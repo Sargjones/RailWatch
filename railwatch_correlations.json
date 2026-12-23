@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:58:17.205733Z",
+  "generated_at": "2026-12-23T22:42:18.070090Z",
   "total": 65,
   "cross_observer": 4,
   "chase": 61,
@@ -1162,7 +1162,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-23T12:58:17.203547Z",
+      "correlated_at": "2026-12-23T22:42:18.068770Z",
       "confidence": "medium"
     },
     {
@@ -1207,7 +1207,7 @@
       "consist_delta": null,
       "commodity": "hopper",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204343Z",
+      "correlated_at": "2026-12-23T22:42:18.069264Z",
       "confidence": "medium"
     },
     {
@@ -1252,7 +1252,7 @@
       "consist_delta": null,
       "commodity": "intermodal",
       "dg_likely": true,
-      "correlated_at": "2026-12-23T12:58:17.204449Z",
+      "correlated_at": "2026-12-23T22:42:18.069333Z",
       "confidence": "medium"
     },
     {
@@ -1302,7 +1302,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-23T12:58:17.204835Z",
+      "correlated_at": "2026-12-23T22:42:18.069545Z",
       "confidence": "medium"
     },
     {
@@ -1352,9 +1352,144 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-23T12:58:17.204047Z",
+      "correlated_at": "2026-12-23T22:42:18.069082Z",
       "confidence": "low",
       "split_suspected": true
+    },
+    {
+      "symbol": "Z148",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "IC 2719",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=OLhJDNCvVrw",
+        "title": "IC 2719 + CN 8364 lead CN Z148 east"
+      },
+      "sighting_b": {
+        "location": "Aldershot",
+        "date": "2026-05-30",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
+        "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)"
+      },
+      "transit": {
+        "distance_km": 48.2,
+        "elapsed_hours": 6.52,
+        "avg_speed_kmh": 7.4,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "West",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-23T22:42:18.068514Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "Z148",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "2026-06-28",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=fGNNjIQCidk",
+        "title": "CN 8952 GTW heritage leads CM Z148"
+      },
+      "sighting_b": {
+        "location": "Brampton",
+        "date": "2026-06-28",
+        "observed_at": "2026-06-28T4:06",
+        "time_precision": "observed",
+        "channel": "MJM Productions",
+        "direction": "East",
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=CDSgy8rDZWQ",
+        "title": "GTW HERITAGE! CN 8952 at Mount Pleasant (JUN 28, 2026)"
+      },
+      "transit": {
+        "distance_km": 31.4,
+        "elapsed_hours": 5.48,
+        "avg_speed_kmh": 5.7,
+        "speed_plausible": false,
+        "consist_profile": "Automotive rack train",
+        "inferred_direction": "West",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "auto_rack",
+      "dg_likely": false,
+      "correlated_at": "2026-12-23T22:42:18.068537Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "M394",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "CN 2996",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=8Hnfdl1f9J0",
+        "title": "CN 2996 + CN 3086 lead CN M394"
+      },
+      "sighting_b": {
+        "location": "Aldershot",
+        "date": "2026-05-30",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
+        "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)"
+      },
+      "transit": {
+        "distance_km": 48.2,
+        "elapsed_hours": 6.67,
+        "avg_speed_kmh": 7.2,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "West",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-23T22:42:18.068559Z",
+      "confidence": "low"
     },
     {
       "symbol": "CN61",
@@ -1398,7 +1533,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203461Z",
+      "correlated_at": "2026-12-23T22:42:18.068731Z",
       "confidence": "low"
     },
     {
@@ -1448,7 +1583,7 @@
       },
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203491Z",
+      "correlated_at": "2026-12-23T22:42:18.068738Z",
       "confidence": "low"
     },
     {
@@ -1498,7 +1633,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203709Z",
+      "correlated_at": "2026-12-23T22:42:18.068865Z",
       "confidence": "low"
     },
     {
@@ -1548,7 +1683,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203802Z",
+      "correlated_at": "2026-12-23T22:42:18.068924Z",
       "confidence": "low"
     },
     {
@@ -1598,7 +1733,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203813Z",
+      "correlated_at": "2026-12-23T22:42:18.068931Z",
       "confidence": "low"
     },
     {
@@ -1648,7 +1783,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203823Z",
+      "correlated_at": "2026-12-23T22:42:18.068937Z",
       "confidence": "low"
     },
     {
@@ -1698,7 +1833,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203833Z",
+      "correlated_at": "2026-12-23T22:42:18.068964Z",
       "confidence": "low"
     },
     {
@@ -1748,7 +1883,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203845Z",
+      "correlated_at": "2026-12-23T22:42:18.068970Z",
       "confidence": "low"
     },
     {
@@ -1798,7 +1933,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203855Z",
+      "correlated_at": "2026-12-23T22:42:18.068976Z",
       "confidence": "low"
     },
     {
@@ -1848,7 +1983,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203890Z",
+      "correlated_at": "2026-12-23T22:42:18.068984Z",
       "confidence": "low"
     },
     {
@@ -1898,7 +2033,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.203913Z",
+      "correlated_at": "2026-12-23T22:42:18.068993Z",
       "confidence": "low"
     },
     {
@@ -1948,7 +2083,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-23T12:58:17.204062Z",
+      "correlated_at": "2026-12-23T22:42:18.069089Z",
       "confidence": "low"
     },
     {
@@ -1993,7 +2128,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204150Z",
+      "correlated_at": "2026-12-23T22:42:18.069142Z",
       "confidence": "low"
     },
     {
@@ -2038,7 +2173,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204163Z",
+      "correlated_at": "2026-12-23T22:42:18.069150Z",
       "confidence": "low"
     },
     {
@@ -2083,7 +2218,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204173Z",
+      "correlated_at": "2026-12-23T22:42:18.069157Z",
       "confidence": "low"
     },
     {
@@ -2128,7 +2263,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204184Z",
+      "correlated_at": "2026-12-23T22:42:18.069163Z",
       "confidence": "low"
     },
     {
@@ -2173,7 +2308,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204216Z",
+      "correlated_at": "2026-12-23T22:42:18.069183Z",
       "confidence": "low"
     },
     {
@@ -2218,7 +2353,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204352Z",
+      "correlated_at": "2026-12-23T22:42:18.069271Z",
       "confidence": "low"
     },
     {
@@ -2263,7 +2398,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204362Z",
+      "correlated_at": "2026-12-23T22:42:18.069276Z",
       "confidence": "low"
     },
     {
@@ -2308,7 +2443,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204408Z",
+      "correlated_at": "2026-12-23T22:42:18.069306Z",
       "confidence": "low"
     },
     {
@@ -2353,7 +2488,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204418Z",
+      "correlated_at": "2026-12-23T22:42:18.069313Z",
       "confidence": "low"
     },
     {
@@ -2398,7 +2533,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204495Z",
+      "correlated_at": "2026-12-23T22:42:18.069362Z",
       "confidence": "low"
     },
     {
@@ -2443,7 +2578,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204532Z",
+      "correlated_at": "2026-12-23T22:42:18.069383Z",
       "confidence": "low"
     },
     {
@@ -2488,7 +2623,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204580Z",
+      "correlated_at": "2026-12-23T22:42:18.069416Z",
       "confidence": "medium"
     },
     {
@@ -2533,7 +2668,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204593Z",
+      "correlated_at": "2026-12-23T22:42:18.069423Z",
       "confidence": "medium"
     },
     {
@@ -2578,7 +2713,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204604Z",
+      "correlated_at": "2026-12-23T22:42:18.069429Z",
       "confidence": "low"
     },
     {
@@ -2623,97 +2758,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204613Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "Z148",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "IC 2719",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=OLhJDNCvVrw",
-        "title": "IC 2719 + CN 8364 lead CN Z148 east"
-      },
-      "sighting_b": {
-        "location": "Aldershot",
-        "date": "2026-05-30",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
-        "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)"
-      },
-      "transit": {
-        "distance_km": 48.2,
-        "elapsed_hours": 6.52,
-        "avg_speed_kmh": 7.4,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "West",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204656Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "Z148",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "2026-06-28",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=fGNNjIQCidk",
-        "title": "CN 8952 GTW heritage leads CM Z148"
-      },
-      "sighting_b": {
-        "location": "Brampton",
-        "date": "2026-06-28",
-        "observed_at": "2026-06-28T4:06",
-        "time_precision": "observed",
-        "channel": "MJM Productions",
-        "direction": "East",
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=CDSgy8rDZWQ",
-        "title": "GTW HERITAGE! CN 8952 at Mount Pleasant (JUN 28, 2026)"
-      },
-      "transit": {
-        "distance_km": 31.4,
-        "elapsed_hours": 5.48,
-        "avg_speed_kmh": 5.7,
-        "speed_plausible": false,
-        "consist_profile": "Automotive rack train",
-        "inferred_direction": "West",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "auto_rack",
-      "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204667Z",
+      "correlated_at": "2026-12-23T22:42:18.069435Z",
       "confidence": "low"
     },
     {
@@ -2758,7 +2803,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204698Z",
+      "correlated_at": "2026-12-23T22:42:18.069462Z",
       "confidence": "low"
     },
     {
@@ -2803,7 +2848,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204745Z",
+      "correlated_at": "2026-12-23T22:42:18.069491Z",
       "confidence": "low"
     },
     {
@@ -2848,7 +2893,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204764Z",
+      "correlated_at": "2026-12-23T22:42:18.069502Z",
       "confidence": "low"
     },
     {
@@ -2893,7 +2938,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204782Z",
+      "correlated_at": "2026-12-23T22:42:18.069513Z",
       "confidence": "low"
     },
     {
@@ -2938,7 +2983,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204800Z",
+      "correlated_at": "2026-12-23T22:42:18.069524Z",
       "confidence": "low"
     },
     {
@@ -2983,7 +3028,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204924Z",
+      "correlated_at": "2026-12-23T22:42:18.069579Z",
       "confidence": "low"
     },
     {
@@ -3028,7 +3073,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.204940Z",
+      "correlated_at": "2026-12-23T22:42:18.069587Z",
       "confidence": "low"
     },
     {
@@ -3073,7 +3118,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205017Z",
+      "correlated_at": "2026-12-23T22:42:18.069621Z",
       "confidence": "low"
     },
     {
@@ -3118,7 +3163,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205030Z",
+      "correlated_at": "2026-12-23T22:42:18.069626Z",
       "confidence": "low"
     },
     {
@@ -3163,7 +3208,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205041Z",
+      "correlated_at": "2026-12-23T22:42:18.069633Z",
       "confidence": "low"
     },
     {
@@ -3208,7 +3253,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205086Z",
+      "correlated_at": "2026-12-23T22:42:18.069660Z",
       "confidence": "low"
     },
     {
@@ -3253,7 +3298,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205106Z",
+      "correlated_at": "2026-12-23T22:42:18.069672Z",
       "confidence": "low"
     },
     {
@@ -3298,7 +3343,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205121Z",
+      "correlated_at": "2026-12-23T22:42:18.069680Z",
       "confidence": "low"
     },
     {
@@ -3343,7 +3388,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205135Z",
+      "correlated_at": "2026-12-23T22:42:18.069688Z",
       "confidence": "low"
     },
     {
@@ -3388,7 +3433,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205157Z",
+      "correlated_at": "2026-12-23T22:42:18.069701Z",
       "confidence": "low"
     },
     {
@@ -3433,52 +3478,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205175Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "M394",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "CN 2996",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=8Hnfdl1f9J0",
-        "title": "CN 2996 + CN 3086 lead CN M394"
-      },
-      "sighting_b": {
-        "location": "Aldershot",
-        "date": "2026-05-30",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
-        "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)"
-      },
-      "transit": {
-        "distance_km": 48.2,
-        "elapsed_hours": 6.67,
-        "avg_speed_kmh": 7.2,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "West",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205204Z",
+      "correlated_at": "2026-12-23T22:42:18.069711Z",
       "confidence": "low"
     },
     {
@@ -3523,7 +3523,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205234Z",
+      "correlated_at": "2026-12-23T22:42:18.069737Z",
       "confidence": "low"
     },
     {
@@ -3568,7 +3568,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205252Z",
+      "correlated_at": "2026-12-23T22:42:18.069749Z",
       "confidence": "low"
     },
     {
@@ -3613,7 +3613,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205267Z",
+      "correlated_at": "2026-12-23T22:42:18.069755Z",
       "confidence": "medium"
     },
     {
@@ -3658,7 +3658,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205296Z",
+      "correlated_at": "2026-12-23T22:42:18.069775Z",
       "confidence": "low"
     },
     {
@@ -3703,7 +3703,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205308Z",
+      "correlated_at": "2026-12-23T22:42:18.069782Z",
       "confidence": "low"
     },
     {
@@ -3748,7 +3748,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205321Z",
+      "correlated_at": "2026-12-23T22:42:18.069790Z",
       "confidence": "low"
     },
     {
@@ -3793,7 +3793,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205333Z",
+      "correlated_at": "2026-12-23T22:42:18.069798Z",
       "confidence": "low"
     },
     {
@@ -3838,7 +3838,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205349Z",
+      "correlated_at": "2026-12-23T22:42:18.069806Z",
       "confidence": "low"
     },
     {
@@ -3883,7 +3883,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205362Z",
+      "correlated_at": "2026-12-23T22:42:18.069813Z",
       "confidence": "low"
     },
     {
@@ -3928,7 +3928,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205374Z",
+      "correlated_at": "2026-12-23T22:42:18.069820Z",
       "confidence": "low"
     },
     {
@@ -3973,7 +3973,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205418Z",
+      "correlated_at": "2026-12-23T22:42:18.069851Z",
       "confidence": "low"
     },
     {
@@ -4018,7 +4018,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205559Z",
+      "correlated_at": "2026-12-23T22:42:18.069959Z",
       "confidence": "low"
     },
     {
@@ -4063,7 +4063,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205579Z",
+      "correlated_at": "2026-12-23T22:42:18.069969Z",
       "confidence": "low"
     },
     {
@@ -4108,7 +4108,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-23T12:58:17.205591Z",
+      "correlated_at": "2026-12-23T22:42:18.069977Z",
       "confidence": "low"
     }
   ]

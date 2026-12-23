@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T12:58:17.079189Z",
+  "generated_at": "2026-12-23T22:42:17.976794Z",
   "dedup_registry": {
-    "total": 1449,
+    "total": 1455,
     "by_channel": {
       "Trackside Ontario": 103,
       "Trackside Tyson": 185,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 33,
       "Brockville RailFan": 485,
-      "MJM Productions": 450,
+      "MJM Productions": 456,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 339,
-      "medium": 1009,
+      "medium": 1015,
       "low": 101,
       "meta": 0
     }
@@ -34,13 +34,8 @@
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 2,
-      "skipped": 2,
-      "high": 0,
-      "medium": 2,
-      "low_meta": 0,
-      "dg_likely": 1,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 4
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -84,13 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 2,
-      "skipped": 8,
+      "videos": 6,
+      "skipped": 10,
       "high": 0,
-      "medium": 2,
+      "medium": 6,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 5
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +113,239 @@
       "skipped": 0
     }
   ],
-  "total": 1449,
-  "new_this_run": 4,
+  "total": 1455,
+  "new_this_run": 6,
   "high_confidence": 339,
   "dg_likely": 256,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "akaRuib2t3Y",
+      "video_url": "https://www.youtube.com/watch?v=akaRuib2t3Y",
+      "title": "Railfanning North of the Greater Toronto Area (DEC 23, 2026)",
+      "published_at": "2026-12-23T21:46:33Z",
+      "date": "2026-12-23",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Railfanning North of the Greater Toronto Area (DEC 23, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "OkNmjiYaIrI",
+      "video_url": "https://www.youtube.com/watch?v=OkNmjiYaIrI",
+      "title": "CP 8871 leads CPKC 420 south in the rain",
+      "published_at": "2026-12-23T19:46:24Z",
+      "date": "2026-12-23",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8871",
+        "CPKC 420"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8871",
+          "raw": "CP 8871"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 420",
+          "raw": "CPKC 420"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8871 leads CPKC 420 south in the rain",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "gDM0GAUX6O0",
+      "video_url": "https://www.youtube.com/watch?v=gDM0GAUX6O0",
+      "title": "IC 2710 + CN 2605 lead CN Z148 east",
+      "published_at": "2026-12-23T17:31:54Z",
+      "date": "2026-12-23",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 2605"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 2605",
+          "raw": "CN 2605"
+        },
+        {
+          "road": "CN",
+          "symbol": "Z148",
+          "raw": "Z148"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "IC 2710 + CN 2605 lead CN Z148 east",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "7uxbGxh2CV4",
+      "video_url": "https://www.youtube.com/watch?v=7uxbGxh2CV4",
+      "title": "CN 3399 + CN 2857 lead CN M394 east",
+      "published_at": "2026-12-23T16:47:39Z",
+      "date": "2026-12-23",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3399",
+        "CN 2857"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 3399",
+          "raw": "CN 3399"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2857",
+          "raw": "CN 2857"
+        },
+        {
+          "road": "CN",
+          "symbol": "M394",
+          "raw": "M394"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN 3399 + CN 2857 lead CN M394 east",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "VPQ7yUJfd2g",
+      "video_url": "https://www.youtube.com/watch?v=VPQ7yUJfd2g",
+      "title": "CN A422 east with 5 colourful engines",
+      "published_at": "2026-12-23T16:09:42Z",
+      "date": "2026-12-23",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "A422",
+          "raw": "A422"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN A422 east with 5 colourful engines",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "i8WycxuxGxg",
+      "video_url": "https://www.youtube.com/watch?v=i8WycxuxGxg",
+      "title": "CP 8637 + CP 6055 + CP 6242 lead H17",
+      "published_at": "2026-12-23T16:07:01Z",
+      "date": "2026-12-23",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8637",
+        "CP 6055",
+        "CP 6242"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8637",
+          "raw": "CP 8637"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 6055",
+          "raw": "CP 6055"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 6242",
+          "raw": "CP 6242"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8637 + CP 6055 + CP 6242 lead H17",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
