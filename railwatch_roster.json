@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T22:51:15.800794Z",
-  "total_units": 709,
+  "generated_at": "2026-12-23T12:58:17.280414Z",
+  "total_units": 715,
   "min_sightings": 2,
   "by_road": {
-    "CN": 558,
+    "CN": 560,
     "VIA": 11,
-    "CP": 137,
+    "CP": 141,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -32983,6 +32983,53 @@
     },
     {
       "road": "CN",
+      "number": "8159",
+      "display": "CN 8159",
+      "sighting_count": 2,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=MiZQkDX4Cuk",
+          "title": "CP 8159 + CP 8621 lead CPKC 135 west",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "8160",
       "display": "CN 8160",
       "sighting_count": 2,
@@ -33585,6 +33632,54 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=otYSSSDpW9E",
           "title": "CP 8747 + CP 8801 + CP 8645 lead CPKC 135",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "8796",
+      "display": "CN 8796",
+      "sighting_count": 2,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 137",
+        "CN 135"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 137",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=QeMcXazl_ZA",
+          "title": "CP 8796 + CP 8798 lead CPKC 137 west",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
           "source": "symbol_extraction"
         }
       ]
@@ -35589,6 +35684,120 @@
     },
     {
       "road": "CP",
+      "number": "8621",
+      "display": "CP 8621",
+      "sighting_count": 7,
+      "first_seen": "2026-07-21",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "CN 119",
+        "CN 132"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=MiZQkDX4Cuk",
+          "title": "CP 8159 + CP 8621 lead CPKC 135 west",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-23",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 119",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=GZ7M_WMCsrM",
+          "title": "Railfanning CPKC at Kleinburg, ON (OCT 23, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-13",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4N_qW7M2_rk",
+          "title": "CP 3023 + CP 4427 + CP 8621 lead H17",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-12",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=gxnQK03bXnk",
+          "title": "CP 8621 + KCSM 4914 rip through Milton",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-21",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 132",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=P1pObQVxInU",
+          "title": "AC4400 LEADERS! Railfanning at Pickering, ON (JUL 21, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-21",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=e0OdcxnKlU0",
+          "title": "CP 8621 + CP 8637 lead CPKC H19 east",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "4522",
       "display": "CP 4522",
       "sighting_count": 6,
@@ -35684,107 +35893,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=oOt9QVZXZQs",
           "title": "CP 3055 + CP 4522 lead CPKC H17 north",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
-      "number": "8621",
-      "display": "CP 8621",
-      "sighting_count": 6,
-      "first_seen": "2026-07-21",
-      "last_seen": "2026-12-22",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "CN 135",
-        "CN 119",
-        "CN 132"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-22",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 135",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=MiZQkDX4Cuk",
-          "title": "CP 8159 + CP 8621 lead CPKC 135 west",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-10-23",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 119",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=GZ7M_WMCsrM",
-          "title": "Railfanning CPKC at Kleinburg, ON (OCT 23, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-13",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=4N_qW7M2_rk",
-          "title": "CP 3023 + CP 4427 + CP 8621 lead H17",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-12",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=gxnQK03bXnk",
-          "title": "CP 8621 + KCSM 4914 rip through Milton",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-21",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 132",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=P1pObQVxInU",
-          "title": "AC4400 LEADERS! Railfanning at Pickering, ON (JUL 21, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-21",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=e0OdcxnKlU0",
-          "title": "CP 8621 + CP 8637 lead CPKC H19 east",
           "source": "text_extraction"
         }
       ]
@@ -41673,6 +41781,53 @@
     },
     {
       "road": "CP",
+      "number": "8159",
+      "display": "CP 8159",
+      "sighting_count": 2,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 135"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=MiZQkDX4Cuk",
+          "title": "CP 8159 + CP 8621 lead CPKC 135 west",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "8160",
       "display": "CP 8160",
       "sighting_count": 2,
@@ -41957,6 +42112,54 @@
     },
     {
       "road": "CP",
+      "number": "8723",
+      "display": "CP 8723",
+      "sighting_count": 2,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub"
+      ],
+      "trains_led": [
+        "CN 135",
+        "Z115"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-16",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z115",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=W3rVUHlozXE",
+          "title": "FALL COLOURS! Railfanning at Parry Sound, ON (OCT 16, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "8781",
       "display": "CP 8781",
       "sighting_count": 2,
@@ -41998,6 +42201,102 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=2F-6MuaJqmA",
           "title": "CLEAN CP 8781 HAPAG-LLOYD DPU!!!",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "8796",
+      "display": "CP 8796",
+      "sighting_count": 2,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 137",
+        "CN 135"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 137",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=QeMcXazl_ZA",
+          "title": "CP 8796 + CP 8798 lead CPKC 137 west",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "8798",
+      "display": "CP 8798",
+      "sighting_count": 2,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 137",
+        "CN 135"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 137",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=QeMcXazl_ZA",
+          "title": "CP 8796 + CP 8798 lead CPKC 137 west",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-22",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 135",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+          "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
           "source": "text_extraction"
         }
       ]

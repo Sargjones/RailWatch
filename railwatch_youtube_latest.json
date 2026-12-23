@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:51:15.593276Z",
+  "generated_at": "2026-12-23T12:58:17.079189Z",
   "dedup_registry": {
-    "total": 1445,
+    "total": 1449,
     "by_channel": {
       "Trackside Ontario": 103,
-      "Trackside Tyson": 183,
+      "Trackside Tyson": 185,
       "Southern Ontario Railfan": 85,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 33,
       "Brockville RailFan": 485,
-      "MJM Productions": 448,
+      "MJM Productions": 450,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,28 +19,33 @@
     },
     "by_confidence": {
       "high": 339,
-      "medium": 1005,
+      "medium": 1009,
       "low": 101,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-15T00:00:00Z",
+  "since": "2026-12-16T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
       "videos": 0,
-      "skipped": 5
+      "skipped": 4
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 2
+      "videos": 2,
+      "skipped": 2,
+      "high": 0,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
       "videos": 0,
-      "skipped": 5
+      "skipped": 4
     },
     {
       "channel": "Trackside Tristan",
@@ -64,13 +69,8 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 2,
-      "skipped": 12,
-      "high": 1,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 1,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 12
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,13 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 3,
-      "skipped": 5,
+      "videos": 2,
+      "skipped": 8,
       "high": 0,
-      "medium": 3,
+      "medium": 2,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 3
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +118,202 @@
       "skipped": 0
     }
   ],
-  "total": 1445,
-  "new_this_run": 5,
+  "total": 1449,
+  "new_this_run": 4,
   "high_confidence": 339,
-  "dg_likely": 255,
+  "dg_likely": 256,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "QeMcXazl_ZA",
+      "video_url": "https://www.youtube.com/watch?v=QeMcXazl_ZA",
+      "title": "CP 8796 + CP 8798 lead CPKC 137 west",
+      "published_at": "2026-12-22T23:33:15Z",
+      "date": "2026-12-22",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8796",
+        "CP 8798",
+        "CPKC 137"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8796",
+          "raw": "CP 8796"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 8798",
+          "raw": "CP 8798"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 137",
+          "raw": "CPKC 137"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8796 + CP 8798 lead CPKC 137 west",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "rrleCorXKiI",
+      "video_url": "https://www.youtube.com/watch?v=rrleCorXKiI",
+      "title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+      "published_at": "2026-12-22T23:32:11Z",
+      "date": "2026-12-22",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 135",
+        "CP 8159",
+        "CP 8621",
+        "CPKC 236",
+        "CPKC 132",
+        "CP 8723",
+        "CP 7478",
+        "CPKC 137",
+        "CP 8796",
+        "CP 8798"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 135",
+          "raw": "CPKC 135"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8159",
+          "raw": "CP 8159"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 8621",
+          "raw": "CP 8621"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 236",
+          "raw": "CPKC 236"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 132",
+          "raw": "CPKC 132"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8723",
+          "raw": "CP 8723"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 7478",
+          "raw": "CP 7478"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 137",
+          "raw": "CPKC 137"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8796",
+          "raw": "CP 8796"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 8798",
+          "raw": "CP 8798"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "GE LEADERS! Railfanning the CPKC Galt sub (DEC 22, 2026)",
+      "description_chars": 1065,
+      "consist": {
+        "observed_time": "11:53",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-22T11:53",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "daDaNCoOS-k",
+      "video_url": "https://www.youtube.com/watch?v=daDaNCoOS-k",
+      "title": "CPKC HOLIDAY TRAIN MEETS FREIGHT TRAIN AT LYTTON BC",
+      "published_at": "2026-12-22T23:22:12Z",
+      "date": "2026-12-22",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CPKC HOLIDAY TRAIN MEETS FREIGHT TRAIN AT LYTTON BC",
+      "description_chars": 480,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "_hlg60KbYHU",
+      "video_url": "https://www.youtube.com/watch?v=_hlg60KbYHU",
+      "title": "EMPTY TRAIN SPEEDS OVER INTERLOCKING BRIDGE AT HARRISON MILLS",
+      "published_at": "2026-12-22T22:05:57Z",
+      "date": "2026-12-22",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": "gondola",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "EMPTY TRAIN SPEEDS OVER INTERLOCKING BRIDGE AT HARRISON MILLS",
+      "description_chars": 444,
+      "consist": null,
+      "location_source": "none"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
