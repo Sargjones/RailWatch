@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T22:42:17.976794Z",
+  "generated_at": "2026-12-24T13:04:14.932900Z",
   "dedup_registry": {
-    "total": 1455,
+    "total": 1457,
     "by_channel": {
       "Trackside Ontario": 103,
       "Trackside Tyson": 185,
-      "Southern Ontario Railfan": 85,
+      "Southern Ontario Railfan": 86,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 33,
@@ -15,17 +15,17 @@
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
       "The Cando Railfan": 6,
-      "Ontario Northland Railfan": 6
+      "Ontario Northland Railfan": 7
     },
     "by_confidence": {
       "high": 339,
-      "medium": 1015,
+      "medium": 1017,
       "low": 101,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-16T00:00:00Z",
+  "since": "2026-12-17T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -39,8 +39,13 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 0,
-      "skipped": 4
+      "videos": 1,
+      "skipped": 4,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Trackside Tristan",
@@ -65,12 +70,17 @@
     {
       "channel": "Brockville RailFan",
       "videos": 0,
-      "skipped": 12
+      "skipped": 9
     },
     {
       "channel": "Ontario Northland Railfan",
-      "videos": 0,
-      "skipped": 0
+      "videos": 1,
+      "skipped": 0,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "PTBO Railfanning",
@@ -79,13 +89,8 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 6,
-      "skipped": 10,
-      "high": 0,
-      "medium": 6,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 5
+      "videos": 0,
+      "skipped": 16
     },
     {
       "channel": "Ontario Railman",
@@ -113,11 +118,63 @@
       "skipped": 0
     }
   ],
-  "total": 1455,
-  "new_this_run": 6,
+  "total": 1457,
+  "new_this_run": 2,
   "high_confidence": 339,
   "dg_likely": 256,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Ontario Northland Railfan",
+      "channel_id": "UC6X-uZ6i0sXin0PRKUCYkpw",
+      "video_id": "X8M0O8c9R-A",
+      "video_url": "https://www.youtube.com/watch?v=X8M0O8c9R-A",
+      "title": "Ontario Northland on the wye at Swastika Ontario",
+      "published_at": "2026-12-24T11:30:30Z",
+      "date": "2026-12-24",
+      "location": "Kirkland Lake",
+      "subdivision": "Ontario Northland Railway",
+      "lat": 48.15,
+      "lon": -80.04,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Ontario Northland on the wye at Swastika Ontario",
+      "description_chars": 262,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Southern Ontario Railfan",
+      "channel_id": "UCojaEJ7WwqMvtlQlQdalEAA",
+      "video_id": "Id8gZMkzZ6U",
+      "video_url": "https://www.youtube.com/watch?v=Id8gZMkzZ6U",
+      "title": "CN Train In Newcastle",
+      "published_at": "2026-12-24T00:13:12Z",
+      "date": "2026-12-24",
+      "location": "CN Dundas Sub",
+      "subdivision": "CN Dundas Sub",
+      "lat": 43.1,
+      "lon": -80.5,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "CN Train In Newcastle",
+      "description_chars": 21,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
