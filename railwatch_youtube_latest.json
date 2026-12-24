@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T13:04:14.932900Z",
+  "generated_at": "2026-12-24T22:36:39.366212Z",
   "dedup_registry": {
-    "total": 1457,
+    "total": 1467,
     "by_channel": {
       "Trackside Ontario": 103,
       "Trackside Tyson": 185,
@@ -9,8 +9,8 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 33,
-      "Brockville RailFan": 485,
-      "MJM Productions": 456,
+      "Brockville RailFan": 491,
+      "MJM Productions": 460,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -18,8 +18,8 @@
       "Ontario Northland Railfan": 7
     },
     "by_confidence": {
-      "high": 339,
-      "medium": 1017,
+      "high": 343,
+      "medium": 1023,
       "low": 101,
       "meta": 0
     }
@@ -39,13 +39,8 @@
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 1,
-      "skipped": 4,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 5
     },
     {
       "channel": "Trackside Tristan",
@@ -69,18 +64,18 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 9
+      "videos": 6,
+      "skipped": 9,
+      "high": 4,
+      "medium": 2,
+      "low_meta": 0,
+      "dg_likely": 4,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
-      "videos": 1,
-      "skipped": 0,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 1
     },
     {
       "channel": "PTBO Railfanning",
@@ -89,8 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 16
+      "videos": 4,
+      "skipped": 16,
+      "high": 0,
+      "medium": 4,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 3
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +118,588 @@
       "skipped": 0
     }
   ],
-  "total": 1457,
-  "new_this_run": 2,
-  "high_confidence": 339,
-  "dg_likely": 256,
+  "total": 1467,
+  "new_this_run": 10,
+  "high_confidence": 343,
+  "dg_likely": 260,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "Xq9O-Sz9DTA",
+      "video_url": "https://www.youtube.com/watch?v=Xq9O-Sz9DTA",
+      "title": "Christmas Eve Railfanning at Palgrave, ON (DEC 24, 2026)",
+      "published_at": "2026-12-24T19:02:57Z",
+      "date": "2026-12-24",
+      "location": "MacTier",
+      "subdivision": "CPKC MacTier Sub",
+      "lat": 44.95,
+      "lon": -79.73,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 119",
+        "CP 7466",
+        "CP 8735",
+        "CP 7536",
+        "CP 7531",
+        "CP 7537",
+        "CP 8174"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 119",
+          "raw": "CPKC 119"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7466",
+          "raw": "CP 7466"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8735",
+          "raw": "CP 8735"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7536",
+          "raw": "CP 7536"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 7531",
+          "raw": "CP 7531"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 7537",
+          "raw": "CP 7537"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 8174",
+          "raw": "CP 8174"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "Christmas Eve Railfanning at Palgrave, ON (DEC 24, 2026)",
+      "description_chars": 909,
+      "consist": {
+        "observed_time": "8:42",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-24T8:42",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "kpDVbQwC8QM",
+      "video_url": "https://www.youtube.com/watch?v=kpDVbQwC8QM",
+      "title": "CP 7537 leads CPKC 2-118 around the curve",
+      "published_at": "2026-12-24T17:13:41Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 7537"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 7537",
+          "raw": "CP 7537"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 7537 leads CPKC 2-118 around the curve",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "YTrdojq2qwU",
+      "video_url": "https://www.youtube.com/watch?v=YTrdojq2qwU",
+      "title": "CP 7536 + CP 7531 lead CPKC 4-114 south",
+      "published_at": "2026-12-24T17:00:48Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 7536",
+        "CP 7531"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 7536",
+          "raw": "CP 7536"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 7531",
+          "raw": "CP 7531"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 7536 + CP 7531 lead CPKC 4-114 south",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "cziclOW8ZJU",
+      "video_url": "https://www.youtube.com/watch?v=cziclOW8ZJU",
+      "title": "CN Train 532 Eastbound December 24, 2026",
+      "published_at": "2026-12-24T15:56:17Z",
+      "date": "2026-12-24",
+      "location": "Brockville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.58,
+      "lon": -75.7,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 4960",
+        "CN 4715"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 532",
+          "raw": "CN Train 532"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4960",
+          "raw": "CN 4960"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4715",
+          "raw": "CN 4715"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 532 Eastbound December 24, 2026",
+      "description_chars": 217,
+      "consist": {
+        "engines": [
+          "CN 4960",
+          "CN 4715"
+        ],
+        "car_count": 4,
+        "consist_type": "freight",
+        "speed_kmh": 72,
+        "speed_raw": "45 mph",
+        "detector_milepost": 124,
+        "observed_time": "09:17",
+        "observed_tz": "EST",
+        "temperature_c": 15,
+        "origin": "Brockville ON",
+        "destination": "Various customers east of Brockville ON"
+      },
+      "observed_at": "2026-12-24T09:17-05:00",
+      "origin": "Brockville ON",
+      "destination": "Various customers east of Brockville ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "Mz04kMLAdO4",
+      "video_url": "https://www.youtube.com/watch?v=Mz04kMLAdO4",
+      "title": "VIA Train  61 Westbound December 24, 2026",
+      "published_at": "2026-12-24T15:49:28Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train  61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train  61 Westbound December 24, 2026",
+      "description_chars": 179,
+      "consist": {
+        "coaches": [
+          "Speed: 46 mph at detector 124"
+        ],
+        "car_count": 1,
+        "consist_type": "passenger",
+        "speed_kmh": 74,
+        "speed_raw": "46 mph",
+        "detector_milepost": 124,
+        "observed_time": "09:05",
+        "observed_tz": "EST",
+        "temperature_c": 15,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-24T09:05-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "3dRjvadE_yA",
+      "video_url": "https://www.youtube.com/watch?v=3dRjvadE_yA",
+      "title": "CN Train 368 Eastbound Meets CN Train 731 Westbound December 24, 2026",
+      "published_at": "2026-12-24T15:44:03Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3405",
+        "CN 3406",
+        "CN 3289",
+        "CN 3097"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 731",
+          "raw": "CN Train 731"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3405",
+          "raw": "CN 3405"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3406",
+          "raw": "CN 3406"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3289",
+          "raw": "CN 3289"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3097",
+          "raw": "CN 3097"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN Train 368 Eastbound Meets CN Train 731 Westbound December 24, 2026",
+      "description_chars": 359,
+      "consist": {
+        "observed_time": "08:56",
+        "observed_tz": "EST",
+        "temperature_c": 15
+      },
+      "observed_at": "2026-12-24T08:56-05:00",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "QmFp49jb1Fs",
+      "video_url": "https://www.youtube.com/watch?v=QmFp49jb1Fs",
+      "title": "CN Train 371 Westbound December 24, 2026",
+      "published_at": "2026-12-24T15:33:03Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 8312",
+        "CN 2527",
+        "CN 2270"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 371",
+          "raw": "CN Train 371"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8312",
+          "raw": "CN 8312"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2527",
+          "raw": "CN 2527"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2270",
+          "raw": "CN 2270"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 371 Westbound December 24, 2026",
+      "description_chars": 221,
+      "consist": {
+        "engines": [
+          "CN 8312",
+          "CN 2527"
+        ],
+        "dpu": [
+          "CN 2270"
+        ],
+        "car_count": 156,
+        "consist_type": "freight",
+        "speed_kmh": 56,
+        "speed_raw": "35 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:41",
+        "observed_tz": "EST",
+        "temperature_c": 15,
+        "origin": "Montreal Taschereau QC",
+        "destination": "Toronto MacMillan ON"
+      },
+      "observed_at": "2026-12-24T07:41-05:00",
+      "origin": "Montreal Taschereau QC",
+      "destination": "Toronto MacMillan ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "oolzTXt8E8E",
+      "video_url": "https://www.youtube.com/watch?v=oolzTXt8E8E",
+      "title": "CN Train X306 Eastbound December 24, 2026",
+      "published_at": "2026-12-24T15:18:12Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 8364",
+        "CN 8348"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "X306",
+          "raw": "X306"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8364",
+          "raw": "CN 8364"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8348",
+          "raw": "CN 8348"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train X306 Eastbound December 24, 2026",
+      "description_chars": 336,
+      "consist": {
+        "engines": [
+          "CN 8364"
+        ],
+        "dpu": [
+          "CN 8348"
+        ],
+        "car_count": 101,
+        "consist_type": "freight",
+        "speed_kmh": 56,
+        "speed_raw": "35 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:36",
+        "observed_tz": "EST",
+        "temperature_c": 15,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Moncton NB"
+      },
+      "observed_at": "2026-12-24T07:36-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Moncton NB",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "5rTaSC5b4KA",
+      "video_url": "https://www.youtube.com/watch?v=5rTaSC5b4KA",
+      "title": "CN Train 121 Westbound December 24, 2026",
+      "published_at": "2026-12-24T15:07:25Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 2981",
+        "CN 3022"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 121",
+          "raw": "CN Train 121"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2981",
+          "raw": "CN 2981"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3022",
+          "raw": "CN 3022"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 121 Westbound December 24, 2026",
+      "description_chars": 242,
+      "consist": {
+        "engines": [
+          "CN 2981"
+        ],
+        "dpu": [
+          "CN 3022"
+        ],
+        "car_count": 1,
+        "car_count_note": "distributed braking car (0076) + 215 (wells)",
+        "consist_type": "freight",
+        "speed_kmh": 50,
+        "speed_raw": "31 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:18",
+        "observed_tz": "EST",
+        "temperature_c": 16,
+        "origin": "Halifax Pace NS",
+        "destination": "Toronto BIT ON"
+      },
+      "observed_at": "2026-12-24T07:18-05:00",
+      "origin": "Halifax Pace NS",
+      "destination": "Toronto BIT ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "mcKQynrMvjY",
+      "video_url": "https://www.youtube.com/watch?v=mcKQynrMvjY",
+      "title": "CP 7466 + KCS 4869 lead CPKC 119 north",
+      "published_at": "2026-12-24T13:52:23Z",
+      "date": "2026-12-24",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 7466",
+        "CPKC 119"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 7466",
+          "raw": "CP 7466"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 119",
+          "raw": "CPKC 119"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 7466 + KCS 4869 lead CPKC 119 north",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
