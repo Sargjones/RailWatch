@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:37:37.599146Z",
+  "generated_at": "2026-12-26T12:16:34.834336Z",
   "dedup_registry": {
-    "total": 1470,
+    "total": 1472,
     "by_channel": {
       "Trackside Ontario": 103,
       "Trackside Tyson": 186,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
       "Brockville RailFan": 491,
-      "MJM Productions": 461,
+      "MJM Productions": 463,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,13 +19,13 @@
     },
     "by_confidence": {
       "high": 343,
-      "medium": 1026,
+      "medium": 1028,
       "low": 101,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-18T00:00:00Z",
+  "since": "2026-12-19T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -59,13 +59,8 @@
     },
     {
       "channel": "Rail Fans Canada",
-      "videos": 1,
-      "skipped": 2,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 3
     },
     {
       "channel": "Brockville RailFan",
@@ -84,10 +79,10 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 20,
+      "videos": 2,
+      "skipped": 19,
       "high": 0,
-      "medium": 1,
+      "medium": 2,
       "low_meta": 0,
       "dg_likely": 0,
       "defaulted": 1
@@ -118,11 +113,132 @@
       "skipped": 0
     }
   ],
-  "total": 1470,
+  "total": 1472,
   "new_this_run": 2,
   "high_confidence": 343,
   "dg_likely": 260,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "Mhz4rICNRTQ",
+      "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+      "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2026)",
+      "published_at": "2026-12-26T03:11:51Z",
+      "date": "2026-12-25",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 421",
+        "CP 8856",
+        "CP 9760",
+        "CP 8061",
+        "CPKC 101",
+        "CP 5501",
+        "CP 7531",
+        "CP 7536"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 421",
+          "raw": "CPKC 421"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8856",
+          "raw": "CP 8856"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 9760",
+          "raw": "CP 9760"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 8061",
+          "raw": "CP 8061"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 101",
+          "raw": "CPKC 101"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 5501",
+          "raw": "CP 5501"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 7531",
+          "raw": "CP 7531"
+        },
+        {
+          "road": "CPKC",
+          "symbol": "CP 7536",
+          "raw": "CP 7536"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2026)",
+      "description_chars": 565,
+      "consist": {
+        "observed_time": "4:53",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-25T4:53",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "fyMvKj7EiYQ",
+      "video_url": "https://www.youtube.com/watch?v=fyMvKj7EiYQ",
+      "title": "CP 5501 SD70ACe leads CPKC 101 north",
+      "published_at": "2026-12-26T01:50:42Z",
+      "date": "2026-12-26",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 5501",
+        "CPKC 101"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 5501",
+          "raw": "CP 5501"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 101",
+          "raw": "CPKC 101"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 5501 SD70ACe leads CPKC 101 north",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",

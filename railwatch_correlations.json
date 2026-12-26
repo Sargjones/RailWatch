@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:37:37.724785Z",
+  "generated_at": "2026-12-26T12:16:34.925936Z",
   "total": 67,
   "cross_observer": 4,
   "chase": 63,
@@ -1162,7 +1162,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-25T22:37:37.722899Z",
+      "correlated_at": "2026-12-26T12:16:34.924649Z",
       "confidence": "medium"
     },
     {
@@ -1207,7 +1207,7 @@
       "consist_delta": null,
       "commodity": "hopper",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723569Z",
+      "correlated_at": "2026-12-26T12:16:34.925121Z",
       "confidence": "medium"
     },
     {
@@ -1252,7 +1252,7 @@
       "consist_delta": null,
       "commodity": "intermodal",
       "dg_likely": true,
-      "correlated_at": "2026-12-25T22:37:37.723620Z",
+      "correlated_at": "2026-12-26T12:16:34.925154Z",
       "confidence": "medium"
     },
     {
@@ -1302,7 +1302,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-25T22:37:37.723973Z",
+      "correlated_at": "2026-12-26T12:16:34.925375Z",
       "confidence": "medium"
     },
     {
@@ -1352,9 +1352,144 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-25T22:37:37.722839Z",
+      "correlated_at": "2026-12-26T12:16:34.924590Z",
       "confidence": "low",
       "split_suspected": true
+    },
+    {
+      "symbol": "CN101",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "2026-07-20",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=m6IhjQVQKnU",
+        "title": "CP 7474 + CP 7491 lead CPKC 101 north"
+      },
+      "sighting_b": {
+        "location": "MacTier",
+        "date": "2026-07-19",
+        "observed_at": "2026-07-19T9:22",
+        "time_precision": "observed",
+        "channel": "MJM Productions",
+        "direction": "South",
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=IDlMj9B7iwQ",
+        "title": "CP 7474 ET44AC runs over my GoPro after Sunset!"
+      },
+      "transit": {
+        "distance_km": 147.8,
+        "elapsed_hours": 0.36,
+        "avg_speed_kmh": 410.4,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "East",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-26T12:16:34.924243Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "CN101",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "MacTier",
+        "date": "2026-07-19",
+        "observed_at": "2026-07-19T9:22",
+        "time_precision": "observed",
+        "channel": "MJM Productions",
+        "direction": "South",
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=IDlMj9B7iwQ",
+        "title": "CP 7474 ET44AC runs over my GoPro after Sunset!"
+      },
+      "sighting_b": {
+        "location": "Toronto",
+        "date": "2026-07-23",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": "North",
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=RCDLaogA0Sk",
+        "title": "CPKC 101 northbound runs over camera"
+      },
+      "transit": {
+        "distance_km": 147.8,
+        "elapsed_hours": 71.69,
+        "avg_speed_kmh": 2.1,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "West",
+        "direction_consistent": false,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-26T12:16:34.924262Z",
+      "confidence": "low"
+    },
+    {
+      "symbol": "CN101",
+      "tier": "chase",
+      "sighting_a": {
+        "location": "Toronto",
+        "date": "2026-07-23",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": "North",
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=RCDLaogA0Sk",
+        "title": "CPKC 101 northbound runs over camera"
+      },
+      "sighting_b": {
+        "location": "MacTier",
+        "date": "2026-07-23",
+        "observed_at": null,
+        "time_precision": "published",
+        "channel": "MJM Productions",
+        "direction": null,
+        "car_count": null,
+        "origin": null,
+        "destination": null,
+        "video_url": "https://www.youtube.com/watch?v=7sdQeB4u_bk",
+        "title": "CP 7570 + CP 9751 lead CPKC 101 north"
+      },
+      "transit": {
+        "distance_km": 147.8,
+        "elapsed_hours": 0.01,
+        "avg_speed_kmh": 25330.0,
+        "speed_plausible": false,
+        "consist_profile": "Unknown consist type",
+        "inferred_direction": "East",
+        "direction_consistent": true,
+        "time_note": null
+      },
+      "consist_delta": null,
+      "commodity": "unknown",
+      "dg_likely": false,
+      "correlated_at": "2026-12-26T12:16:34.924271Z",
+      "confidence": "low"
     },
     {
       "symbol": "CN119",
@@ -1398,7 +1533,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.722407Z",
+      "correlated_at": "2026-12-26T12:16:34.924307Z",
       "confidence": "low"
     },
     {
@@ -1443,7 +1578,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.722433Z",
+      "correlated_at": "2026-12-26T12:16:34.924315Z",
       "confidence": "low"
     },
     {
@@ -1488,7 +1623,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.722448Z",
+      "correlated_at": "2026-12-26T12:16:34.924329Z",
       "confidence": "low"
     },
     {
@@ -1533,7 +1668,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.722671Z",
+      "correlated_at": "2026-12-26T12:16:34.924486Z",
       "confidence": "low"
     },
     {
@@ -1583,7 +1718,7 @@
       },
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.722696Z",
+      "correlated_at": "2026-12-26T12:16:34.924493Z",
       "confidence": "low"
     },
     {
@@ -1633,7 +1768,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-25T22:37:37.722850Z",
+      "correlated_at": "2026-12-26T12:16:34.924598Z",
       "confidence": "low"
     },
     {
@@ -1683,7 +1818,7 @@
       },
       "commodity": "mixed",
       "dg_likely": true,
-      "correlated_at": "2026-12-25T22:37:37.722916Z",
+      "correlated_at": "2026-12-26T12:16:34.924661Z",
       "confidence": "low"
     },
     {
@@ -1728,7 +1863,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723003Z",
+      "correlated_at": "2026-12-26T12:16:34.924723Z",
       "confidence": "low"
     },
     {
@@ -1773,7 +1908,7 @@
       "consist_delta": null,
       "commodity": "auto_rack",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723014Z",
+      "correlated_at": "2026-12-26T12:16:34.924732Z",
       "confidence": "low"
     },
     {
@@ -1818,7 +1953,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723041Z",
+      "correlated_at": "2026-12-26T12:16:34.924748Z",
       "confidence": "low"
     },
     {
@@ -1868,7 +2003,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723203Z",
+      "correlated_at": "2026-12-26T12:16:34.924867Z",
       "confidence": "low"
     },
     {
@@ -1918,7 +2053,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723293Z",
+      "correlated_at": "2026-12-26T12:16:34.924933Z",
       "confidence": "low"
     },
     {
@@ -1968,7 +2103,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723302Z",
+      "correlated_at": "2026-12-26T12:16:34.924939Z",
       "confidence": "low"
     },
     {
@@ -2018,7 +2153,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723314Z",
+      "correlated_at": "2026-12-26T12:16:34.924946Z",
       "confidence": "low"
     },
     {
@@ -2068,7 +2203,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723326Z",
+      "correlated_at": "2026-12-26T12:16:34.924953Z",
       "confidence": "low"
     },
     {
@@ -2118,7 +2253,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723334Z",
+      "correlated_at": "2026-12-26T12:16:34.924959Z",
       "confidence": "low"
     },
     {
@@ -2168,7 +2303,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723344Z",
+      "correlated_at": "2026-12-26T12:16:34.924965Z",
       "confidence": "low"
     },
     {
@@ -2218,7 +2353,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723355Z",
+      "correlated_at": "2026-12-26T12:16:34.924971Z",
       "confidence": "low"
     },
     {
@@ -2268,7 +2403,7 @@
       },
       "commodity": "intermodal",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723369Z",
+      "correlated_at": "2026-12-26T12:16:34.924982Z",
       "confidence": "low"
     },
     {
@@ -2313,7 +2448,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723438Z",
+      "correlated_at": "2026-12-26T12:16:34.925033Z",
       "confidence": "low"
     },
     {
@@ -2358,7 +2493,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723450Z",
+      "correlated_at": "2026-12-26T12:16:34.925041Z",
       "confidence": "low"
     },
     {
@@ -2403,7 +2538,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723459Z",
+      "correlated_at": "2026-12-26T12:16:34.925047Z",
       "confidence": "low"
     },
     {
@@ -2448,7 +2583,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723471Z",
+      "correlated_at": "2026-12-26T12:16:34.925053Z",
       "confidence": "low"
     },
     {
@@ -2493,7 +2628,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723488Z",
+      "correlated_at": "2026-12-26T12:16:34.925064Z",
       "confidence": "low"
     },
     {
@@ -2538,7 +2673,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723577Z",
+      "correlated_at": "2026-12-26T12:16:34.925127Z",
       "confidence": "low"
     },
     {
@@ -2583,7 +2718,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723585Z",
+      "correlated_at": "2026-12-26T12:16:34.925133Z",
       "confidence": "low"
     },
     {
@@ -2628,7 +2763,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723668Z",
+      "correlated_at": "2026-12-26T12:16:34.925182Z",
       "confidence": "low"
     },
     {
@@ -2673,7 +2808,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723724Z",
+      "correlated_at": "2026-12-26T12:16:34.925207Z",
       "confidence": "low"
     },
     {
@@ -2718,7 +2853,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723774Z",
+      "correlated_at": "2026-12-26T12:16:34.925239Z",
       "confidence": "medium"
     },
     {
@@ -2763,7 +2898,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723784Z",
+      "correlated_at": "2026-12-26T12:16:34.925246Z",
       "confidence": "medium"
     },
     {
@@ -2808,7 +2943,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723798Z",
+      "correlated_at": "2026-12-26T12:16:34.925253Z",
       "confidence": "low"
     },
     {
@@ -2853,7 +2988,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723807Z",
+      "correlated_at": "2026-12-26T12:16:34.925258Z",
       "confidence": "low"
     },
     {
@@ -2898,7 +3033,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723847Z",
+      "correlated_at": "2026-12-26T12:16:34.925288Z",
       "confidence": "low"
     },
     {
@@ -2943,7 +3078,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723889Z",
+      "correlated_at": "2026-12-26T12:16:34.925316Z",
       "confidence": "low"
     },
     {
@@ -2988,7 +3123,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723907Z",
+      "correlated_at": "2026-12-26T12:16:34.925327Z",
       "confidence": "low"
     },
     {
@@ -3033,7 +3168,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723924Z",
+      "correlated_at": "2026-12-26T12:16:34.925338Z",
       "confidence": "low"
     },
     {
@@ -3078,7 +3213,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.723940Z",
+      "correlated_at": "2026-12-26T12:16:34.925349Z",
       "confidence": "low"
     },
     {
@@ -3123,7 +3258,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724026Z",
+      "correlated_at": "2026-12-26T12:16:34.925411Z",
       "confidence": "low"
     },
     {
@@ -3168,142 +3303,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724039Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN101",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "2026-07-20",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=m6IhjQVQKnU",
-        "title": "CP 7474 + CP 7491 lead CPKC 101 north"
-      },
-      "sighting_b": {
-        "location": "MacTier",
-        "date": "2026-07-19",
-        "observed_at": "2026-07-19T9:22",
-        "time_precision": "observed",
-        "channel": "MJM Productions",
-        "direction": "South",
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=IDlMj9B7iwQ",
-        "title": "CP 7474 ET44AC runs over my GoPro after Sunset!"
-      },
-      "transit": {
-        "distance_km": 147.8,
-        "elapsed_hours": 0.36,
-        "avg_speed_kmh": 410.4,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "East",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724096Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN101",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "MacTier",
-        "date": "2026-07-19",
-        "observed_at": "2026-07-19T9:22",
-        "time_precision": "observed",
-        "channel": "MJM Productions",
-        "direction": "South",
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=IDlMj9B7iwQ",
-        "title": "CP 7474 ET44AC runs over my GoPro after Sunset!"
-      },
-      "sighting_b": {
-        "location": "Toronto",
-        "date": "2026-07-23",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": "North",
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=RCDLaogA0Sk",
-        "title": "CPKC 101 northbound runs over camera"
-      },
-      "transit": {
-        "distance_km": 147.8,
-        "elapsed_hours": 71.69,
-        "avg_speed_kmh": 2.1,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "West",
-        "direction_consistent": false,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724105Z",
-      "confidence": "low"
-    },
-    {
-      "symbol": "CN101",
-      "tier": "chase",
-      "sighting_a": {
-        "location": "Toronto",
-        "date": "2026-07-23",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": "North",
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=RCDLaogA0Sk",
-        "title": "CPKC 101 northbound runs over camera"
-      },
-      "sighting_b": {
-        "location": "MacTier",
-        "date": "2026-07-23",
-        "observed_at": null,
-        "time_precision": "published",
-        "channel": "MJM Productions",
-        "direction": null,
-        "car_count": null,
-        "origin": null,
-        "destination": null,
-        "video_url": "https://www.youtube.com/watch?v=7sdQeB4u_bk",
-        "title": "CP 7570 + CP 9751 lead CPKC 101 north"
-      },
-      "transit": {
-        "distance_km": 147.8,
-        "elapsed_hours": 0.01,
-        "avg_speed_kmh": 25330.0,
-        "speed_plausible": false,
-        "consist_profile": "Unknown consist type",
-        "inferred_direction": "East",
-        "direction_consistent": true,
-        "time_note": null
-      },
-      "consist_delta": null,
-      "commodity": "unknown",
-      "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724116Z",
+      "correlated_at": "2026-12-26T12:16:34.925419Z",
       "confidence": "low"
     },
     {
@@ -3348,7 +3348,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724159Z",
+      "correlated_at": "2026-12-26T12:16:34.925465Z",
       "confidence": "low"
     },
     {
@@ -3393,7 +3393,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724178Z",
+      "correlated_at": "2026-12-26T12:16:34.925476Z",
       "confidence": "low"
     },
     {
@@ -3438,7 +3438,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724192Z",
+      "correlated_at": "2026-12-26T12:16:34.925487Z",
       "confidence": "low"
     },
     {
@@ -3483,7 +3483,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724205Z",
+      "correlated_at": "2026-12-26T12:16:34.925495Z",
       "confidence": "low"
     },
     {
@@ -3528,7 +3528,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724224Z",
+      "correlated_at": "2026-12-26T12:16:34.925509Z",
       "confidence": "low"
     },
     {
@@ -3573,7 +3573,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724241Z",
+      "correlated_at": "2026-12-26T12:16:34.925520Z",
       "confidence": "low"
     },
     {
@@ -3618,7 +3618,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724284Z",
+      "correlated_at": "2026-12-26T12:16:34.925548Z",
       "confidence": "low"
     },
     {
@@ -3663,7 +3663,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724307Z",
+      "correlated_at": "2026-12-26T12:16:34.925565Z",
       "confidence": "low"
     },
     {
@@ -3708,7 +3708,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724317Z",
+      "correlated_at": "2026-12-26T12:16:34.925573Z",
       "confidence": "medium"
     },
     {
@@ -3753,7 +3753,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724345Z",
+      "correlated_at": "2026-12-26T12:16:34.925592Z",
       "confidence": "low"
     },
     {
@@ -3798,7 +3798,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724359Z",
+      "correlated_at": "2026-12-26T12:16:34.925600Z",
       "confidence": "low"
     },
     {
@@ -3843,7 +3843,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724371Z",
+      "correlated_at": "2026-12-26T12:16:34.925607Z",
       "confidence": "low"
     },
     {
@@ -3888,7 +3888,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724385Z",
+      "correlated_at": "2026-12-26T12:16:34.925616Z",
       "confidence": "low"
     },
     {
@@ -3933,7 +3933,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724396Z",
+      "correlated_at": "2026-12-26T12:16:34.925624Z",
       "confidence": "low"
     },
     {
@@ -3978,7 +3978,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724409Z",
+      "correlated_at": "2026-12-26T12:16:34.925649Z",
       "confidence": "low"
     },
     {
@@ -4023,7 +4023,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724421Z",
+      "correlated_at": "2026-12-26T12:16:34.925657Z",
       "confidence": "low"
     },
     {
@@ -4068,7 +4068,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724466Z",
+      "correlated_at": "2026-12-26T12:16:34.925690Z",
       "confidence": "low"
     },
     {
@@ -4113,7 +4113,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724607Z",
+      "correlated_at": "2026-12-26T12:16:34.925789Z",
       "confidence": "low"
     },
     {
@@ -4158,7 +4158,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724620Z",
+      "correlated_at": "2026-12-26T12:16:34.925797Z",
       "confidence": "low"
     },
     {
@@ -4203,7 +4203,7 @@
       "consist_delta": null,
       "commodity": "unknown",
       "dg_likely": false,
-      "correlated_at": "2026-12-25T22:37:37.724632Z",
+      "correlated_at": "2026-12-26T12:16:34.925804Z",
       "confidence": "low"
     }
   ]

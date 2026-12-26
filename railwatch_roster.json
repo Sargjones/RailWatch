@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T22:37:37.798463Z",
-  "total_units": 734,
+  "generated_at": "2026-12-26T12:16:34.976715Z",
+  "total_units": 740,
   "min_sightings": 2,
   "by_road": {
-    "CN": 573,
+    "CN": 576,
     "VIA": 11,
-    "CP": 147,
+    "CP": 150,
     "CPKC": 1,
     "AC": 1,
     "RUCK": 1
@@ -30908,6 +30908,54 @@
     },
     {
       "road": "CN",
+      "number": "5501",
+      "display": "CN 5501",
+      "sighting_count": 2,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 101"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-26",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 101",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=fyMvKj7EiYQ",
+          "title": "CP 5501 SD70ACe leads CPKC 101 north",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "5602",
       "display": "CN 5602",
       "sighting_count": 2,
@@ -34707,6 +34755,53 @@
     },
     {
       "road": "CN",
+      "number": "8856",
+      "display": "CN 8856",
+      "sighting_count": 2,
+      "first_seen": "2026-07-07",
+      "last_seen": "2026-12-25",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 410"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-07-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 410",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=MDl4JtW5WYo",
+          "title": "Assorted CP Train Action Around Winnipeg - June 2026",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "8857",
       "display": "CN 8857",
       "sighting_count": 2,
@@ -35694,6 +35789,54 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=Ayeq0WYLQMU",
           "title": "Two Decent Lashups on the CPKC mactier sub (JUN 9, 2026)",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "9760",
+      "display": "CN 9760",
+      "sighting_count": 2,
+      "first_seen": "2026-10-11",
+      "last_seen": "2026-12-25",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 239"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-10-11",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 239",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4fdZTD9QlD0",
+          "title": "CP 9760 AC4400CW leads CPKC 239 west",
           "source": "symbol_extraction"
         }
       ]
@@ -37623,6 +37766,82 @@
     },
     {
       "road": "CP",
+      "number": "7531",
+      "display": "CP 7531",
+      "sighting_count": 4,
+      "first_seen": "2026-09-07",
+      "last_seen": "2026-12-25",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CPKC MacTier Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 119",
+        "CN 113"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-24",
+          "location": "MacTier",
+          "subdivision": "CPKC MacTier Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 119",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Xq9O-Sz9DTA",
+          "title": "Christmas Eve Railfanning at Palgrave, ON (DEC 24, 2026)",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-24",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=YTrdojq2qwU",
+          "title": "CP 7536 + CP 7531 lead CPKC 4-114 south",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-09-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 113",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=g5b6EP3CJFA",
+          "title": "CP 7531 + BNSF 4419 lead CPKC 113 north",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "7556",
       "display": "CP 7556",
       "sighting_count": 4,
@@ -38900,24 +39119,38 @@
     },
     {
       "road": "CP",
-      "number": "7531",
-      "display": "CP 7531",
+      "number": "7536",
+      "display": "CP 7536",
       "sighting_count": 3,
-      "first_seen": "2026-09-07",
-      "last_seen": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "corridors": [
+        "CN Kingston/Oakville Sub",
         "CPKC MacTier Sub",
         "CN Kingston Sub"
       ],
       "trains_led": [
-        "CN 119",
-        "CN 113"
+        "CN 421",
+        "CN 119"
       ],
       "dpu_confirmed": false,
       "roles_seen": [
         "unknown"
       ],
       "sightings": [
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "text_extraction"
+        },
         {
           "date": "2026-12-24",
           "location": "MacTier",
@@ -38942,19 +39175,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=YTrdojq2qwU",
           "title": "CP 7536 + CP 7531 lead CPKC 4-114 south",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-09-07",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 113",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=g5b6EP3CJFA",
-          "title": "CP 7531 + BNSF 4419 lead CPKC 113 north",
           "source": "text_extraction"
         }
       ]
@@ -40478,6 +40698,54 @@
     },
     {
       "road": "CP",
+      "number": "5501",
+      "display": "CP 5501",
+      "sighting_count": 2,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 101"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-26",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 101",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=fyMvKj7EiYQ",
+          "title": "CP 5501 SD70ACe leads CPKC 101 north",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "5901",
       "display": "CP 5901",
       "sighting_count": 2,
@@ -41828,53 +42096,6 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=v_UGzqzxCJ0",
           "title": "CP 7483 + CP 7529 lead CPKC 118 south",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CP",
-      "number": "7536",
-      "display": "CP 7536",
-      "sighting_count": 2,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "corridors": [
-        "CPKC MacTier Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "CN 119"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "2026-12-24",
-          "location": "MacTier",
-          "subdivision": "CPKC MacTier Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 119",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=Xq9O-Sz9DTA",
-          "title": "Christmas Eve Railfanning at Palgrave, ON (DEC 24, 2026)",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-12-24",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=YTrdojq2qwU",
-          "title": "CP 7536 + CP 7531 lead CPKC 4-114 south",
           "source": "text_extraction"
         }
       ]
@@ -43535,6 +43756,53 @@
     },
     {
       "road": "CP",
+      "number": "8856",
+      "display": "CP 8856",
+      "sighting_count": 2,
+      "first_seen": "2026-07-07",
+      "last_seen": "2026-12-25",
+      "corridors": [
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 410"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 410",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=MDl4JtW5WYo",
+          "title": "Assorted CP Train Action Around Winnipeg - June 2026",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
       "number": "8871",
       "display": "CP 8871",
       "sighting_count": 2,
@@ -44189,6 +44457,54 @@
           "dpu": false,
           "video_url": "https://www.youtube.com/watch?v=Ayeq0WYLQMU",
           "title": "Two Decent Lashups on the CPKC mactier sub (JUN 9, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CP",
+      "number": "9760",
+      "display": "CP 9760",
+      "sighting_count": 2,
+      "first_seen": "2026-10-11",
+      "last_seen": "2026-12-25",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "CN 421",
+        "CN 239"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2026-12-25",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 421",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=Mhz4rICNRTQ",
+          "title": "Christmas Day CPKC trains head through Bolton, ON (DEC 25, 2",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-10-11",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 239",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=4fdZTD9QlD0",
+          "title": "CP 9760 AC4400CW leads CPKC 239 west",
           "source": "text_extraction"
         }
       ]
