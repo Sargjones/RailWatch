@@ -7,20 +7,80 @@
   "contract_ends": "2026-12-31",
   "earliest_stoppage": "2027-03-14",
   "steps": [
-    { "date": "2026-12-08", "label": "Union files a notice of dispute" },
-    { "date": "2026-12-23", "label": "Federal conciliator in place" },
-    { "date": "2026-12-31", "label": "Contract ends" },
-    { "date": "2027-02-21", "label": "Conciliation ends, at the latest", "estimate": true },
-    { "date": "2027-03-14", "label": "Strike or lockout becomes legal", "estimate": true }
+    {
+      "date": "2026-12-08",
+      "label": "Union files a notice of dispute"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Federal conciliator in place"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "Contract ends"
+    },
+    {
+      "date": "2027-02-21",
+      "label": "Conciliation ends, at the latest",
+      "estimate": true
+    },
+    {
+      "date": "2027-03-14",
+      "label": "Strike or lockout becomes legal",
+      "estimate": true
+    }
   ],
   "notes": [
-    "About 6,000 conductors, engineers and yard workers belong to the union in this dispute, the Teamsters Canada Rail Conference.",
-    "A second CN contract ends the same day and is also in dispute. It covers about 2,800 track workers in United Steelworkers Local 2004.",
     "CPKC is not part of this. Its train crew contract runs to the end of 2027."
   ],
   "sources": [
-    { "name": "CN on the Teamsters talks", "url": "https://www.cn.ca/en/newsroom/bargaining-updates/cn-and-tcrc" },
-    { "name": "Trains on the track workers", "url": "https://www.trains.com/pro/freight/class-i/cn-files-notice-of-dispute-in-negotiations-with-canadian-track-workers-union/" },
-    { "name": "Shipping Matters on the legal steps", "url": "https://shippingmatters.ca/teamsters-file-notice-of-dispute-with-cn-following-bargaining-impasse/" }
+    {
+      "name": "CN on the Teamsters talks",
+      "url": "https://www.cn.ca/en/newsroom/bargaining-updates/cn-and-tcrc"
+    },
+    {
+      "name": "Shipping Matters on the legal steps",
+      "url": "https://shippingmatters.ca/teamsters-file-notice-of-dispute-with-cn-following-bargaining-impasse/"
+    },
+    {
+      "name": "CN, contracts and expiry dates",
+      "url": "https://www.cn.ca/en/newsroom/bargaining-updates"
+    },
+    {
+      "name": "CN, 2025 annual filing",
+      "url": "https://www.cn.ca/-/media/files/investors/investor-financial-quarterly/investor-financial-quarterly-2025/year-end-results/2025-form-40-f-en.pdf"
+    },
+    {
+      "name": "Trains, December 11, 2026",
+      "url": "https://www.trains.com/pro/freight/class-i/cn-files-notice-of-dispute-in-negotiations-with-canadian-track-workers-union/"
+    }
+  ],
+  "unions": [
+    {
+      "name": "Teamsters Canada Rail Conference",
+      "state": "dispute",
+      "since": "2026-12-08",
+      "ends": "2026-12-31",
+      "about": "About 6,000 engineers, conductors and yard workers. A stoppage here would halt most CN trains. The dispute is over rest and scheduling. The union also covers about 160 rail traffic controllers, but their contract runs to the end of 2028."
+    },
+    {
+      "name": "United Steelworkers, Local 2004",
+      "state": "dispute",
+      "since": "2026-12-11",
+      "ends": "2026-12-31",
+      "about": "About 2,800 workers who maintain CN’s track and bridges. CN filed this notice itself, saying it is a normal step in bargaining. The union said it came too early, before the two sides had met on pay."
+    },
+    {
+      "name": "Unifor",
+      "state": "settled",
+      "ends": "2028-12-31",
+      "about": "About 3,300 mechanics, clerks and container terminal workers. Members ratified a four-year deal in December 2024."
+    },
+    {
+      "name": "International Brotherhood of Electrical Workers",
+      "state": "settled",
+      "ends": "2028-12-31",
+      "about": "About 750 workers who look after signals and communications. This union also filed a notice of dispute, in October 2024, and had a ratified deal by February 2025."
+    }
   ]
 }
