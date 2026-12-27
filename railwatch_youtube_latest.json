@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:33:12.230716Z",
+  "generated_at": "2026-12-27T12:30:23.711658Z",
   "dedup_registry": {
-    "total": 1477,
+    "total": 1478,
     "by_channel": {
       "Trackside Ontario": 104,
       "Trackside Tyson": 186,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
       "Brockville RailFan": 491,
-      "MJM Productions": 464,
+      "MJM Productions": 465,
       "Central Canada Railfan": 29,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,38 +19,28 @@
     },
     "by_confidence": {
       "high": 343,
-      "medium": 1033,
+      "medium": 1034,
       "low": 101,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-19T00:00:00Z",
+  "since": "2026-12-20T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 4,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 3
     },
     {
       "channel": "Trackside Tyson",
       "videos": 0,
-      "skipped": 5
+      "skipped": 4
     },
     {
       "channel": "Southern Ontario Railfan",
-      "videos": 3,
-      "skipped": 5,
-      "high": 0,
-      "medium": 3,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 4
     },
     {
       "channel": "Trackside Tristan",
@@ -70,7 +60,7 @@
     {
       "channel": "Rail Fans Canada",
       "videos": 0,
-      "skipped": 3
+      "skipped": 2
     },
     {
       "channel": "Brockville RailFan",
@@ -90,12 +80,12 @@
     {
       "channel": "MJM Productions",
       "videos": 1,
-      "skipped": 21,
+      "skipped": 22,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 0
     },
     {
       "channel": "Ontario Railman",
@@ -123,11 +113,56 @@
       "skipped": 0
     }
   ],
-  "total": 1477,
-  "new_this_run": 5,
+  "total": 1478,
+  "new_this_run": 1,
   "high_confidence": 343,
   "dg_likely": 260,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "yrp9qM2f_x8",
+      "video_url": "https://www.youtube.com/watch?v=yrp9qM2f_x8",
+      "title": "Boxing Day CP 9760 Chase on the Mactier sub (DEC 26, 2026)",
+      "published_at": "2026-12-26T22:17:00Z",
+      "date": "2026-12-26",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 9760",
+        "CPKC 422"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 9760",
+          "raw": "CP 9760"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 422",
+          "raw": "CPKC 422"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "Boxing Day CP 9760 Chase on the Mactier sub (DEC 26, 2026)",
+      "description_chars": 817,
+      "consist": {
+        "observed_time": "12:47",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-26T12:47",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
