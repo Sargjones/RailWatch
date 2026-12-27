@@ -464,7 +464,10 @@ main{max-width:1240px;padding:12px max(5vw,18px) 64px}.section-label{font:500 27
   <button class="nav-tab" onclick="switchTab('incidents')">Incidents</button>
   <button class="nav-tab" onclick="switchTab('observations')">Community Feed</button>
   <button class="nav-tab" onclick="switchTab('youtube')">Rail Video</button>
-  <button class="nav-tab" onclick="switchTab('correlations')">Correlations</button>
+  <!-- Correlations hidden 2026-12-27 until the matching is fixed: it paired different trains that share a number
+       (one worked out to 410 km/h) and labelled some as dangerous goods. To restore, put this line back and
+       un-comment loadCorrelations() below:
+  <button class="nav-tab" onclick="switchTab('correlations')">Correlations</button> -->
   <button class="nav-tab" onclick="switchTab('roster')">Roster</button>
   <button class="nav-tab" onclick="switchTab('about')">About</button>
 </div>
@@ -1033,7 +1036,7 @@ async function loadAll() {
 
   render();
   loadYoutube();       // non-blocking
-  loadCorrelations();  // non-blocking
+  // loadCorrelations();  // hidden, see the tab list
   loadFireWatch();     // non-blocking
 }
 
