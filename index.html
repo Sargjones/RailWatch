@@ -9,31 +9,13 @@
 <title>RailWatch Canada — Corridor Intelligence</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <style>
 /* ── TOKENS ── */
-:root {
-  --bg:          #0d0f0e;
-  --surface:     #141716;
-  --surface2:    #1b1e1c;
-  --border:      #2a2e2b;
-  --border2:     #3a3e3b;
-  --text:        #e8ede9;
-  --muted:       #8a9189;
-  --accent:      #c8f04a;   /* rail-green — signal lamp colour */
-  --accent2:     #4ac8a0;   /* teal for secondary corridor */
-  --danger:      #f04a4a;
-  --warn:        #f0b84a;
-  --ok:          #4af09a;
-  --rail:        #c8f04a;
-  --font-display: 'Bebas Neue', sans-serif;
-  --font-body:    'DM Sans', sans-serif;
-  --font-mono:    'DM Mono', monospace;
-  --r:           6px;
-}
+:root{color-scheme:dark;--bg:#061021;--surface:#0c2546;--surface2:#0f2c52;--border:#6fb7d63a;--border2:#6fb7d680;--text:#f1f7fd;--muted:#a9bdd6;--accent:#55e0ee;--accent2:#5aa9ff;--danger:#ff8d7a;--warn:#ffc773;--ok:#8fe6c0;--rail:#55e0ee;--font-display:Jost,Futura,system-ui,sans-serif;--font-body:Figtree,system-ui,sans-serif;--font-mono:Figtree,system-ui,sans-serif;--r:14px;--line:#6fb7d63a;--glow:#55e0ee;--warm:#ffc773;--high:#ff8d7a;--ink:#f1f7fd;--mute:#a9bdd6}
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -41,7 +23,7 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
   min-height: 100vh;
 }
@@ -73,21 +55,21 @@ body {
 @keyframes fire-pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.55; } }
 .fire-banner-label {
   font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
+  font-size: 14px;
+  
   color: var(--danger);
   font-weight: 700;
   flex-shrink: 0;
 }
 .fire-banner-text {
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--text);
   flex: 1;
   min-width: 200px;
 }
 .fire-banner-text b { color: var(--warn); }
 .fire-banner-link {
-  font-size: 11px;
+  font-size: 14px;
   color: var(--danger);
   text-decoration: underline;
   cursor: pointer;
@@ -98,7 +80,7 @@ body {
 }
 .fire-banner-count {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 14px;
   color: var(--muted);
   flex-shrink: 0;
 }
@@ -119,11 +101,11 @@ header {
 .logo {
   font-family: var(--font-display);
   font-size: 26px;
-  letter-spacing: 0.04em;
+  
   color: var(--accent);
 }
-.logo span { color: var(--muted); font-size: 14px; font-family: var(--font-body); letter-spacing: 0; margin-left: 10px; }
-.header-meta { font-size: 11px; color: var(--muted); font-family: var(--font-mono); text-align: right; line-height: 1.4; }
+.logo span { color: var(--muted); font-size: 16px; font-family: var(--font-body); letter-spacing: 0; margin-left: 10px; }
+.header-meta { font-size: 14px; color: var(--muted); font-family: var(--font-mono); text-align: right; line-height: 1.4; }
 
 .nav-tabs {
   display: flex;
@@ -134,10 +116,10 @@ header {
 }
 .nav-tab {
   padding: 10px 18px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  
+  
   color: var(--muted);
   cursor: pointer;
   border-bottom: 2px solid transparent;
@@ -174,32 +156,32 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
   padding: 16px 18px;
 }
 .card-title {
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  
+  
   color: var(--muted);
   margin-bottom: 8px;
 }
 .card-value {
   font-family: var(--font-display);
   font-size: 36px;
-  letter-spacing: 0.02em;
+  
   color: var(--text);
   line-height: 1;
 }
 .card-sub {
-  font-size: 11px;
+  font-size: 14px;
   color: var(--muted);
   margin-top: 6px;
   font-family: var(--font-mono);
 }
 
 .section-label {
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  
+  
   color: var(--muted);
   margin: 28px 0 12px;
   display: flex;
@@ -236,16 +218,16 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
 }
 .corridor-dot.secondary { background: var(--accent2); }
 .corridor-dot.tertiary  { background: var(--warn); }
-.corridor-name { font-weight: 500; font-size: 13px; flex: 1; }
-.corridor-route { font-size: 11px; color: var(--muted); font-family: var(--font-mono); }
+.corridor-name { font-weight: 500; font-size: 16px; flex: 1; }
+.corridor-route { font-size: 14px; color: var(--muted); font-family: var(--font-mono); }
 .corridor-badge {
-  font-size: 10px;
+  font-size: 14px;
   padding: 2px 8px;
   border-radius: 3px;
   font-family: var(--font-mono);
-  background: rgba(200,240,74,0.12);
+  background: rgba(85,224,238,0.12);
   color: var(--accent);
-  border: 1px solid rgba(200,240,74,0.3);
+  border: 1px solid rgba(85,224,238,0.3);
 }
 
 /* ── MAP ── */
@@ -270,7 +252,7 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
   border-radius: var(--r);
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 16px;
   outline: none;
   transition: border-color .15s;
 }
@@ -304,35 +286,35 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
   color: var(--accent);
   line-height: 1;
 }
-.tdg-name { font-size: 13px; font-weight: 500; margin-bottom: 3px; }
-.tdg-class-label { font-size: 11px; color: var(--muted); }
+.tdg-name { font-size: 16px; font-weight: 500; margin-bottom: 3px; }
+.tdg-class-label { font-size: 14px; color: var(--muted); }
 .tdg-badges { display: flex; flex-direction: column; gap: 4px; align-items: flex-end; }
 .badge {
-  font-size: 10px;
+  font-size: 14px;
   padding: 2px 7px;
   border-radius: 3px;
   font-family: var(--font-mono);
   white-space: nowrap;
 }
-.badge-class { background: rgba(74,200,160,0.12); color: var(--accent2); border: 1px solid rgba(74,200,160,0.25); }
-.badge-erap  { background: rgba(240,74,74,0.12);  color: var(--danger);  border: 1px solid rgba(240,74,74,0.25); }
-.badge-pg    { background: rgba(240,184,74,0.12); color: var(--warn);    border: 1px solid rgba(240,184,74,0.25); }
+.badge-class { background: rgba(90,169,255,0.12); color: var(--accent2); border: 1px solid rgba(90,169,255,0.25); }
+.badge-erap  { background: rgba(255,141,122,0.12);  color: var(--danger);  border: 1px solid rgba(255,141,122,0.25); }
+.badge-pg    { background: rgba(255,199,115,0.12); color: var(--warn);    border: 1px solid rgba(255,199,115,0.25); }
 .badge-ok    { background: rgba(74,240,154,0.1);  color: var(--ok);      border: 1px solid rgba(74,240,154,0.2); }
-.badge-high  { background: rgba(200,240,74,0.18);  color: var(--accent); border: 1px solid rgba(200,240,74,0.6); font-weight:700; letter-spacing:0.08em; }
-.tdg-notes { font-size: 11px; color: var(--muted); margin-top: 4px; grid-column: 2 / 3; }
+.badge-high  { background: rgba(85,224,238,0.18);  color: var(--accent); border: 1px solid rgba(85,224,238,0.6); font-weight:700;  }
+.tdg-notes { font-size: 14px; color: var(--muted); margin-top: 4px; grid-column: 2 / 3; }
 
 /* ── INCIDENT TABLE ── */
 .incident-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 12px;
+  font-size: 15px;
 }
 .incident-table th {
   text-align: left;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  
+  
   color: var(--muted);
   padding: 8px 10px;
   border-bottom: 1px solid var(--border);
@@ -358,9 +340,9 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
   border-left: 3px solid var(--accent);
 }
 .obs-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; }
-.obs-location { font-weight: 500; font-size: 13px; }
-.obs-date { font-size: 11px; color: var(--muted); font-family: var(--font-mono); }
-.obs-detail { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.obs-location { font-weight: 500; font-size: 16px; }
+.obs-date { font-size: 14px; color: var(--muted); font-family: var(--font-mono); }
+.obs-detail { font-size: 15px; color: var(--muted); margin-top: 4px; }
 .obs-un { font-family: var(--font-display); font-size: 20px; color: var(--accent); }
 
 /* ── OBS SUBMIT FORM ── */
@@ -373,14 +355,14 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
 }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .form-row  { display: flex; flex-direction: column; gap: 4px; }
-.form-row label { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; font-weight: 500; }
+.form-row label { font-size: 14px; color: var(--muted);  font-weight: 500; }
 .form-row input, .form-row select, .form-row textarea {
   background: var(--surface2);
   border: 1px solid var(--border);
   border-radius: var(--r);
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 13px;
+  font-size: 16px;
   padding: 8px 10px;
   outline: none;
   transition: border-color .15s;
@@ -399,9 +381,9 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
   padding: 10px 22px;
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 13px;
+  font-size: 16px;
   cursor: pointer;
-  letter-spacing: 0.04em;
+  
   transition: opacity .15s;
   margin-top: 4px;
 }
@@ -414,13 +396,13 @@ main { padding: 24px; max-width: 1400px; margin: 0 auto; }
 .dot-manual  { background: var(--warn); }
 
 /* ── EMPTY STATE ── */
-.empty { color: var(--muted); font-size: 13px; padding: 24px; text-align: center; }
+.empty { color: var(--muted); font-size: 16px; padding: 24px; text-align: center; }
 
 /* ── FOOTER ── */
 footer {
   border-top: 1px solid var(--border);
   padding: 16px 24px;
-  font-size: 11px;
+  font-size: 14px;
   color: var(--muted);
   font-family: var(--font-mono);
   display: flex;
@@ -429,24 +411,45 @@ footer {
   margin-top: 40px;
 }
 footer a { color: var(--accent); text-decoration: none; }
+
+/* ── CriticalTO board shell ── */
+body{font-size:17px;line-height:1.55;overflow-x:clip}h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}h1{font-size:clamp(42px,5.200vw,72px)}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}:focus-visible{outline:3px solid var(--glow);outline-offset:3px;border-radius:6px}a{text-underline-offset:.2em}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{position:static;height:auto;border:0;background:none;padding:20px 0 14px;display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}.mark{font:600 25px var(--font-display);text-decoration:none;margin-right:auto;color:inherit}header nav{display:flex;gap:4px 26px}header nav a{text-decoration:none;font-weight:500;padding:10px 0;color:inherit}header nav a:hover{text-decoration:underline}
+.switch{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:4px 14px}.switch a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:9px 15px;border-radius:99px;border:1px solid transparent;color:#c4d5e8}.switch a:hover{border-color:var(--line)}.switch [aria-current]{background:#55e0ee1f;border-color:#55e0ee70;color:var(--ink)}
+.open{background:radial-gradient(60vw 50vw at 78% 40%,#12406d 0,#0a2347 42%,transparent 72%),var(--bg)}.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 60px;align-items:center;padding-block:clamp(20px,3vw,44px) clamp(28px,3.500vw,48px)}
+.top.solo{grid-template-columns:minmax(0,1fr)}.lead{font-size:20px;color:#cfdff0;margin-top:20px;max-width:36ch}#last-updated{margin-top:18px;font-size:15px;color:var(--mute)}
+/* dispute panel */
+#lab{border:1px solid #ffc77366;border-radius:22px;padding:26px 28px;background:linear-gradient(150deg,#ffc77317,#0c264a99 46%);position:relative;overflow:hidden}#lab.high{border-color:#ff8d7a99;background:linear-gradient(150deg,#ff8d7a26,#0c264a99 46%)}
+#lab h2{font-size:23px}#lab .cd{display:flex;align-items:center;gap:20px;margin-top:14px}#lab .cd b{font:500 clamp(76px,8.500vw,118px)/.86 var(--font-display);letter-spacing:-.04em;color:var(--warm);text-shadow:0 0 44px #ffc77366}#lab.high .cd b{color:var(--high);text-shadow:0 0 44px #ff8d7a66}#lab .cd span{font-size:20px;line-height:1.3;max-width:19ch}#lab p{font-size:16px;color:#cfdff0;margin-top:16px;max-width:56ch}#lab .due{color:var(--warm)}
+.track{padding-block:8px 40px}.track ol{list-style:none;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative;gap:0 18px}.track ol::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:#6fb7d64d}.track ol::after{content:"";position:absolute;left:0;top:7px;height:2px;width:var(--at);background:linear-gradient(90deg,#ffc77330,var(--warm));box-shadow:0 0 12px var(--warm)}
+.track li{position:relative;padding-top:28px;font-size:16px;line-height:1.35;color:#cfdff0}.track li::before{content:"";position:absolute;z-index:1;left:0;top:0;width:16px;height:16px;border-radius:50%;background:#0b2446;border:2px solid #7fa6c6}.track li.done::before{background:var(--warm);border-color:var(--warm)}.track li b{display:block;font:500 19px var(--font-display);color:var(--ink)}
+.today{position:absolute;z-index:2;top:-2px;left:var(--at);width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px #ffc77355,0 0 26px var(--warm);animation:td 2.600s ease-in-out infinite}@keyframes td{50%{box-shadow:0 0 0 10px #ffc77322,0 0 30px var(--warm)}}.today span{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:14px;font-weight:600;color:var(--warm);white-space:nowrap}
+.track .nt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 36px;margin-top:30px;font-size:16px;color:#cfdff0}.track .sr{font-size:15px;color:var(--mute);margin-top:20px}.track .sr a{color:inherit}
+.mapkey{background:#0a1f3df2;border:1px solid var(--line);border-radius:14px;max-width:min(340px,calc(100vw - 90px));font-family:var(--font-body);color:var(--ink)}.mapkey summary{cursor:pointer;font-size:16px;font-weight:600;padding:10px 16px}.leaflet-bar a{background:#0b2446!important;color:var(--ink)!important;border-color:var(--line)!important}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#0b2446;color:var(--ink)}.leaflet-popup-content{font:15px/1.5 var(--font-body)}.leaflet-control-attribution{background:#061021cc!important;color:var(--mute)!important}.leaflet-control-attribution a{color:var(--mute)!important}
+#corridor-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:12px}#corridor-list .corridor-bar{margin:0}#tab-overview>div:has(#cam-toggle){flex-wrap:wrap}.incident-table{min-width:620px}
+/* tabs and content */
+.nav-tabs{position:sticky;top:0;z-index:1001;background:#061021e8;backdrop-filter:blur(12px);border-block:1px solid var(--line);padding:0 max(5vw,18px);overflow-x:auto;scrollbar-width:none}@media(min-width:1240px){.nav-tabs{padding-inline:calc((100vw - 1240px)/2 + 5vw)}}.nav-tab{flex:none;font-size:15px;padding:15px 14px}.nav-tab:first-child{margin-left:-14px}.nav-tab.active{color:var(--ink);border-bottom-color:var(--glow)}
+main{max-width:1240px;padding:12px max(5vw,18px) 64px}.section-label{font:500 27px/1.15 var(--font-display);color:var(--ink);margin:40px 0 16px}.section-label::after{display:none}.card,.corridor-bar,.tdg-card,.obs-card,.obs-form{background:linear-gradient(140deg,#173f6899,#0a214299)}.card-title{font-size:16px;color:var(--ink)}.card-value{font-weight:500;font-size:38px}.obs-card{border-left-width:1px}.badge,.corridor-badge{border-radius:99px;font-size:14px;padding:3px 11px}#corridor-map{height:520px;border-radius:20px;background:#0a1c36}.incident-table{font-size:15px}.incident-table td,.incident-table th{padding:12px 12px}.btn-submit{color:#04202c;border-radius:99px;font-size:16px;padding:12px 24px}
+#fire-banner{position:static;background:linear-gradient(90deg,#ff8d7a26,#0b2446);border-color:#ff8d7a66;padding-inline:max(5vw,18px)}footer{max-width:1240px;margin:auto;padding:28px max(5vw,18px) 48px;flex-wrap:wrap;gap:8px 28px;font-size:15px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.track .nt{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.track ol{grid-template-columns:minmax(0,1fr);gap:0;padding-left:0}.track ol::before,.track ol::after{left:7px;top:4px;bottom:20px;width:2px;height:auto}.track ol::after{height:calc((100% - 24px)*var(--f));bottom:auto}.track li{padding:0 0 22px 34px}.track .today{top:calc(4px + (100% - 24px)*var(--f));left:8px;margin-top:-10px}.today span{bottom:auto;top:0;left:34px;transform:none;background:var(--bg);padding:0 8px;border-radius:6px}#corridor-map{height:400px}}
+@media(max-width:640px){header nav{gap:4px 16px;font-size:15px}header nav .x{display:none}#lab{padding:22px 20px}#lab .cd span{font-size:18px}.form-grid{grid-template-columns:minmax(0,1fr)}.form-span-2{grid-column:auto}.tdg-card{grid-template-columns:minmax(0,1fr)}.tdg-notes{grid-column:auto}.tdg-badges{align-items:flex-start}}
 </style>
 </head>
 <body>
 
-<header>
-  <div>
-    <span class="logo">RAILWATCH<span>CANADA</span></span>
-  </div>
-  <div class="header-meta">
-    <div id="last-updated">Loading…</div>
-    <div>National freight rail intelligence</div>
-  </div>
-</header>
+<div class="open"><div class="w">
+<header><a class="mark" href="https://criticalto.ca/">CriticalTO</a><nav aria-label="Main"><a href="https://criticalto.ca/#now" class="x">Right now</a><a href="https://criticalto.ca/risk.html">Risk</a><a href="https://criticalto.ca/brief-2026-12-28.html">Brief</a><a href="https://criticalto.ca/#about">About</a></nav></header>
+<nav class="switch" aria-label="Boards"><a href="https://data.criticalto.ca/">Toronto</a><a href="https://waterwatch.criticalto.ca/">WaterWatch</a><a href="https://rail.criticalto.ca/" aria-current="page">RailWatch</a><a href="https://fuel.criticalto.ca/">Refineries</a><a href="https://global.criticalto.ca/">Global supply</a><a href="https://pei.criticalto.ca/">Prince Edward Island</a></nav>
+<div class="top solo" id="top"><div><h1>What moves by rail</h1><p class="lead">Canada’s freight lines, what they carry, and what has gone wrong on them.</p><div id="last-updated">Loading</div></div><section id="lab" hidden aria-live="polite"></section></div>
+<div class="track" id="track" hidden></div>
+</div></div>
 
 <div id="fire-banner">
   <div class="fire-banner-row">
-    <span class="fire-banner-icon">🔥</span>
-    <span class="fire-banner-label">FIRE WATCH</span>
+        <span class="fire-banner-label">Fire watch</span>
     <span class="fire-banner-text" id="fire-banner-text">Loading…</span>
     <span class="fire-banner-count" id="fire-banner-count"></span>
     <button class="fire-banner-link" onclick="switchTab('incidents'); document.getElementById('fire-watch-section')?.scrollIntoView({behavior:'smooth'});">View details →</button>
@@ -471,16 +474,16 @@ footer a { color: var(--accent); text-decoration: none; }
 <!-- ══ OVERVIEW ══════════════════════════════════════════════════════ -->
 <div id="tab-overview" class="tab-panel active">
 
-  <div class="section-label">Active Corridors</div>
+  <div class="section-label">Freight lines</div>
 
   <div style="display:flex;align-items:center;gap:16px;margin-bottom:8px;">
-  <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;">
+  <label style="font-size:15px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;">
     <input type="checkbox" id="cam-toggle" onchange="toggleCameras()"
            style="accent-color:var(--accent2)">
     Show MTO traffic cameras near corridors
   </label>
-  <span id="cam-count" style="font-size:11px;color:var(--muted);font-family:var(--font-mono)"></span>
-  <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;margin-left:8px;">
+  <span id="cam-count" style="font-size:14px;color:var(--muted);font-family:var(--font-mono)"></span>
+  <label style="font-size:15px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;margin-left:8px;">
     <input type="checkbox" id="decom-toggle" onchange="toggleDecommissioned()"
            style="accent-color:var(--warn)">
     Show decommissioned / abandoned infrastructure
@@ -493,7 +496,7 @@ footer a { color: var(--accent); text-decoration: none; }
   <div class="section-label">Key indicators</div>
   <div class="grid-4" id="kpi-grid">
     <div class="card"><div class="card-title">Dundas Sub incidents (all time)</div><div class="card-value" id="kpi-tsb-total">—</div><div class="card-sub">TSB 1983–present</div></div>
-    <div class="card"><div class="card-title">with dangerous goods</div><div class="card-value" id="kpi-tsb-dg" style="color:var(--danger)">—</div><div class="card-sub">Dundas Sub</div></div>
+    <div class="card"><div class="card-title">Involving dangerous goods</div><div class="card-value" id="kpi-tsb-dg" style="color:var(--danger)">—</div><div class="card-sub">Dundas Sub</div></div>
     <div class="card"><div class="card-title">Community observations</div><div class="card-value" id="kpi-obs" style="color:var(--accent)">—</div><div class="card-sub">Submitted to RailWatch</div></div>
     <div class="card"><div class="card-title">TDG substances tracked</div><div class="card-value" id="kpi-tdg">—</div><div class="card-sub">Schedule 1 lookup</div></div>
   </div>
@@ -507,7 +510,7 @@ footer a { color: var(--accent); text-decoration: none; }
 <div id="tab-tdg" class="tab-panel">
 
   <div class="section-label">Dangerous goods lookup — Transport Canada Schedule 1</div>
-  <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">
+  <p style="font-size:16px; color:var(--muted); margin-bottom:16px;">
     Search by UN number, substance name, or class. Placard class numbers correspond to
     the TDG Regulations (SOR/2001-286). ERAP = Emergency Response Assistance Plan required.
   </p>
@@ -526,7 +529,7 @@ footer a { color: var(--accent); text-decoration: none; }
 <!-- ══ CAR DECODER ════════════════════════════════════════════════════ -->
 <div id="tab-decoder" class="tab-panel">
   <div class="section-label">Reporting mark decoder</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">
+  <p style="font-size:16px;color:var(--muted);margin-bottom:16px;">
     Every freight car in North America carries a reporting mark (1–4 letters) and car number stencilled on the side.
     Enter a reporting mark to identify the owner or lessor, fleet type, and what commodities are commonly carried.
     Car numbers are logged for the community observation record.
@@ -542,7 +545,7 @@ footer a { color: var(--accent); text-decoration: none; }
   <div id="decoder-results" class="tdg-results"></div>
 
   <div class="section-label" style="margin-top:28px;">June 14, 2026 — Dundas Sub consist log</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">
+  <p style="font-size:16px;color:var(--muted);margin-bottom:14px;">
     Eastbound mixed manifest train observed ~11:30 AM on the CN Dundas Subdivision.
     Two tank car blocks (AITX, PROX, TLPX) and mixed freight (CEFX, CBFX, GTW).
     GTW heritage mark suggests cross-border origin via Windsor/Sarnia from Michigan or Ohio.
@@ -568,15 +571,15 @@ footer a { color: var(--accent); text-decoration: none; }
 <div id="tab-incidents" class="tab-panel">
 
   <div id="fire-watch-section">
-    <div class="section-label">🔥 Fire Watch — active wildfire/rail intersections</div>
-    <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">
-      Wildfire activity intersecting Ontario rail corridors — service suspensions, crew evacuations, and TDG-relevant exposure. New module, launched 15 Jul 2026.
+    <div class="section-label">Wildfires on rail lines</div>
+    <p style="font-size:16px;color:var(--muted);margin-bottom:16px;">
+      Wildfire activity intersecting Ontario rail corridors — service suspensions, crew evacuations, and TDG-relevant exposure.
     </p>
     <div id="fire-watch-cards" style="display:flex;flex-direction:column;gap:12px;margin-bottom:28px;"></div>
   </div>
 
   <div class="section-label">TSB rail occurrences — CN Dundas Subdivision</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">
+  <p style="font-size:16px;color:var(--muted);margin-bottom:16px;">
     Transportation Safety Board occurrence records filtered to the Dundas Subdivision and expanding nationally.
   </p>
   <div style="overflow-x:auto;">
@@ -589,7 +592,7 @@ footer a { color: var(--accent); text-decoration: none; }
   </div>
 
   <div class="section-label" style="margin-top:28px;">Notable Canadian rail incidents</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">
+  <p style="font-size:16px;color:var(--muted);margin-bottom:16px;">
     Major incidents across Canada that shaped the regulations, tank car standards, and emergency response protocols now in effect on the Dundas Sub and every corridor RailWatch monitors.
   </p>
   <div style="overflow-x:auto;">
@@ -607,7 +610,7 @@ footer a { color: var(--accent); text-decoration: none; }
   <div class="section-label">Submit an observation</div>
 
   <div class="obs-form">
-    <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">
+    <p style="font-size:16px;color:var(--muted);margin-bottom:14px;">
       Saw a placard you didn't recognize? Noticed unusual rail traffic? Submit here.
       Observations are reviewed and added to the public feed. UN numbers are on the
       orange placard panel below the hazard class diamond.
@@ -683,7 +686,7 @@ footer a { color: var(--accent); text-decoration: none; }
       </div>
     </div>
     <button class="btn-submit" onclick="submitObservation()">Submit observation →</button>
-    <div id="obs-submit-msg" style="font-size:12px;color:var(--muted);margin-top:8px;"></div>
+    <div id="obs-submit-msg" style="font-size:15px;color:var(--muted);margin-top:8px;"></div>
   </div>
 
   <div class="section-label">Community observation feed</div>
@@ -693,19 +696,19 @@ footer a { color: var(--accent); text-decoration: none; }
 <!-- ══ RAIL VIDEO ════════════════════════════════════════════════════ -->
 <div id="tab-youtube" class="tab-panel">
   <div class="section-label">Rail video intelligence — YouTube channel monitoring</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">
+  <p style="font-size:16px;color:var(--muted);margin-bottom:16px;">
     Structured observations automatically extracted from railfan YouTube channels.
     Confidence reflects how much data was extractable from the video title, description, and thumbnail.
     Click any row to open the source video.
   </p>
   <div id="yt-channel-summary" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;"></div>
   <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-    <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;">
+    <label style="font-size:15px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;">
       <input type="checkbox" id="yt-ontario-only" onchange="renderYoutube()"
              style="accent-color:var(--accent)">
       Show Ontario corridors only
     </label>
-    <span id="yt-filter-count" style="font-size:11px;color:var(--muted);font-family:var(--font-mono)"></span>
+    <span id="yt-filter-count" style="font-size:14px;color:var(--muted);font-family:var(--font-mono)"></span>
   </div>
   <div style="overflow-x:auto;">
     <table class="incident-table" id="yt-table">
@@ -732,7 +735,7 @@ footer a { color: var(--accent); text-decoration: none; }
 <!-- ══ CORRELATIONS ═════════════════════════════════════════════════ -->
 <div id="tab-correlations" class="tab-panel">
   <div class="section-label">Consist correlation — cross-observer train tracking</div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">
+  <p style="font-size:16px;color:var(--muted);margin-bottom:16px;">
     When the same train symbol appears in videos from multiple observers at different locations,
     RailWatch can infer transit time, speed, and direction of travel. This is the foundation
     for tracking dangerous goods shipments across the corridor network.
@@ -762,7 +765,7 @@ footer a { color: var(--accent); text-decoration: none; }
     </table>
   </div>
   <div class="section-label" style="margin-top:28px;">How this works</div>
-  <div class="card" style="max-width:700px;font-size:13px;line-height:1.8;color:var(--muted);">
+  <div class="card" style="max-width:700px;font-size:16px;line-height:1.8;color:var(--muted);">
     <p style="margin-bottom:10px;">Brockville RailFan titles like <span style="color:var(--text);font-family:var(--font-mono)">"CN Train 368 Eastbound June 15, 2026"</span>
     contain train symbols. When the same symbol appears in a Bayview Junction video from Trackside Ontario
     earlier the same day, RailWatch can calculate transit time and average speed.</p>
@@ -796,7 +799,7 @@ footer a { color: var(--accent); text-decoration: none; }
       transparency improves.
     </p>
     <div class="section-label" style="margin-top:20px;">Data sources</div>
-    <ul style="font-size:13px;color:var(--muted);padding-left:18px;line-height:2;">
+    <ul style="font-size:16px;color:var(--muted);padding-left:18px;line-height:2;">
       <li>Transportation Safety Board of Canada — Rail Occurrence Database (1983–present)</li>
       <li>Transport Canada — TDG Schedule 1 Regulations (SOR/2001-286)</li>
       <li>Transport Canada — Weekly Freight Rail Service &amp; Performance Data</li>
@@ -805,7 +808,7 @@ footer a { color: var(--accent); text-decoration: none; }
       <li>Community observations (submitted via this platform)</li>
     </ul>
     <div class="section-label" style="margin-top:20px;">What we cannot show (yet)</div>
-    <p style="font-size:13px;color:var(--muted);">
+    <p style="font-size:16px;color:var(--muted);">
       Real-time car positions, cargo manifests, specific shipper/consignee information, and
       bill of lading data are held by CN and CPKC under commercial confidentiality. Access
       requires carrier partnership agreements. RailWatch is pursuing these through formal
@@ -814,19 +817,10 @@ footer a { color: var(--accent); text-decoration: none; }
   </div>
 </div>
 
-</main>
-
-<footer>
-  <div>RailWatch Canada — a <a href="https://criticalto.ca">Critical TO</a> platform</div>
-  <div id="footer-status">Data: loading…</div>
-</footer>
-
-
-
 <!-- ══ ROSTER ═════════════════════════════════════════════════════════ -->
 <div id="tab-roster" class="tab-panel">
-  <div class="section-label">Locomotive & Rolling Stock Roster</div>
-  <p style="color:var(--muted);font-size:13px;margin-bottom:20px;max-width:800px;">
+  <div class="section-label">Locomotives and rolling stock</div>
+  <p style="color:var(--muted);font-size:16px;margin-bottom:20px;max-width:800px;">
     Units observed 2 or more times across all monitored channels. CN and VIA units
     appear first. Click any card to expand the full sighting history.
     Data accumulates with each scrape run.
@@ -836,10 +830,10 @@ footer a { color: var(--accent); text-decoration: none; }
     <input id="roster-search" type="text" placeholder="Search road, number, or train..."
            oninput="renderRoster()"
            style="background:var(--surface);border:1px solid var(--border2);border-radius:var(--r);
-                  padding:8px 12px;color:var(--text);font-family:var(--font-mono);font-size:12px;
+                  padding:8px 12px;color:var(--text);font-family:var(--font-mono);font-size:15px;
                   outline:none;width:240px;">
     <div id="roster-road-filters" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
-    <div id="roster-stats" style="font-size:11px;color:var(--muted);font-family:var(--font-mono);margin-left:auto;"></div>
+    <div id="roster-stats" style="font-size:14px;color:var(--muted);font-family:var(--font-mono);margin-left:auto;"></div>
   </div>
 
   <div id="roster-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;"></div>
@@ -857,7 +851,7 @@ footer a { color: var(--accent); text-decoration: none; }
       <div style="font-family:var(--font-display);font-size:20px;color:var(--accent);margin-bottom:8px;">
         RAILWATCH FACILITIES ACCESS
       </div>
-      <div style="color:var(--muted);font-size:12px;margin-bottom:20px;line-height:1.6;">
+      <div style="color:var(--muted);font-size:15px;margin-bottom:20px;line-height:1.6;">
         Enter your GitHub fine-grained PAT scoped to <code style="color:var(--accent2)">railwatch-facilities</code>.
         The token is held in session memory only and never written to disk or sent anywhere except GitHub's API.
       </div>
@@ -866,27 +860,27 @@ footer a { color: var(--accent); text-decoration: none; }
                placeholder="github_pat_..."
                style="flex:1;background:var(--surface2);border:1px solid var(--border2);
                       border-radius:var(--r);padding:8px 12px;color:var(--text);
-                      font-family:var(--font-mono);font-size:12px;outline:none;">
+                      font-family:var(--font-mono);font-size:15px;outline:none;">
         <button onclick="adminAuth()"
                 style="background:var(--accent);color:var(--bg);border:none;
                        border-radius:var(--r);padding:8px 16px;cursor:pointer;
-                       font-family:var(--font-display);font-size:14px;letter-spacing:0.05em;">
+                       font-family:var(--font-display);font-size:16px;">
           CONNECT
         </button>
       </div>
-      <div id="admin-auth-error" style="color:var(--danger);font-size:11px;margin-top:8px;display:none;"></div>
+      <div id="admin-auth-error" style="color:var(--danger);font-size:14px;margin-top:8px;display:none;"></div>
     </div>
   </div>
 
   <div id="admin-console" style="display:none;">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
-      <div style="font-size:12px;color:var(--ok);font-family:var(--font-mono)">
+      <div style="font-size:15px;color:var(--ok);font-family:var(--font-mono)">
         ● Connected to railwatch-facilities
         <span id="admin-identity" style="color:var(--muted);margin-left:8px;"></span>
       </div>
       <button onclick="adminDisconnect()"
               style="background:transparent;border:1px solid var(--border2);color:var(--muted);
-                     border-radius:var(--r);padding:4px 12px;cursor:pointer;font-size:11px;">
+                     border-radius:var(--r);padding:4px 12px;cursor:pointer;font-size:14px;">
         Disconnect
       </button>
     </div>
@@ -894,12 +888,12 @@ footer a { color: var(--accent); text-decoration: none; }
     <!-- File browser -->
     <div style="display:grid;grid-template-columns:240px 1fr;gap:16px;min-height:500px;">
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:12px;">
-        <div style="font-size:11px;color:var(--muted);font-family:var(--font-mono);
-                    margin-bottom:10px;letter-spacing:0.05em;">REPOSITORY FILES</div>
-        <div id="admin-file-list" style="font-size:12px;"></div>
+        <div style="font-size:14px;color:var(--muted);font-family:var(--font-mono);
+                    margin-bottom:10px;">REPOSITORY FILES</div>
+        <div id="admin-file-list" style="font-size:15px;"></div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:16px;">
-        <div id="admin-file-viewer" style="font-size:12px;color:var(--muted);">
+        <div id="admin-file-viewer" style="font-size:15px;color:var(--muted);">
           Select a file to view its contents.
         </div>
       </div>
@@ -908,12 +902,22 @@ footer a { color: var(--accent); text-decoration: none; }
     <!-- Manual observations section -->
     <div style="margin-top:24px;">
       <div class="section-label">Manual Observations</div>
-      <div id="admin-observations" style="font-size:12px;color:var(--muted);">
+      <div id="admin-observations" style="font-size:15px;color:var(--muted);">
         Loading observations from facilities repo...
       </div>
     </div>
   </div>
 </div>
+
+
+</main>
+
+<footer>
+  <div>RailWatch Canada — a <a href="https://criticalto.ca">Critical TO</a> platform</div>
+  <div id="footer-status">Data: loading…</div>
+</footer>
+
+
 
 <script>
 // ── STATE ──────────────────────────────────────────────────────────────
@@ -1033,6 +1037,46 @@ async function loadAll() {
   loadFireWatch();     // non-blocking
 }
 
+// ── LABOUR DISPUTE PANEL ────────────────────────────────────────────────
+// Dates and status come from railwatch_labour.json. The countdown is worked out from today's date in Toronto.
+const LAB_SAVED = {"how_to_use": "Checked by a person. When something changes, edit status, checked and recheck_by. status is one of: talks, notice (72-hour strike or lockout notice given), stoppage, settled. 'settled' removes the panel. The countdown and timeline work themselves out from the dates.", "railway": "CN", "status": "talks", "checked": "2026-12-27", "recheck_by": "2027-01-04", "contract_ends": "2026-12-31", "earliest_stoppage": "2027-03-14", "steps": [{"date": "2026-12-08", "label": "Union files a notice of dispute"}, {"date": "2026-12-23", "label": "Federal conciliator in place"}, {"date": "2026-12-31", "label": "Contract ends"}, {"date": "2027-02-21", "label": "Conciliation ends, at the latest", "estimate": true}, {"date": "2027-03-14", "label": "Strike or lockout becomes legal", "estimate": true}], "notes": ["About 6,000 conductors, engineers and yard workers belong to the union in this dispute, the Teamsters Canada Rail Conference.", "A second CN contract ends the same day and is also in dispute. It covers about 2,800 track workers in United Steelworkers Local 2004.", "CPKC is not part of this. Its train crew contract runs to the end of 2027."], "sources": [{"name": "CN on the Teamsters talks", "url": "https://www.cn.ca/en/newsroom/bargaining-updates/cn-and-tcrc"}, {"name": "Trains on the track workers", "url": "https://www.trains.com/pro/freight/class-i/cn-files-notice-of-dispute-in-negotiations-with-canadian-track-workers-union/"}, {"name": "Shipping Matters on the legal steps", "url": "https://shippingmatters.ca/teamsters-file-notice-of-dispute-with-cn-following-bargaining-impasse/"}]};
+const labDay = s => Date.parse(s + 'T12:00:00Z');
+const labFmt = s => new Date(labDay(s)).toLocaleDateString('en-CA', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+async function loadLabour() {
+  let d = LAB_SAVED;
+  try { const r = await fetch('railwatch_labour.json?v=' + Date.now()); if (r.ok) d = await r.json(); } catch (e) {}
+  renderLabour(d);
+  // If the Toronto board records a strike or lockout notice first, follow it.
+  try {
+    const t = await (await fetch('https://data.criticalto.ca/tii_data_latest.json?v=' + Date.now())).json();
+    const cn = (t.results || []).find(x => x.indicator === 'CN Freight Labour Risk');
+    if (cn && cn.value === 2 && d.status === 'talks') renderLabour({ ...d, status: 'notice' });
+  } catch (e) {}
+}
+function renderLabour(d) {
+  const box = document.getElementById('lab'), tr = document.getElementById('track');
+  if (!d || !d.contract_ends || d.status === 'settled') { box.hidden = tr.hidden = true; document.getElementById('top').classList.add('solo'); return; }
+  const forced = new URLSearchParams(location.search).get('day');
+  const today = /^\d{4}-\d\d-\d\d$/.test(forced || '') ? forced : new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
+  const left = s => Math.round((labDay(s) - labDay(today)) / 864e5), end = left(d.contract_ends), legal = left(d.earliest_stoppage);
+  const days = n => n === 1 ? 'day' : 'days';
+  let head = d.railway + ' contract dispute', big = '', say = '', more = '', high = false;
+  const early = `No strike or lockout is legal before about ${labFmt(d.earliest_stoppage)}, by our count. An early conciliator’s report would bring that forward.`;
+  if (d.status === 'stoppage') { high = true; say = `${d.railway} trains are stopped.`; }
+  else if (d.status === 'notice') { high = true; big = '72'; say = 'hours’ notice of a strike or lockout has been given.'; }
+  else if (end > 0) { big = end; say = `${days(end)} until the contract with ${d.railway}’s train crews ends`; more = 'Trains keep running. ' + early; }
+  else if (end === 0) { say = `The contract with ${d.railway}’s train crews ends today.`; more = 'Trains keep running. ' + early; }
+  else if (legal > 0) { big = legal; say = `${days(legal)} before a strike or lockout could be legal, by our count`; more = `${d.railway}’s train crews have been without a contract since ${labFmt(d.contract_ends)}. An early conciliator’s report would bring the date forward.`; }
+  else { high = true; say = 'A strike or lockout is now legal with 72 hours’ notice.'; more = 'That date is our count. Talks may have been extended.'; }
+  box.className = high ? 'high' : '';
+  const late = today > d.recheck_by;
+  box.innerHTML = `<h2>${escapeHtml(head)}</h2><div class="cd">${big !== '' ? `<b>${big}</b>` : ''}<span>${escapeHtml(say)}</span></div>${more ? `<p>${escapeHtml(more)}</p>` : ''}<p${late ? ' class="due"' : ''}>Last checked ${labFmt(d.checked)}.${late ? ' This is overdue for another look, so read the sources below.' : ''}</p>`;
+  const st = d.steps, n = st.length, at = (() => { for (let i = n - 1; i >= 0; i--) if (left(st[i].date) <= 0) { if (i === n - 1) return i; const a = labDay(st[i].date), b = labDay(st[i + 1].date); return i + (labDay(today) - a) / (b - a); } return 0; })();
+  tr.innerHTML = `<ol style="--n:${n};--at:calc((100% + 18px) * ${at / n} + 8px);--f:${at / (n - 1)}">${st.map(x => `<li class="${left(x.date) <= 0 ? 'done' : ''}"><b>${x.estimate ? 'About ' : ''}${labFmt(x.date)}</b>${escapeHtml(x.label)}</li>`).join('')}<div class="today" aria-hidden="true"><span>Today</span></div></ol><div class="nt">${(d.notes || []).map(x => `<p>${escapeHtml(x)}</p>`).join('')}</div><p class="sr"><a href="https://criticalto.ca/brief-2026-12-28.html">Read our brief on what this means for Toronto</a>. Sources: ${(d.sources || []).map(x => `<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener">${escapeHtml(x.name)}</a>`).join(', ')}.</p>`;
+  box.hidden = tr.hidden = false; document.getElementById('top').classList.remove('solo');
+}
+loadLabour();
+
 // ── FIRE WATCH ──────────────────────────────────────────────────────────
 async function loadFireWatch() {
   try {
@@ -1052,7 +1096,8 @@ async function loadFireWatch() {
 function renderFireBanner() {
   const banner = document.getElementById('fire-banner');
   const d = state.firewatch;
-  const active = (d && d.incidents || []).filter(i => i.status === 'active');
+  const active = (d && d.incidents || []).filter(i => i.status === 'active' &&
+    Date.now() - new Date(i.last_updated || i.date_reported) < 14 * 864e5);  // 14 days without an update takes it down
   if (!active.length) { banner.classList.remove('show'); return; }
 
   const first = active[0];
@@ -1071,7 +1116,7 @@ function renderFireWatchCards() {
   const d = state.firewatch;
   const incidents = (d && d.incidents) || [];
   if (!incidents.length) {
-    el.innerHTML = `<div style="font-size:12px;color:var(--muted);">No Fire Watch incidents on file.</div>`;
+    el.innerHTML = `<div style="font-size:15px;color:var(--muted);">No Fire Watch incidents on file.</div>`;
     return;
   }
   el.innerHTML = incidents.map(inc => {
@@ -1085,15 +1130,16 @@ function renderFireWatchCards() {
     return `
       <div class="card" style="border-left:3px solid ${statusColor};">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
-          <div style="font-size:13px;font-weight:500;">${escapeHtml(inc.headline || inc.id)}</div>
-          <span style="font-family:var(--font-mono);font-size:10px;color:${statusColor};text-transform:uppercase;letter-spacing:0.05em;">${escapeHtml(inc.status || '')}</span>
+          <div style="font-size:16px;font-weight:500;">${escapeHtml(inc.headline || inc.id)}</div>
+          <span style="font-family:var(--font-mono);font-size:14px;color:${statusColor};">${escapeHtml(inc.status || '')}</span>
         </div>
-        <div style="font-size:11px;color:var(--muted);font-family:var(--font-mono);margin-top:6px;">
+        <div style="font-size:14px;color:var(--muted);font-family:var(--font-mono);margin-top:6px;">
           ${escapeHtml(loc.community || '')} · ${escapeHtml(corr.operator || '')} ${escapeHtml(corr.subdivision || '')} Sub · reported ${escapeHtml(inc.date_reported || '')}
         </div>
-        ${evac ? `<div style="font-size:11.5px;color:var(--warn);margin-top:8px;">Evacuation orders: ${escapeHtml(evac)}</div>` : ''}
-        ${inc.tdg_relevance && inc.tdg_relevance.historical_precedent ? `<div style="font-size:11.5px;color:var(--muted);margin-top:8px;">${escapeHtml(inc.tdg_relevance.historical_precedent)}</div>` : ''}
-        ${sources ? `<div style="font-size:11px;margin-top:10px;">Sources: ${sources}</div>` : ''}
+        ${inc.resolution ? `<div style="font-size:16px;margin-top:8px;">${escapeHtml(inc.resolution)}</div>` : ''}
+        ${evac ? `<div style="font-size:14px;color:var(--warn);margin-top:8px;">Evacuation orders: ${escapeHtml(evac)}</div>` : ''}
+        ${inc.tdg_relevance && inc.tdg_relevance.historical_precedent ? `<div style="font-size:14px;color:var(--muted);margin-top:8px;">${escapeHtml(inc.tdg_relevance.historical_precedent)}</div>` : ''}
+        ${sources ? `<div style="font-size:14px;margin-top:10px;">Sources: ${sources}</div>` : ''}
       </div>
     `;
   }).join('');
@@ -1126,7 +1172,7 @@ function renderHeader() {
   const ts = sources[0];
   if (!ts) return;
   document.getElementById('last-updated').textContent =
-    'Updated: ' + ts.slice(0,16).replace('T',' ') + ' UTC';
+    'Updated ' + new Date(ts).toLocaleString('en-CA', { timeZone: 'America/Toronto', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ', Toronto time';
 }
 
 // ── MAP ─────────────────────────────────────────────────────────────────
@@ -1302,7 +1348,7 @@ function renderMap() {
 
   // Toronto Union — hub of all corridors
   L.circleMarker([43.6450,-79.3800], {
-    radius: 9, color:'#c8f04a', fillColor:'#c8f04a', fillOpacity:0.95, weight:2
+    radius: 9, color:'#55e0ee', fillColor:'#55e0ee', fillOpacity:0.95, weight:2
   }).addTo(map).bindPopup(
     '<b>Toronto Union Station</b><br>Hub of CN Kingston, Oakville, Halton, Bala Subs<br>' +
     'CPKC Galt Sub · GO Transit · Via Rail · RailWatch hub'
@@ -1417,21 +1463,23 @@ function renderMap() {
   // ── MAP LEGEND ──────────────────────────────────────────────────────
   const legend = L.control({ position: 'bottomright' });
   legend.onAdd = function() {
-    const d = L.DomUtil.create('div');
-    d.style.cssText = 'background:rgba(13,15,14,0.88);border:1px solid #2a2e2b;border-radius:6px;padding:10px 14px;font-family:DM Sans,sans-serif;font-size:11px;color:#8a9189;line-height:2;min-width:180px;max-height:360px;overflow-y:auto;';
+    const box = L.DomUtil.create('details', 'mapkey'), d = document.createElement('div');
+    box.innerHTML = '<summary>Map key</summary>'; box.appendChild(d);
+    L.DomEvent.disableClickPropagation(box); L.DomEvent.disableScrollPropagation(box);
+    d.style.cssText = 'padding:10px 14px;font-size:15px;color:#cfdff0;line-height:1.9;max-height:300px;overflow-y:auto;';
     d.innerHTML = `
-      <div style="color:#e8ede9;font-weight:600;margin-bottom:4px;letter-spacing:.08em;font-size:10px;text-transform:uppercase;">Corridors — Ontario</div>
-      <div><span style="color:#c8f04a">━━</span> CN Dundas / Oakville Sub<span style="color:#c8f04a;font-size:9px">ACTIVE</span></div>
+      <div style="color:#e8ede9;font-weight:600;margin-bottom:4px;font-size:14px;">Ontario</div>
+      <div><span style="color:#55e0ee">━━</span> CN Dundas / Oakville Sub<span style="color:#55e0ee;font-size:9px">ACTIVE</span></div>
       <div><span style="color:#4ac8a0">╌╌</span> CN Chatham Sub</div>
       <div><span style="color:#f0b84a">╌╌</span> CN Kingston Sub (Toronto–Montreal)</div>
       <div><span style="color:#f0b84a">╌╌</span> CN Smiths Falls Sub (Ottawa–Napanee)</div>
       <div><span style="color:#f0b84a">╌╌╌</span> VIA Brockville Sub (Smiths Falls–Brockville)</div>
       <div><span style="color:#f0b84a">╌╌</span> CN Halton Sub</div>
       <div><span style="color:#8a7af0">╌╌</span> CN Bala · Ruel · Allanwater · Kashabowie Subs</div>
-      <div style="font-size:10px;color:#3a3e3b;padding-left:16px;">Toronto · Sudbury · Thunder Bay · Fort Frances · Manitoba</div>
+      <div style="font-size:14px;color:#3a3e3b;padding-left:16px;">Toronto · Sudbury · Thunder Bay · Fort Frances · Manitoba</div>
       <div><span style="color:#f04a9a">╌╌</span> CPKC Galt Sub</div>
       <div><span style="color:#f04af0">╌╌</span> Ontario Northland Railway</div>
-      <div style="color:#e8ede9;font-weight:600;margin:6px 0 4px;letter-spacing:.08em;font-size:10px;text-transform:uppercase;border-top:1px solid #2a2e2b;padding-top:6px;">Corridors — Prairie / BC</div>
+      <div style="color:#e8ede9;font-weight:600;margin:6px 0 4px;font-size:14px;border-top:1px solid #2a2e2b;padding-top:6px;">Prairie / BC</div>
       <div><span style="color:#4ac8f0">╌╌</span> CN Mainline (MB–AB) / Edson Sub</div>
       <div><span style="color:#f0c84a">╌╌</span> CPKC Carberry / Mountain / Shuswap Subs</div>
       <div><span style="color:#f04a9a">╌╌</span> CPKC Red Deer / Brooks Subs</div>
@@ -1441,7 +1489,7 @@ function renderMap() {
       </div>
       <div style="margin-top:4px;"><span style="color:#f0b84a;opacity:0.6">╌ ╌</span> Decommissioned / abandoned (toggle)</div>
       <div style="margin-top:4px;font-size:9px;color:#3a3e3b;">Track geometry: LIO ORWN 2022</div>`;
-    return d;
+    return box;
   };
   legend.addTo(map);
 
@@ -1516,7 +1564,7 @@ function obsCardHTML(o) {
       </div>
       <div style="display:flex;align-items:baseline;gap:10px;margin:4px 0;">
         ${o.un_number ? `<div class="obs-un">UN ${o.un_number}</div>` : ''}
-        ${tdgRec ? `<div style="font-size:12px;font-weight:500;">${tdgRec.name}</div>` : ''}
+        ${tdgRec ? `<div style="font-size:15px;font-weight:500;">${tdgRec.name}</div>` : ''}
       </div>
       <div class="obs-detail">
         Class ${o.placard_class || '?'} · ${o.cars_observed || '?'} cars
@@ -1594,7 +1642,7 @@ function renderIncidents() {
         <td style="text-align:center">${r.fatalities ?? '—'}</td>
         <td style="text-align:center">${r.injuries ?? '—'}</td>
         <td style="text-align:center">${r.cars_derailed ?? '—'}</td>
-        <td style="font-size:11px;color:var(--muted)">${r.note || ''}</td>
+        <td style="font-size:14px;color:var(--muted)">${r.note || ''}</td>
       </tr>`).join('');
   }
 
@@ -1608,12 +1656,12 @@ function renderIncidents() {
   ntbody.innerHTML = notable.map(r => `
     <tr>
       <td style="font-family:var(--font-mono)">${r.year}</td>
-      <td><span style="font-weight:500">${r.location}</span><br><span style="font-size:11px;color:var(--muted)">${r.subdivision}</span></td>
+      <td><span style="font-weight:500">${r.location}</span><br><span style="font-size:14px;color:var(--muted)">${r.subdivision}</span></td>
       <td style="text-align:center;color:${r.fatalities > 0 ? 'var(--danger)' : 'var(--muted)'}">
         ${r.fatalities > 0 ? `<strong>${r.fatalities}</strong>` : '0'}
       </td>
       <td style="text-align:center">${r.cars_derailed ?? '—'}</td>
-      <td style="font-size:11px;color:var(--muted)">${r.note || ''}</td>
+      <td style="font-size:14px;color:var(--muted)">${r.note || ''}</td>
     </tr>`).join('');
 }
 
@@ -1645,7 +1693,7 @@ function renderDecoder() {
   el.innerHTML = filtered.map(r => `
     <div class="tdg-card">
       <div>
-        <div class="obs-un" style="font-size:26px;letter-spacing:0.04em">${r.mark}</div>
+        <div class="obs-un" style="font-size:26px;">${r.mark}</div>
       </div>
       <div>
         <div class="tdg-name">${r.owner}</div>
@@ -1653,7 +1701,7 @@ function renderDecoder() {
         ${r.notes ? `<div class="tdg-notes">${r.notes}</div>` : ''}
       </div>
       <div class="tdg-badges">
-        <span class="badge badge-class">${r.type.includes('Tank') ? '🛢 Tank' : r.type.includes('hopper')||r.type.includes('Hopper') ? '📦 Hopper' : r.type.includes('Loco') ? '🚂 Loco' : '🚃 Freight'}</span>
+        <span class="badge badge-class">${r.type.includes('Tank') ? '🛢 Tank' : r.type.includes('hopper')||r.type.includes('Hopper') ? '📦 Hopper' : r.type.includes('Loco') ? ' Loco' : '🚃 Freight'}</span>
       </div>
     </div>`).join('');
 }
@@ -1666,9 +1714,9 @@ function renderConsist() {
       <td style="font-family:var(--font-mono);color:var(--accent);font-weight:500">${c.mark}</td>
       <td style="font-family:var(--font-mono)">${c.num}</td>
       <td>${c.owner}</td>
-      <td style="color:var(--muted);font-size:12px">${c.type}</td>
-      <td style="font-size:12px">${c.commodity}</td>
-      <td style="font-size:11px;color:var(--muted);font-style:italic">${c.note}</td>
+      <td style="color:var(--muted);font-size:15px">${c.type}</td>
+      <td style="font-size:15px">${c.commodity}</td>
+      <td style="font-size:14px;color:var(--muted);font-style:italic">${c.note}</td>
     </tr>`).join('');
 }
 
@@ -1897,16 +1945,16 @@ function renderYoutube() {
       const cb = CONFIDENCE_BADGE[o.confidence] || CONFIDENCE_BADGE.meta;
       return `<tr style="cursor:pointer" onclick="window.open('${o.video_url}','_blank')">
         <td style="font-family:var(--font-mono);white-space:nowrap">${o.date || '—'}</td>
-        <td style="font-size:11px;color:var(--muted)">${o.channel}</td>
+        <td style="font-size:14px;color:var(--muted)">${o.channel}</td>
         <td>${o.location || '—'}</td>
-        <td style="font-family:var(--font-mono);font-size:11px;color:var(--accent2)">${
+        <td style="font-family:var(--font-mono);font-size:14px;color:var(--accent2)">${
           o.train_symbols ? o.train_symbols.map(s => s.symbol).join(', ') : '—'
         }</td>
-        <td style="color:var(--muted);font-size:12px">${o.direction || '—'}</td>
-        <td style="font-size:12px">${o.commodity_type || '—'}</td>
+        <td style="color:var(--muted);font-size:15px">${o.direction || '—'}</td>
+        <td style="font-size:15px">${o.commodity_type || '—'}</td>
         <td class="${o.dg_likely ? 'dg-yes' : 'dg-no'}">${o.dg_likely ? 'LIKELY' : 'No'}</td>
         <td><span class="badge ${cb.cls}">${cb.label}</span></td>
-        <td style="font-size:11px;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${o.raw_title}">${o.raw_title}</td>
+        <td style="font-size:14px;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${o.raw_title}">${o.raw_title}</td>
       </tr>`;
     }).join('');
   }
@@ -1921,7 +1969,7 @@ function renderYoutube() {
         <div class="corridor-route">${c.focus}</div>
       </div>
       <div class="corridor-badge" style="${
-        !c.id_set ? 'color:var(--warn);border-color:var(--warn);background:rgba(240,184,74,0.1)' :
+        !c.id_set ? 'color:var(--warn);border-color:var(--warn);background:rgba(255,199,115,0.1)' :
         c.active === false ? 'color:var(--muted);border-color:var(--border2);background:transparent' : ''
       }">
         ${!c.id_set ? 'ID NEEDED' : c.active === false ? 'INACTIVE' : 'ACTIVE'}
@@ -1990,8 +2038,8 @@ function toggleCameras() {
 // ── ORWN AUTHORITATIVE TRACK GEOMETRY ────────────────────────────────────────
 // Colours per CN subdivision, matching existing corridor legend
 const ORWN_SUB_STYLE = {
-  'Dundas':       { color: '#c8f04a', weight: 3,   opacity: 0.9, dashArray: null },
-  'Oakville':     { color: '#c8f04a', weight: 3,   opacity: 0.9, dashArray: null },
+  'Dundas':       { color: '#55e0ee', weight: 3,   opacity: 0.9, dashArray: null },
+  'Oakville':     { color: '#55e0ee', weight: 3,   opacity: 0.9, dashArray: null },
   'Chatham':      { color: '#4ac8a0', weight: 2.5, opacity: 0.8, dashArray: '7 4' },
   'Kingston':     { color: '#f0b84a', weight: 2.5, opacity: 0.8, dashArray: '5 5' },
   'Halton':       { color: '#f0b84a', weight: 2,   opacity: 0.75, dashArray: '5 5' },
@@ -2003,7 +2051,7 @@ const ORWN_SUB_STYLE = {
   'Sprague':      { color: '#8a7af0', weight: 2,   opacity: 0.6, dashArray: '5 5' },
   'Soo':          { color: '#8a7af0', weight: 1.5, opacity: 0.5, dashArray: '4 6' },
   'Vankleek':     { color: '#f0b84a', weight: 2,   opacity: 0.7, dashArray: '5 5' },
-  'Grimsby':      { color: '#c8f04a', weight: 2.5, opacity: 0.85, dashArray: null },
+  'Grimsby':      { color: '#55e0ee', weight: 2.5, opacity: 0.85, dashArray: null },
   'Temagami':     { color: '#f04af0', weight: 2,   opacity: 0.8, dashArray: '6 4' },
   'Kapuskasing':  { color: '#f04af0', weight: 2,   opacity: 0.8, dashArray: '6 4' },
   'Iroquois Falls':{ color: '#f04af0', weight: 2,  opacity: 0.7, dashArray: '6 4' },
@@ -2146,21 +2194,21 @@ function renderCorrelations() {
       <td>
         <a href="${c.sighting_a.video_url}" target="_blank" style="color:var(--text);text-decoration:none;">
           <div style="font-weight:500">${c.sighting_a.location}</div>
-          <div style="font-size:11px;color:var(--muted)">${c.sighting_a.channel} · ${c.sighting_a.date}</div>
+          <div style="font-size:14px;color:var(--muted)">${c.sighting_a.channel} · ${c.sighting_a.date}</div>
         </a>
       </td>
       <td>
         <a href="${c.sighting_b.video_url}" target="_blank" style="color:var(--text);text-decoration:none;">
           <div style="font-weight:500">${c.sighting_b.location}</div>
-          <div style="font-size:11px;color:var(--muted)">${c.sighting_b.channel} · ${c.sighting_b.date}</div>
+          <div style="font-size:14px;color:var(--muted)">${c.sighting_b.channel} · ${c.sighting_b.date}</div>
         </a>
       </td>
-      <td style="font-family:var(--font-mono);font-size:12px">${t.distance_km || '—'} km</td>
-      <td style="font-family:var(--font-mono);font-size:12px">${t.elapsed_hours || '—'} h</td>
-      <td style="font-family:var(--font-mono);font-size:12px;color:${t.speed_plausible ? 'var(--ok)' : 'var(--warn)'}">
+      <td style="font-family:var(--font-mono);font-size:15px">${t.distance_km || '—'} km</td>
+      <td style="font-family:var(--font-mono);font-size:15px">${t.elapsed_hours || '—'} h</td>
+      <td style="font-family:var(--font-mono);font-size:15px;color:${t.speed_plausible ? 'var(--ok)' : 'var(--warn)'}">
         ${t.avg_speed_kmh || '—'} km/h
       </td>
-      <td style="color:var(--muted);font-size:12px">${t.inferred_direction || '—'}</td>
+      <td style="color:var(--muted);font-size:15px">${t.inferred_direction || '—'}</td>
       <td class="${c.dg_likely ? 'dg-yes' : 'dg-no'}">${c.dg_likely ? 'LIKELY' : 'No'}</td>
       <td>${badge}</td>
     </tr>`;
@@ -2258,16 +2306,16 @@ async function loadAdminFile(path, name) {
         if (parsed.observation && parsed.consist) {
           viewer.innerHTML = renderObservationRecord(parsed, name);
         } else {
-          viewer.innerHTML = `<pre style="font-family:var(--font-mono);font-size:11px;
+          viewer.innerHTML = `<pre style="font-family:var(--font-mono);font-size:14px;
             color:var(--text);white-space:pre-wrap;overflow-wrap:break-word;">${
             JSON.stringify(parsed, null, 2)}</pre>`;
         }
       } catch {
-        viewer.innerHTML = `<pre style="font-family:var(--font-mono);font-size:11px;
+        viewer.innerHTML = `<pre style="font-family:var(--font-mono);font-size:14px;
           color:var(--text);white-space:pre-wrap;">${content}</pre>`;
       }
     } else {
-      viewer.innerHTML = `<pre style="font-family:var(--font-mono);font-size:11px;
+      viewer.innerHTML = `<pre style="font-family:var(--font-mono);font-size:14px;
         color:var(--text);white-space:pre-wrap;overflow-wrap:break-word;">${content}</pre>`;
     }
   } catch(e) {
@@ -2287,32 +2335,32 @@ function renderObservationRecord(data, filename) {
     <div style="margin-bottom:16px;">
       <div style="font-family:var(--font-display);font-size:22px;color:var(--accent);">
         ${obs.train_symbol || 'Unknown Train'}</div>
-      <div style="color:var(--muted);font-size:12px;margin-top:2px;">
+      <div style="color:var(--muted);font-size:15px;margin-top:2px;">
         ${obs.direction || ''} · ${obs.date || ''} · ${obs.location || ''} · ${obs.subdivision || ''}
       </div>
       <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
-        ${obs.dg_confirmed ? '<span style="background:rgba(240,74,74,0.15);color:var(--danger);border:1px solid var(--danger);border-radius:4px;padding:2px 8px;font-size:11px;font-family:var(--font-mono)">DG CONFIRMED</span>' : ''}
-        <span style="background:var(--surface2);border:1px solid var(--border2);border-radius:4px;padding:2px 8px;font-size:11px;font-family:var(--font-mono);color:var(--muted)">${obs.confidence?.toUpperCase() || 'UNKNOWN'} CONFIDENCE</span>
-        <span style="background:var(--surface2);border:1px solid var(--border2);border-radius:4px;padding:2px 8px;font-size:11px;font-family:var(--font-mono);color:var(--muted)">${cars.length} CARS DOCUMENTED</span>
+        ${obs.dg_confirmed ? '<span style="background:rgba(255,141,122,0.15);color:var(--danger);border:1px solid var(--danger);border-radius:4px;padding:2px 8px;font-size:14px;font-family:var(--font-mono)">DG CONFIRMED</span>' : ''}
+        <span style="background:var(--surface2);border:1px solid var(--border2);border-radius:4px;padding:2px 8px;font-size:14px;font-family:var(--font-mono);color:var(--muted)">${obs.confidence?.toUpperCase() || 'UNKNOWN'} CONFIDENCE</span>
+        <span style="background:var(--surface2);border:1px solid var(--border2);border-radius:4px;padding:2px 8px;font-size:14px;font-family:var(--font-mono);color:var(--muted)">${cars.length} CARS DOCUMENTED</span>
       </div>
     </div>
 
     ${confirmedCars.length > 0 ? `
-    <div style="background:rgba(240,74,74,0.08);border:1px solid rgba(240,74,74,0.3);
+    <div style="background:rgba(255,141,122,0.08);border:1px solid rgba(255,141,122,0.3);
                 border-radius:var(--r);padding:12px;margin-bottom:16px;">
-      <div style="color:var(--danger);font-size:11px;font-family:var(--font-mono);
-                  letter-spacing:0.05em;margin-bottom:8px;">⚠ CONFIRMED DG CARS</div>
+      <div style="color:var(--danger);font-size:14px;font-family:var(--font-mono);
+                  margin-bottom:8px;">⚠ CONFIRMED DG CARS</div>
       ${confirmedCars.map(c => `
         <div style="margin-bottom:6px;">
           <span style="font-family:var(--font-mono);color:var(--warn)">${c.reporting_mark} ${c.car_number}</span>
-          <span style="color:var(--muted);margin-left:8px;font-size:11px;">${c.placard_note || c.dg_note || ''}</span>
+          <span style="color:var(--muted);margin-left:8px;font-size:14px;">${c.placard_note || c.dg_note || ''}</span>
         </div>`).join('')}
     </div>` : ''}
 
-    <div style="font-size:11px;color:var(--muted);font-family:var(--font-mono);
-                letter-spacing:0.05em;margin-bottom:8px;">CONSIST (${cars.length} documented)</div>
+    <div style="font-size:14px;color:var(--muted);font-family:var(--font-mono);
+                margin-bottom:8px;">CONSIST (${cars.length} documented)</div>
     <div style="overflow-x:auto;">
-      <table style="width:100%;border-collapse:collapse;font-size:11px;">
+      <table style="width:100%;border-collapse:collapse;font-size:14px;">
         <thead>
           <tr style="border-bottom:1px solid var(--border);">
             <th style="text-align:left;padding:4px 8px;color:var(--muted);font-weight:500;">#</th>
@@ -2326,7 +2374,7 @@ function renderObservationRecord(data, filename) {
         <tbody>
           ${cars.map(c => `
             <tr style="border-bottom:1px solid var(--border);
-                       background:${c.dg_confirmed ? 'rgba(240,74,74,0.06)' : c.dg_likely ? 'rgba(240,184,74,0.04)' : 'transparent'}">
+                       background:${c.dg_confirmed ? 'rgba(255,141,122,0.06)' : c.dg_likely ? 'rgba(255,199,115,0.04)' : 'transparent'}">
               <td style="padding:4px 8px;color:var(--muted)">${c.seq}</td>
               <td style="padding:4px 8px;font-family:var(--font-mono);color:var(--accent2)">${c.reporting_mark}</td>
               <td style="padding:4px 8px;font-family:var(--font-mono)">${c.car_number}</td>
@@ -2349,16 +2397,16 @@ function renderObservationRecord(data, filename) {
 
     ${dg.next_steps ? `
     <div style="margin-top:16px;background:var(--surface2);border-radius:var(--r);padding:12px;">
-      <div style="font-size:11px;color:var(--muted);font-family:var(--font-mono);
-                  letter-spacing:0.05em;margin-bottom:8px;">NEXT STEPS</div>
+      <div style="font-size:14px;color:var(--muted);font-family:var(--font-mono);
+                  margin-bottom:8px;">NEXT STEPS</div>
       ${dg.next_steps.map(s => `
-        <div style="font-size:12px;color:var(--text);margin-bottom:4px;">→ ${s}</div>`).join('')}
+        <div style="font-size:15px;color:var(--text);margin-bottom:4px;">→ ${s}</div>`).join('')}
     </div>` : ''}
 
     ${obs.video_url ? `
     <div style="margin-top:12px;">
       <a href="${obs.video_url}" target="_blank"
-         style="color:var(--accent2);font-size:12px;font-family:var(--font-mono);">
+         style="color:var(--accent2);font-size:15px;font-family:var(--font-mono);">
         ▶ Source video
       </a>
     </div>` : ''}
@@ -2378,8 +2426,8 @@ function loadAdminObservations(files) {
                 padding:12px 16px;margin-bottom:8px;cursor:pointer;transition:border-color 0.1s;"
          onmouseover="this.style.borderColor='var(--accent2)'"
          onmouseout="this.style.borderColor='var(--border)'">
-      <div style="font-family:var(--font-mono);font-size:12px;color:var(--accent2)">${f.name}</div>
-      <div style="font-size:11px;color:var(--muted);margin-top:2px;">Click to view full observation record</div>
+      <div style="font-family:var(--font-mono);font-size:15px;color:var(--accent2)">${f.name}</div>
+      <div style="font-size:14px;color:var(--muted);margin-top:2px;">Click to view full observation record</div>
     </div>`).join('');
 }
 
@@ -2432,7 +2480,7 @@ function renderRoster() {
   const data = state.roster;
   if (!data || !data.units) {
     document.getElementById('roster-grid').innerHTML =
-      '<div style="color:var(--muted);font-size:13px;">Roster data not yet available — runs after next scrape.</div>';
+      '<div style="color:var(--muted);font-size:16px;">Roster data not yet available — runs after next scrape.</div>';
     return;
   }
 
@@ -2453,7 +2501,7 @@ function renderRoster() {
             style="background:${rosterActiveRoad === f.road ? 'var(--accent)' : 'var(--surface)'};
                    color:${rosterActiveRoad === f.road ? 'var(--bg)' : 'var(--muted)'};
                    border:1px solid ${rosterActiveRoad === f.road ? 'var(--accent)' : 'var(--border2)'};
-                   border-radius:4px;padding:3px 10px;font-size:11px;font-family:var(--font-mono);
+                   border-radius:4px;padding:3px 10px;font-size:14px;font-family:var(--font-mono);
                    cursor:pointer;">${f.label}</button>`
   ).join('');
 
@@ -2477,7 +2525,7 @@ function renderRoster() {
 
   if (!filtered.length) {
     document.getElementById('roster-grid').innerHTML =
-      '<div style="color:var(--muted);font-size:13px;">No units match filter.</div>';
+      '<div style="color:var(--muted);font-size:16px;">No units match filter.</div>';
     return;
   }
 
@@ -2489,7 +2537,7 @@ function renderRoster() {
     }[u.road] || 'var(--muted)';
 
     const roleLabel = u.dpu_confirmed
-      ? '<span style="color:var(--warn);font-size:10px;font-family:var(--font-mono)"> DPU</span>'
+      ? '<span style="color:var(--warn);font-size:14px;font-family:var(--font-mono)"> DPU</span>'
       : '';
 
     const lastSighting = u.sightings?.[0];
@@ -2518,11 +2566,11 @@ function renderRoster() {
           <div style="font-size:22px;font-family:var(--font-display);color:var(--text);">
             ${u.sighting_count}
           </div>
-          <div style="font-size:10px;color:var(--muted);font-family:var(--font-mono);">SIGHTINGS</div>
+          <div style="font-size:14px;color:var(--muted);font-family:var(--font-mono);">SIGHTINGS</div>
         </div>
       </div>
 
-      <div style="margin-top:10px;font-size:11px;color:var(--muted);font-family:var(--font-mono);
+      <div style="margin-top:10px;font-size:14px;color:var(--muted);font-family:var(--font-mono);
                   display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;">
         <div>First: <span style="color:var(--text)">${u.first_seen || '—'}</span></div>
         <div>Last: <span style="color:var(--text)">${u.last_seen || '—'}</span></div>
@@ -2534,7 +2582,7 @@ function renderRoster() {
       <div style="margin-top:8px;display:flex;gap:4px;flex-wrap:wrap;">
         ${u.trains_led.map(t => `
           <span style="background:var(--surface2);border:1px solid var(--border2);
-                       border-radius:3px;padding:1px 6px;font-size:10px;
+                       border-radius:3px;padding:1px 6px;font-size:14px;
                        font-family:var(--font-mono);color:var(--accent2)">${t}</span>
         `).join('')}
       </div>` : ''}
@@ -2542,11 +2590,11 @@ function renderRoster() {
       <!-- Expandable sighting history -->
       <div id="roster-history-${u.road}-${u.number}"
            style="display:none;margin-top:12px;border-top:1px solid var(--border);padding-top:10px;">
-        <div style="font-size:10px;color:var(--muted);font-family:var(--font-mono);
-                    letter-spacing:0.05em;margin-bottom:6px;">SIGHTING HISTORY</div>
+        <div style="font-size:14px;color:var(--muted);font-family:var(--font-mono);
+                    margin-bottom:6px;">SIGHTING HISTORY</div>
         ${(u.sightings || []).map(s => `
           <div style="display:grid;grid-template-columns:80px 90px 1fr;gap:4px;
-                      font-size:11px;padding:4px 0;border-bottom:1px solid var(--border);
+                      font-size:14px;padding:4px 0;border-bottom:1px solid var(--border);
                       font-family:var(--font-mono);">
             <span style="color:var(--muted)">${s.date || '—'}</span>
             <span style="color:var(--text)">${s.location || '—'}</span>

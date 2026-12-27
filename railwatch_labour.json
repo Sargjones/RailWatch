@@ -1,0 +1,26 @@
+{
+  "how_to_use": "Checked by a person. When something changes, edit status, checked and recheck_by. status is one of: talks, notice (72-hour strike or lockout notice given), stoppage, settled. 'settled' removes the panel. The countdown and timeline work themselves out from the dates.",
+  "railway": "CN",
+  "status": "talks",
+  "checked": "2026-12-27",
+  "recheck_by": "2027-01-04",
+  "contract_ends": "2026-12-31",
+  "earliest_stoppage": "2027-03-14",
+  "steps": [
+    { "date": "2026-12-08", "label": "Union files a notice of dispute" },
+    { "date": "2026-12-23", "label": "Federal conciliator in place" },
+    { "date": "2026-12-31", "label": "Contract ends" },
+    { "date": "2027-02-21", "label": "Conciliation ends, at the latest", "estimate": true },
+    { "date": "2027-03-14", "label": "Strike or lockout becomes legal", "estimate": true }
+  ],
+  "notes": [
+    "About 6,000 conductors, engineers and yard workers belong to the union in this dispute, the Teamsters Canada Rail Conference.",
+    "A second CN contract ends the same day and is also in dispute. It covers about 2,800 track workers in United Steelworkers Local 2004.",
+    "CPKC is not part of this. Its train crew contract runs to the end of 2027."
+  ],
+  "sources": [
+    { "name": "CN on the Teamsters talks", "url": "https://www.cn.ca/en/newsroom/bargaining-updates/cn-and-tcrc" },
+    { "name": "Trains on the track workers", "url": "https://www.trains.com/pro/freight/class-i/cn-files-notice-of-dispute-in-negotiations-with-canadian-track-workers-union/" },
+    { "name": "Shipping Matters on the legal steps", "url": "https://shippingmatters.ca/teamsters-file-notice-of-dispute-with-cn-following-bargaining-impasse/" }
+  ]
+}
