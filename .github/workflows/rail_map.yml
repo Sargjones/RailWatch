@@ -1,0 +1,131 @@
+name: Build rail map
+
+# Run by hand. Downloads the National Railway Network and rebuilds canada_rail.geojson.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install geopandas pyogrio
+      - name: Download the network and build the map file
+        run: |
+          python - <<'PY'
+          """Builds canada_rail.geojson from the National Railway Network (Natural Resources Canada).
+          Open Government Licence - Canada. Main lines only, grouped by owner and subdivision."""
+          import io, json, os, re, sys, tempfile, urllib.parse, urllib.request, zipfile
+          from pathlib import Path
+          import geopandas as gpd
+          import pandas as pd
+          from shapely.ops import linemerge, unary_union
+
+          BASE = os.environ.get("NRWN_BASE", "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/")
+          OUT = Path("canada_rail.geojson")
+
+
+          def get(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "RailWatch (criticalto.ca)"})
+              with urllib.request.urlopen(req, timeout=300) as r:
+                  return r.read()
+
+
+          def find_zips(url, depth=2):
+              html = get(url).decode("utf-8", "replace")
+              found = []
+              for href in re.findall(r'href="([^"?#]+)"', html, re.I):
+                  full = urllib.parse.urljoin(url, href)
+                  if not full.startswith(BASE) or full == url or len(full) < len(url):
+                      continue
+                  if full.lower().endswith(".zip"):
+                      found.append(full)
+                  elif full.endswith("/") and depth:
+                      found += find_zips(full, depth - 1)
+              return sorted(set(found))
+
+
+          def owner(name):
+              n = (name or "").lower()
+              if "canadian national" in n or re.match(r"cn\b", n):
+                  return "CN"
+              if "canadian pacific" in n or "cpkc" in n or re.match(r"cpr?\b", n):
+                  return "CPKC"
+              if "via rail" in n or re.match(r"via\b", n):
+                  return "VIA Rail"
+              return "Other"
+
+
+          def clean(v):
+              v = "" if v is None else str(v).strip()
+              return "" if v.lower() in ("none", "nan", "unknown", "n/a", "-1") else v
+
+
+          zips = [z for z in find_zips(BASE) if "shp" in z.lower()]
+          english = [z for z in zips if re.search(r"_en?\b|_eng?\b|_en\.", z.lower())]
+          zips = english or zips
+          print(len(zips), "shapefile packages found")
+          for z in zips:
+              print(" ", z)
+          if not zips:
+              sys.exit("No shapefile packages were found. The download page may have changed.")
+
+          frames, places = [], set()
+          for url in zips:
+              with tempfile.TemporaryDirectory() as tmp:
+                  zipfile.ZipFile(io.BytesIO(get(url))).extractall(tmp)
+                  for shp in Path(tmp).rglob("*.[sS][hH][pP]"):
+                      if "TRACK" not in shp.stem.upper():
+                          continue
+                      d = gpd.read_file(shp)
+                      d.columns = [c if c == "geometry" else c.upper() for c in d.columns]
+                      if "TRACKCLASS" not in d or "OWNERENA" not in d:
+                          print("Skipped", shp.name, "columns:", list(d.columns))
+                          continue
+                      main = d["TRACKCLASS"].astype(str).str.contains("main", case=False)
+                      d = d[main]
+                      if "STATUS" in d:
+                          d = d[~d["STATUS"].astype(str).str.contains("abandon|discontinu|decommis", case=False)]
+                      d = d.to_crs(4326) if d.crs else d.set_crs(4326)
+                      sub = d["SUBDI1NAME"] if "SUBDI1NAME" in d else pd.Series("", index=d.index)
+                      frames.append(gpd.GeoDataFrame({"name": d["OWNERENA"].map(clean), "sub": sub.map(clean)},
+                                                     geometry=d.geometry, crs=4326))
+                      places.add(url)
+                      print(f"{shp.name}: {len(d)} main-line pieces")
+          if not frames:
+              sys.exit("No track layer with owner names was found.")
+          al = pd.concat(frames, ignore_index=True)
+          features, km = [], 0
+          for (name, sub), part in al.groupby(["name", "sub"]):
+              line = unary_union(list(part.geometry))
+              line = linemerge(line) if line.geom_type == "MultiLineString" else line
+              km += gpd.GeoSeries([line], crs=4326).to_crs(3347).length.iloc[0] / 1000
+              parts = [p for p in getattr(line, "geoms", [line]) if p.geom_type == "LineString"]
+              coords = [[[round(x, 4), round(y, 4)] for x, y, *_ in p.simplify(0.002).coords] for p in parts]
+              features.append({"type": "Feature", "properties": {"owner": owner(name), "name": name, "sub": sub},
+                               "geometry": {"type": "MultiLineString", "coordinates": coords}})
+          print(f"{km:,.0f} km of main line from {len(places)} packages")
+          least = float(os.environ.get("NRWN_MIN_KM", "25000"))
+          if km < least:
+              sys.exit(f"Only {km:,.0f} km was found, so the old map was kept.")
+          OUT.write_text(json.dumps({"type": "FeatureCollection", "km": round(km),
+              "source": "National Railway Network, Natural Resources Canada", "features": features},
+              ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+          print(f"Wrote {OUT}, {OUT.stat().st_size / 1e6:.1f} MB")
+          PY
+      - name: Save it
+        run: |
+          git config user.name "RailWatch Bot"
+          git config user.email "railwatch@users.noreply.github.com"
+          git add canada_rail.geojson
+          git diff --cached --quiet && exit 0
+          git commit -m "data: national rail map"
+          git pull --rebase
+          git push
