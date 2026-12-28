@@ -7,6 +7,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>RailWatch Canada — Corridor Intelligence</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -488,13 +489,13 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
   <label style="font-size:0.9375rem;color:var(--muted);display:flex;align-items:center;gap:0.375rem;cursor:pointer;">
     <input type="checkbox" id="cam-toggle" onchange="toggleCameras()"
            style="accent-color:var(--accent2)">
-    Show MTO traffic cameras near corridors
+    Show traffic cameras near the tracks
   </label>
   <span id="cam-count" style="font-size:0.875rem;color:var(--muted);font-family:var(--font-mono)"></span>
-  <label style="font-size:0.9375rem;color:var(--muted);display:flex;align-items:center;gap:0.375rem;cursor:pointer;margin-left:0.5rem;">
+  <label style="font-size:0.9375rem;color:var(--muted);display:flex;align-items:center;gap:0.375rem;cursor:pointer;">
     <input type="checkbox" id="decom-toggle" onchange="toggleDecommissioned()"
            style="accent-color:var(--warn)">
-    Show decommissioned / abandoned infrastructure
+    Show closed track in Ontario
   </label>
 </div>
 <div id="corridor-map"></div>
@@ -1187,8 +1188,10 @@ function renderHeader() {
 function renderMap() {
   if (state.map) { state.map.remove(); state.map = null; }
   const map = L.map('corridor-map', {
-    center: [50.5, -96.0],
+    center: [54, -96],
     zoom: 4,
+    zoomSnap: 0.25,
+    preferCanvas: true,
     zoomControl: true,
   });
 
@@ -1202,145 +1205,16 @@ function renderMap() {
   if (!document.getElementById('map-water-filter')) {
     const s = document.createElement('style');
     s.id = 'map-water-filter';
-    s.textContent = '#corridor-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.35); }';
+    s.textContent = '#corridor-map .leaflet-tile-pane { filter: grayscale(1) invert(0.87) sepia(1) hue-rotate(178deg) saturate(2.2) brightness(0.85); }';
     document.head.appendChild(s);
   }
 
-  // ── CORRIDOR DEFINITIONS ─────────────────────────────────────────────
-  // CN Dundas, Oakville, Chatham, Halton, Kingston, Bala now drawn from
-  // ORWN authoritative GeoJSON (cn_track_filtered.geojson) — see loadORWNLayer()
-  // Remaining hand-coded corridors: Smiths Falls, VIA Brockville, CPKC Galt, prairie/BC
-
-  // CN SMITHS FALLS SUB: Ottawa → Smiths Falls → Napanee (joins Kingston Sub)
-  const cnSmithsFallsPts = [
-    [45.4230,-75.6950], // Ottawa
-    [45.3500,-75.7500],
-    [45.2000,-75.9000],
-    [45.1000,-76.0000],
-    [44.9000,-76.0200], // Smiths Falls ★
-    [44.7500,-76.5000], // Perth area
-    [44.5500,-76.7500],
-    [44.2500,-76.9500], // Napanee (joins Kingston Sub)
-  ];
-  L.polyline(cnSmithsFallsPts, { color:'#f0b84a', weight:2.5, opacity:0.8, dashArray:'5 5' })
-   .addTo(map).bindPopup('<b>CN Smiths Falls Subdivision</b><br>Ottawa · Smiths Falls · Napanee<br>Joins Kingston Sub at Napanee · Track Side Mike territory');
-
-  // VIA BROCKVILLE SUB: Smiths Falls → Brockville (joins Kingston Sub)
-  // Formerly CP Brockville Sub — acquired by VIA Rail 2015
-  // This completes the Toronto–Ottawa passenger route via Brockville
-  const viaSmithsFallsBrockvillePts = [
-    [44.9000,-76.0200], // Smiths Falls
-    [44.8000,-75.8000],
-    [44.7000,-75.6500],
-    [44.5800,-75.7000], // Brockville (joins CN Kingston Sub)
-  ];
-  L.polyline(viaSmithsFallsBrockvillePts, { color:'#f0b84a', weight:2, opacity:0.7, dashArray:'3 6' })
-   .addTo(map).bindPopup('<b>VIA Brockville Subdivision</b><br>Smiths Falls · Brockville<br>Formerly CP · VIA-owned since 2015<br>Toronto–Ottawa passenger route connection');
-
-  // CN BALA SUB now drawn from ORWN GeoJSON — see loadORWNLayer()
-
-  // CPKC GALT SUB: Toronto → Guelph → Kitchener → London → Windsor
-  const galtPts = [
-    [43.6450,-79.3800], // Toronto Union
-    [43.6800,-79.5200],
-    [43.7300,-79.6700],
-    [43.5500,-80.1500], // Guelph
-    [43.4500,-80.4800], // Kitchener
-    [43.3600,-80.7000],
-    [43.2000,-81.0000],
-    [43.0080,-80.9960], // London (meets CN)
-    [42.8000,-81.5000],
-    [42.3149,-83.0364], // Windsor
-  ];
-  L.polyline(galtPts, { color:'#f04a9a', weight:2, opacity:0.7, dashArray:'4 6' })
-   .addTo(map).bindPopup('<b>CPKC Galt Subdivision</b><br>Toronto · Guelph · Kitchener · London · Windsor<br>Via Rail Kitchener/Sarnia corridor');
-
-  // ── NATIONAL EXPANSION — PRAIRIE / BC ──────────────────────────────
-  // Added 2026-06-17. Matches subdivision geocoding in railwatch_youtube.py
-
-  // CN MAINLINE MANITOBA: Winnipeg → Portage la Prairie → Rivers → Wainwright (AB)
-  const cnManitobaPts = [
-    [49.8951,-97.1384], // Winnipeg
-    [49.9700,-97.8000], // Portage la Prairie
-    [50.0300,-99.0000],
-    [50.0300,-100.2400], // Rivers Sub
-    [50.4000,-102.5000],
-    [50.4500,-104.6178], // Regina area
-    [50.8000,-107.0000],
-    [52.8400,-110.8600], // Wainwright Sub
-  ];
-  L.polyline(cnManitobaPts, { color:'#4ac8f0', weight:2.5, opacity:0.8, dashArray:'6 4' })
-   .addTo(map).bindPopup('<b>CN Mainline (Manitoba–Alberta)</b><br>Winnipeg · Portage la Prairie · Rivers · Wainwright<br>National expansion — prairie corridor');
-
-  // CPKC CARBERRY SUB: Winnipeg → Carberry → Brandon (west Manitoba)
-  const cpkcCarberryPts = [
-    [49.8951,-97.1384], // Winnipeg
-    [49.8800,-98.0000],
-    [49.8700,-99.3500], // Carberry Sub
-    [49.8480,-99.9530], // Brandon
-  ];
-  L.polyline(cpkcCarberryPts, { color:'#f0c84a', weight:2.5, opacity:0.8, dashArray:'5 5' })
-   .addTo(map).bindPopup('<b>CPKC Carberry Subdivision</b><br>Winnipeg · Carberry · Brandon<br>Manitoba mainline');
-
-  // CN EDSON SUB: Edmonton → Edson → Jasper (gateway to BC)
-  const cnEdsonPts = [
-    [53.5461,-113.4938], // Edmonton
-    [53.5800,-114.8000],
-    [53.5800,-116.4300], // Edson Sub
-    [53.2000,-117.7000],
-    [52.8734,-118.0814], // Jasper
-  ];
-  L.polyline(cnEdsonPts, { color:'#4ac8f0', weight:2, opacity:0.75, dashArray:'5 5' })
-   .addTo(map).bindPopup('<b>CN Edson Subdivision</b><br>Edmonton · Edson · Jasper<br>Gateway to BC / Yellowhead route');
-
-  // CPKC MOUNTAIN / LAGGAN SUB: Calgary → Banff → Field, BC → Laggan
-  const cpkcMountainPts = [
-    [51.0447,-114.0719], // Calgary
-    [51.0800,-114.8000],
-    [51.1700,-115.5700], // Canmore
-    [51.1700,-115.5700],
-    [51.1700,-116.2000], // Laggan Sub (Lake Louise area)
-    [51.1700,-116.9700],
-    [51.1700,-117.6800], // Field, BC
-    [51.1700,-117.9400], // Mountain Sub
-  ];
-  L.polyline(cpkcMountainPts, { color:'#f0c84a', weight:2.5, opacity:0.8, dashArray:'6 4' })
-   .addTo(map).bindPopup('<b>CPKC Laggan / Mountain Subdivision</b><br>Calgary · Banff · Lake Louise · Field, BC<br>Continental Divide crossing');
-
-  // CPKC SHUSWAP SUB: Revelstoke → Shuswap → Kamloops
-  const cpkcShuswapPts = [
-    [50.9981,-118.1957], // Revelstoke
-    [50.9500,-119.0000],
-    [50.9000,-119.2000], // Shuswap Sub
-    [50.8000,-119.8000],
-    [50.6745,-120.3273], // Kamloops
-  ];
-  L.polyline(cpkcShuswapPts, { color:'#f0c84a', weight:2, opacity:0.75, dashArray:'5 5' })
-   .addTo(map).bindPopup('<b>CPKC Shuswap Subdivision</b><br>Revelstoke · Shuswap · Kamloops<br>BC interior corridor · Virtual Railfan Revelstoke territory');
-
-  // CPKC BROOKS / RED DEER SUB: Calgary → Red Deer → Edmonton (north) / Calgary → Brooks → Medicine Hat (south)
-  const cpkcRedDeerPts = [
-    [51.0447,-114.0719], // Calgary
-    [51.6000,-113.9500],
-    [52.2681,-113.8112], // Red Deer Sub
-    [53.0000,-113.7000],
-    [53.5461,-113.4938], // Edmonton
-  ];
-  L.polyline(cpkcRedDeerPts, { color:'#f04a9a', weight:2, opacity:0.7, dashArray:'4 6' })
-   .addTo(map).bindPopup('<b>CPKC Red Deer Subdivision</b><br>Calgary · Red Deer · Edmonton<br>Alberta mainline');
-
-  const cpkcBrooksPts = [
-    [51.0447,-114.0719], // Calgary
-    [50.8000,-113.0000],
-    [50.5640,-111.8980], // Brooks Sub
-    [50.0420,-110.6770], // Medicine Hat
-  ];
-  L.polyline(cpkcBrooksPts, { color:'#f04a9a', weight:2, opacity:0.7, dashArray:'4 6' })
-   .addTo(map).bindPopup('<b>CPKC Brooks Subdivision</b><br>Calgary · Brooks · Medicine Hat<br>Southern Alberta corridor');
+  // Every line comes from loadNetwork() and loadORWNLayer(). The hand-sketched lines that
+  // stood here until December 2026 were removed: several followed the wrong route.
 
   // Winnipeg — prairie hub (CN Mainline + CPKC Carberry Sub)
   L.circleMarker([49.8951,-97.1384], {
-    radius: 8, color:'#4ac8f0', fillColor:'#4ac8f0', fillOpacity:0.9, weight:2
+    radius: 8, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
   }).addTo(map).bindPopup(
     '<b>Winnipeg</b><br>Hub of CN Mainline Manitoba, CPKC Carberry Sub<br>' +
     'Winnipeg Railman · The Cando Railfan · The Manitoba Railfan · Central Canada Railfan'
@@ -1348,7 +1222,7 @@ function renderMap() {
 
   // Calgary — Alberta / Rockies hub (CPKC Mountain, Red Deer, Brooks Subs)
   L.circleMarker([51.0447,-114.0719], {
-    radius: 8, color:'#f0c84a', fillColor:'#f0c84a', fillOpacity:0.9, weight:2
+    radius: 8, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
   }).addTo(map).bindPopup(
     '<b>Calgary</b><br>Hub of CPKC Mountain, Red Deer, Brooks Subs<br>' +
     'Gateway to Rocky Mountain crossing'
@@ -1356,7 +1230,7 @@ function renderMap() {
 
   // Toronto Union — hub of all corridors
   L.circleMarker([43.6450,-79.3800], {
-    radius: 9, color:'#55e0ee', fillColor:'#55e0ee', fillOpacity:0.95, weight:2
+    radius: 9, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.95, weight:2
   }).addTo(map).bindPopup(
     '<b>Toronto Union Station</b><br>Hub of CN Kingston, Oakville, Halton, Bala Subs<br>' +
     'CPKC Galt Sub · GO Transit · Via Rail · RailWatch hub'
@@ -1383,7 +1257,7 @@ function renderMap() {
 
   // Windsor — cross-border gateway
   L.circleMarker([42.3149,-83.0364], {
-    radius: 6, color:'#4ac8a0', fillColor:'#4ac8a0', fillOpacity:0.8, weight:1.5
+    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
   }).addTo(map).bindPopup(
     '<b>Windsor — CN Gateway</b><br>' +
     'Cross-border interchange with CSX/NS via Detroit tunnel<br>' +
@@ -1392,7 +1266,7 @@ function renderMap() {
 
   // Sarnia — Chemical Valley
   L.circleMarker([42.9744,-82.4058], {
-    radius: 6, color:'#4ac8a0', fillColor:'#4ac8a0', fillOpacity:0.8, weight:1.5
+    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
   }).addTo(map).bindPopup(
     '<b>Sarnia — Chemical Valley Gateway</b><br>' +
     'Major source of industrial chemical tank car traffic<br>' +
@@ -1439,7 +1313,7 @@ function renderMap() {
 
   // Sudbury — Northern Ontario gateway
   L.circleMarker([46.4900,-80.9900], {
-    radius: 6, color:'#8a7af0', fillColor:'#8a7af0', fillOpacity:0.8, weight:1.5
+    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
   }).addTo(map).bindPopup(
     '<b>Sudbury Junction</b><br>' +
     'CN Bala Sub terminus · Northern Ontario gateway<br>' +
@@ -1475,36 +1349,17 @@ function renderMap() {
     box.innerHTML = '<summary>Map key</summary>'; box.appendChild(d);
     L.DomEvent.disableClickPropagation(box); L.DomEvent.disableScrollPropagation(box);
     d.style.cssText = 'padding:10px 14px;font-size:15px;color:#cfdff0;line-height:1.9;max-height:300px;overflow-y:auto;';
-    d.innerHTML = `
-      <div style="color:#e8ede9;font-weight:600;margin-bottom:0.25rem;font-size:0.875rem;">Ontario</div>
-      <div><span style="color:#55e0ee">━━</span> CN Dundas / Oakville Sub<span style="color:#55e0ee;font-size:0.5625rem">ACTIVE</span></div>
-      <div><span style="color:#4ac8a0">╌╌</span> CN Chatham Sub</div>
-      <div><span style="color:#f0b84a">╌╌</span> CN Kingston Sub (Toronto–Montreal)</div>
-      <div><span style="color:#f0b84a">╌╌</span> CN Smiths Falls Sub (Ottawa–Napanee)</div>
-      <div><span style="color:#f0b84a">╌╌╌</span> VIA Brockville Sub (Smiths Falls–Brockville)</div>
-      <div><span style="color:#f0b84a">╌╌</span> CN Halton Sub</div>
-      <div><span style="color:#8a7af0">╌╌</span> CN Bala · Ruel · Allanwater · Kashabowie Subs</div>
-      <div style="font-size:0.875rem;color:#3a3e3b;padding-left:1rem;">Toronto · Sudbury · Thunder Bay · Fort Frances · Manitoba</div>
-      <div><span style="color:#f04a9a">╌╌</span> CPKC Galt Sub</div>
-      <div><span style="color:#f04af0">╌╌</span> Ontario Northland Railway</div>
-      <div style="color:#e8ede9;font-weight:600;margin:0.375rem 0 0.25rem;font-size:0.875rem;border-top:1px solid #2a2e2b;padding-top:0.375rem;">Prairie / BC</div>
-      <div><span style="color:#4ac8f0">╌╌</span> CN Mainline (MB–AB) / Edson Sub</div>
-      <div><span style="color:#f0c84a">╌╌</span> CPKC Carberry / Mountain / Shuswap Subs</div>
-      <div><span style="color:#f04a9a">╌╌</span> CPKC Red Deer / Brooks Subs</div>
-      <div style="margin-top:0.25rem;border-top:1px solid #2a2e2b;padding-top:0.375rem;">
-        <span style="color:#f04a4a">●</span> TSB incident &nbsp;
-        <span style="color:#f0b84a">●</span> Observation
-      </div>
-      <div style="margin-top:0.25rem;"><span style="color:#f0b84a;opacity:0.6">╌ ╌</span> Decommissioned / abandoned (toggle)</div>
-      <div style="margin-top:0.25rem;font-size:0.5625rem;color:#3a3e3b;">Track geometry: LIO ORWN 2022</div>`;
+    d.id = 'mapkey-body';
+    d.innerHTML = mapKey(false);
     return box;
   };
   legend.addTo(map);
 
+  map.fitBounds([[42.2, -130.5], [58.8, -59.8]]);
+  loadNetwork(map);
+
   // Load camera layer after map initialises
   loadCameraLayer(map);
-  // Load ORWN authoritative track geometry (CN + Ontario Northland)
-  loadORWNLayer(map);
 
   state.map = map;
 }
@@ -1518,8 +1373,8 @@ function renderCorridors() {
     { id:'ottawa_sub',   name:'CN Smiths Falls / VIA Brockville Sub', route:'Ottawa · Smiths Falls · Napanee / Smiths Falls · Brockville', badge:'PLANNED', cls:'tertiary', active:false },
     { id:'halton_sub',   name:'CN Halton Subdivision',       route:'Toronto · Brampton · Georgetown · Burlington',      badge:'PLANNED', cls:'tertiary',  active:false },
     { id:'bala_sub',     name:'CN Bala Subdivision',         route:'Toronto · Barrie · Parry Sound · Sudbury',          badge:'PLANNED', cls:'secondary', active:false },
-    { id:'galt_sub',     name:'CPKC Galt Subdivision',       route:'Toronto · Guelph · Kitchener · London · Windsor',   badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'cn_manitoba',  name:'CN Mainline (Manitoba–Alberta)', route:'Winnipeg · Portage la Prairie · Rivers · Wainwright', badge:'ACTIVE', cls:'',         active:true  },
+    { id:'galt_sub',     name:'CPKC Galt Subdivision',       route:'Toronto · Milton · Cambridge · Woodstock · London',   badge:'PLANNED', cls:'tertiary',  active:false },
+    { id:'cn_manitoba',  name:'CN Mainline (Manitoba–Alberta)', route:'Winnipeg · Portage la Prairie · Rivers · Melville · Saskatoon · Wainwright', badge:'ACTIVE', cls:'',         active:true  },
     { id:'cpkc_carberry',name:'CPKC Carberry Subdivision',   route:'Winnipeg · Carberry · Brandon',                     badge:'ACTIVE',  cls:'',          active:true  },
     { id:'cn_edson',     name:'CN Edson Subdivision',        route:'Edmonton · Edson · Jasper',                         badge:'PLANNED', cls:'tertiary',  active:false },
     { id:'cpkc_mountain',name:'CPKC Laggan / Mountain Sub',   route:'Calgary · Banff · Lake Louise · Field, BC',         badge:'PLANNED', cls:'tertiary',  active:false },
@@ -2004,6 +1859,10 @@ function renderCameraLayer(map) {
   if (!cameraData || !map) return;
   const cameras = cameraData.cameras || [];
   const enabled = cameras.filter(c => c.enabled);
+  // No cameras in the feed: hide the switch rather than offer an empty one
+  const lab = document.getElementById('cam-toggle')?.closest('label');
+  if (lab) lab.style.display = enabled.length ? 'flex' : 'none';
+  if (!enabled.length) { const el = document.getElementById('cam-count'); if (el) el.textContent = ''; return; }
 
   // Clear existing markers
   cameraMarkers.forEach(m => map.removeLayer(m));
@@ -2043,37 +1902,43 @@ function toggleCameras() {
   if (state.map) renderCameraLayer(state.map);
 }
 
-// ── ORWN AUTHORITATIVE TRACK GEOMETRY ────────────────────────────────────────
-// Colours per CN subdivision, matching existing corridor legend
-const ORWN_SUB_STYLE = {
-  'Dundas':       { color: '#55e0ee', weight: 3,   opacity: 0.9, dashArray: null },
-  'Oakville':     { color: '#55e0ee', weight: 3,   opacity: 0.9, dashArray: null },
-  'Chatham':      { color: '#4ac8a0', weight: 2.5, opacity: 0.8, dashArray: '7 4' },
-  'Kingston':     { color: '#f0b84a', weight: 2.5, opacity: 0.8, dashArray: '5 5' },
-  'Halton':       { color: '#f0b84a', weight: 2,   opacity: 0.75, dashArray: '5 5' },
-  'Bala':         { color: '#8a7af0', weight: 2,   opacity: 0.7, dashArray: '5 5' },
-  'Ruel':         { color: '#8a7af0', weight: 2,   opacity: 0.7, dashArray: '5 5' },
-  'Allanwater':   { color: '#8a7af0', weight: 2,   opacity: 0.65, dashArray: '5 5' },
-  'Kashabowie':   { color: '#8a7af0', weight: 2,   opacity: 0.65, dashArray: '5 5' },
-  'Fort Frances': { color: '#8a7af0', weight: 2,   opacity: 0.6, dashArray: '5 5' },
-  'Sprague':      { color: '#8a7af0', weight: 2,   opacity: 0.6, dashArray: '5 5' },
-  'Soo':          { color: '#8a7af0', weight: 1.5, opacity: 0.5, dashArray: '4 6' },
-  'Vankleek':     { color: '#f0b84a', weight: 2,   opacity: 0.7, dashArray: '5 5' },
-  'Grimsby':      { color: '#55e0ee', weight: 2.5, opacity: 0.85, dashArray: null },
-  'Temagami':     { color: '#f04af0', weight: 2,   opacity: 0.8, dashArray: '6 4' },
-  'Kapuskasing':  { color: '#f04af0', weight: 2,   opacity: 0.8, dashArray: '6 4' },
-  'Iroquois Falls':{ color: '#f04af0', weight: 2,  opacity: 0.7, dashArray: '6 4' },
-  'Ramore':       { color: '#f04af0', weight: 2,   opacity: 0.7, dashArray: '6 4' },
-  'Pagwa':        { color: '#f04af0', weight: 2,   opacity: 0.7, dashArray: '6 4' },
-  'Devonshire':   { color: '#f04af0', weight: 2,   opacity: 0.7, dashArray: '6 4' },
-  'Island Falls': { color: '#f04af0', weight: 2,   opacity: 0.7, dashArray: '6 4' },
-};
-const ORWN_DEFAULT_STYLE   = { color: '#3a3e3b', weight: 1, opacity: 0.4, dashArray: '3 6' };
+// ── NATIONAL NETWORK ─────────────────────────────────────────────────────────
+// canada_rail.geojson        National Railway Network, with owners. Built by the "Build rail map" workflow.
+// canada_rail_basic.geojson  Natural Earth outline without owners, used until the file above exists.
+const OWNER = { 'CN': '#55e0ee', 'CPKC': '#ffc933', 'VIA Rail': '#d18bff', 'Ontario Northland': '#ff8fd0', 'Other': '#9fb4cc' };
+const escH = t => String(t ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';');
+function mapKey(full) {
+  const line = (c, t) => `<div><span style="display:inline-block;width:1.5rem;height:0.1875rem;border-radius:2px;background:${c};vertical-align:middle;margin-right:0.625rem"></span>${t}</div>`;
+  const dot = (c, t) => `<div><span style="display:inline-block;width:0.75rem;height:0.75rem;border-radius:50%;background:${c};margin:0 1rem 0 0.375rem"></span>${t}</div>`;
+  return (full
+    ? line(OWNER.CN, 'CN') + line(OWNER.CPKC, 'CPKC') + line(OWNER['VIA Rail'], 'VIA Rail') + line(OWNER.Other, 'Regional and other railways')
+    : line(OWNER.CN, 'CN in Ontario') + line(OWNER['Ontario Northland'], 'Ontario Northland') + line(OWNER.Other, 'Other lines, owner not shown yet'))
+    + dot('#f04a4a', 'Safety Board incident') + dot('#f0b84a', 'Place or observation')
+    + `<div style="font-size:0.8125rem;color:var(--mute);margin-top:0.375rem;line-height:1.5">${full
+      ? 'Lines: National Railway Network, Natural Resources Canada.'
+      : 'Lines: Natural Earth (simplified, may include closed track) and Ontario Railway Network.'}</div>`;
+}
+async function loadNetwork(map) {
+  const get = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); };
+  let net, full = true;
+  try { net = await get('canada_rail.geojson'); }
+  catch (e) { full = false; try { net = await get('canada_rail_basic.geojson'); } catch (e2) { console.warn('Rail network unavailable:', e2); } }
+  if (state.map && state.map !== map) return;
+  if (net) L.geoJSON(net, {
+    style: f => { const o = f.properties.owner; return { color: OWNER[o] || OWNER.Other, weight: o === 'CN' || o === 'CPKC' ? 2.25 : 1.75, opacity: full ? 0.9 : 0.7 }; },
+    onEachFeature: (f, l) => { const p = f.properties; if (p.name || p.sub) l.bindPopup(`<b>${escH(p.name || 'Owner not listed')}</b>${p.sub ? '<br>' + escH(p.sub) + ' subdivision' : ''}`); },
+  }).addTo(map).bringToBack();
+  const key = document.getElementById('mapkey-body'); if (key) key.innerHTML = mapKey(full);
+  loadORWNLayer(map, !full);
+}
+
+// ── ONTARIO TRACK DETAIL ─────────────────────────────────────────────────────
+// Closed track for the toggle, plus Ontario's own lines until the national file is in place.
 const ORWN_DECOM_STYLE     = { color: '#f0b84a', weight: 1.5, opacity: 0.55, dashArray: '2 8' };
 
 let orwnDecomLayers = []; // stored so toggle can show/hide without refetch
 
-async function loadORWNLayer(map) {
+async function loadORWNLayer(map, showOpen) {
   try {
     const [cnRes, ontRes] = await Promise.all([
       fetch(ORWN_CN_URL + '?v=' + Date.now()),
@@ -2086,14 +1951,10 @@ async function loadORWNLayer(map) {
 
     featureCollections.forEach(fc => {
       // Operational layer — always visible
-      L.geoJSON(fc, {
+      if (showOpen) L.geoJSON(fc, {
         style: function(feature) {
-          const sub = feature.properties?.subdivision || '';
-          const key = Object.keys(ORWN_SUB_STYLE).find(k =>
-            sub.toLowerCase().includes(k.toLowerCase())
-          );
-          const s = key ? ORWN_SUB_STYLE[key] : ORWN_DEFAULT_STYLE;
-          return { color: s.color, weight: s.weight, opacity: s.opacity, dashArray: s.dashArray || null };
+          const cn = /^CN/.test(feature.properties?.operator || '');
+          return { color: cn ? OWNER.CN : OWNER['Ontario Northland'], weight: 2.5, opacity: 0.9 };
         },
         onEachFeature: function(feature, layer) {
           const p = feature.properties || {};
