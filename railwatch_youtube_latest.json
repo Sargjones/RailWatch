@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T01:36:42.717772Z",
+  "generated_at": "2026-12-29T14:24:11.162121Z",
   "dedup_registry": {
-    "total": 1492,
+    "total": 1494,
     "by_channel": {
-      "Trackside Ontario": 105,
+      "Trackside Ontario": 106,
       "Trackside Tyson": 186,
       "Southern Ontario Railfan": 89,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
       "Brockville RailFan": 494,
-      "MJM Productions": 474,
+      "MJM Productions": 475,
       "Central Canada Railfan": 30,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 346,
-      "medium": 1045,
+      "medium": 1047,
       "low": 101,
       "meta": 0
     }
@@ -29,8 +29,13 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 0,
-      "skipped": 4
+      "videos": 1,
+      "skipped": 4,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tyson",
@@ -79,10 +84,10 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 3,
-      "skipped": 26,
+      "videos": 1,
+      "skipped": 29,
       "high": 0,
-      "medium": 3,
+      "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
       "defaulted": 1
@@ -113,11 +118,71 @@
       "skipped": 1
     }
   ],
-  "total": 1492,
-  "new_this_run": 3,
+  "total": 1494,
+  "new_this_run": 2,
   "high_confidence": 346,
   "dg_likely": 262,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "78BoPAkl6gY",
+      "video_url": "https://www.youtube.com/watch?v=78BoPAkl6gY",
+      "title": "SD75I DUO! CN 8362 at Sparrow Lake, ON (DEC 28, 2026)",
+      "published_at": "2026-12-29T06:36:43Z",
+      "date": "2026-12-28",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 8362"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8362",
+          "raw": "CN 8362"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "SD75I DUO! CN 8362 at Sparrow Lake, ON (DEC 28, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "jciS9GsjXHI",
+      "video_url": "https://www.youtube.com/watch?v=jciS9GsjXHI",
+      "title": "Monday Morning at Bayview \u2022 December 28, 2026",
+      "published_at": "2026-12-29T04:02:27Z",
+      "date": "2026-12-28",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Monday Morning at Bayview \u2022 December 28, 2026",
+      "description_chars": 126,
+      "consist": null,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
