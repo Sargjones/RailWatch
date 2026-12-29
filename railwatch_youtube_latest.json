@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T15:20:58.295061Z",
+  "generated_at": "2026-12-29T01:36:42.717772Z",
   "dedup_registry": {
-    "total": 1489,
+    "total": 1492,
     "by_channel": {
       "Trackside Ontario": 105,
       "Trackside Tyson": 186,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
       "Brockville RailFan": 494,
-      "MJM Productions": 471,
+      "MJM Productions": 474,
       "Central Canada Railfan": 30,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,13 +19,13 @@
     },
     "by_confidence": {
       "high": 346,
-      "medium": 1042,
+      "medium": 1045,
       "low": 101,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-21T00:00:00Z",
+  "since": "2026-12-22T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -60,17 +60,12 @@
     {
       "channel": "Rail Fans Canada",
       "videos": 0,
-      "skipped": 2
+      "skipped": 1
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 3,
-      "skipped": 12,
-      "high": 2,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 2,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 11
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,13 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 4,
-      "skipped": 23,
+      "videos": 3,
+      "skipped": 26,
       "high": 0,
-      "medium": 4,
+      "medium": 3,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 3
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +113,129 @@
       "skipped": 1
     }
   ],
-  "total": 1489,
-  "new_this_run": 7,
+  "total": 1492,
+  "new_this_run": 3,
   "high_confidence": 346,
   "dg_likely": 262,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "Yf4BQ231IQY",
+      "video_url": "https://www.youtube.com/watch?v=Yf4BQ231IQY",
+      "title": "ON 2103 leads ONR K450 thru Washago",
+      "published_at": "2026-12-28T20:01:31Z",
+      "date": "2026-12-28",
+      "location": "Washago",
+      "subdivision": "CN Bala Sub",
+      "lat": 44.75,
+      "lon": -79.33,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "K450",
+          "raw": "K450"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "ON 2103 leads ONR K450 thru Washago",
+      "description_chars": 0,
+      "consist": null,
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "pJnyd0U5r8I",
+      "video_url": "https://www.youtube.com/watch?v=pJnyd0U5r8I",
+      "title": "CN 8362 + CN 5719 lead CN Q107 north",
+      "published_at": "2026-12-28T19:00:00Z",
+      "date": "2026-12-28",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 8362",
+        "CN 5719"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8362",
+          "raw": "CN 8362"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 5719",
+          "raw": "CN 5719"
+        },
+        {
+          "road": "CN",
+          "symbol": "Q107",
+          "raw": "Q107"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN 8362 + CN 5719 lead CN Q107 north",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "2iRC-gKcvks",
+      "video_url": "https://www.youtube.com/watch?v=2iRC-gKcvks",
+      "title": "CN 3124 leads CN Q183 thru Washago",
+      "published_at": "2026-12-28T18:58:41Z",
+      "date": "2026-12-28",
+      "location": "Washago",
+      "subdivision": "CN Bala Sub",
+      "lat": 44.75,
+      "lon": -79.33,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 3124"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 3124",
+          "raw": "CN 3124"
+        },
+        {
+          "road": "CN",
+          "symbol": "Q183",
+          "raw": "Q183"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CN 3124 leads CN Q183 thru Washago",
+      "description_chars": 0,
+      "consist": null,
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
