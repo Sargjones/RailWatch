@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T14:24:11.162121Z",
+  "generated_at": "2026-12-29T23:16:22.402438Z",
   "dedup_registry": {
-    "total": 1494,
+    "total": 1501,
     "by_channel": {
-      "Trackside Ontario": 106,
+      "Trackside Ontario": 107,
       "Trackside Tyson": 186,
       "Southern Ontario Railfan": 89,
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
-      "Brockville RailFan": 494,
-      "MJM Productions": 475,
+      "Brockville RailFan": 496,
+      "MJM Productions": 479,
       "Central Canada Railfan": 30,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -18,8 +18,8 @@
       "Ontario Northland Railfan": 7
     },
     "by_confidence": {
-      "high": 346,
-      "medium": 1047,
+      "high": 347,
+      "medium": 1053,
       "low": 101,
       "meta": 0
     }
@@ -30,7 +30,7 @@
     {
       "channel": "Trackside Ontario",
       "videos": 1,
-      "skipped": 4,
+      "skipped": 5,
       "high": 0,
       "medium": 1,
       "low_meta": 0,
@@ -69,8 +69,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 11
+      "videos": 2,
+      "skipped": 11,
+      "high": 1,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,13 +89,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 29,
+      "videos": 4,
+      "skipped": 30,
       "high": 0,
-      "medium": 1,
+      "medium": 4,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 3
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +123,278 @@
       "skipped": 1
     }
   ],
-  "total": 1494,
-  "new_this_run": 2,
-  "high_confidence": 346,
-  "dg_likely": 262,
+  "total": 1501,
+  "new_this_run": 7,
+  "high_confidence": 347,
+  "dg_likely": 263,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "WEt8I_xkGmo",
+      "video_url": "https://www.youtube.com/watch?v=WEt8I_xkGmo",
+      "title": "Chasing ON 2103 SD75i leading ONR 450 on the Bala sub (DEC 28, 2026)",
+      "published_at": "2026-12-29T23:04:39Z",
+      "date": "2026-12-28",
+      "location": "CN Bala Sub",
+      "subdivision": "CN Bala Sub",
+      "lat": 44.5,
+      "lon": -79.8,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Chasing ON 2103 SD75i leading ONR 450 on the Bala sub (DEC 28, 2026)",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "QMK3QXfxSNM",
+      "video_url": "https://www.youtube.com/watch?v=QMK3QXfxSNM",
+      "title": "Tuesday Morning at Bayview \u2022 December 29, 2026",
+      "published_at": "2026-12-29T19:48:54Z",
+      "date": "2026-12-29",
+      "location": "Bayview Junction",
+      "subdivision": "CN Oakville/Dundas Sub",
+      "lat": 43.287,
+      "lon": -79.776,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Tuesday Morning at Bayview \u2022 December 29, 2026",
+      "description_chars": 126,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "roW55j8Vnh4",
+      "video_url": "https://www.youtube.com/watch?v=roW55j8Vnh4",
+      "title": "CPKC 529 crosses the Cherrywood trestle",
+      "published_at": "2026-12-29T16:08:36Z",
+      "date": "2026-12-29",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 529"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 529",
+          "raw": "CPKC 529"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CPKC 529 crosses the Cherrywood trestle",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "PV81N4UW15Q",
+      "video_url": "https://www.youtube.com/watch?v=PV81N4UW15Q",
+      "title": "ON 2103 SD75i leads ONR 450 thru Gormley",
+      "published_at": "2026-12-29T16:05:28Z",
+      "date": "2026-12-29",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "ON 2103 SD75i leads ONR 450 thru Gormley",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "V0sUjpRwGIg",
+      "video_url": "https://www.youtube.com/watch?v=V0sUjpRwGIg",
+      "title": "ONR A450 south ripping thru Rathburn",
+      "published_at": "2026-12-29T16:03:19Z",
+      "date": "2026-12-29",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "A450",
+          "raw": "A450"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "ONR A450 south ripping thru Rathburn",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "Lzlyy4i_0F4",
+      "video_url": "https://www.youtube.com/watch?v=Lzlyy4i_0F4",
+      "title": "VIA Train 61 Westbound December 29, 2026",
+      "published_at": "2026-12-29T14:47:39Z",
+      "date": "2026-12-29",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound December 29, 2026",
+      "description_chars": 173,
+      "consist": {
+        "coaches": [
+          "Speed: 64 mph at detector 124"
+        ],
+        "car_count": 1,
+        "consist_type": "passenger",
+        "speed_kmh": 103,
+        "speed_raw": "64 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:58",
+        "observed_tz": "EST",
+        "temperature_c": -1,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-29T08:58-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "IGSutbAV2Dc",
+      "video_url": "https://www.youtube.com/watch?v=IGSutbAV2Dc",
+      "title": "CN Train 368 Eastbound December 29, 2026",
+      "published_at": "2026-12-29T14:41:06Z",
+      "date": "2026-12-29",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 3925",
+        "CN 3979",
+        "CN 3978"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3925",
+          "raw": "CN 3925"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3979",
+          "raw": "CN 3979"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3978",
+          "raw": "CN 3978"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Eastbound December 29, 2026",
+      "description_chars": 209,
+      "consist": {
+        "engines": [
+          "CN 3925",
+          "CN 3979"
+        ],
+        "dpu": [
+          "CN 3978"
+        ],
+        "car_count": 148,
+        "consist_type": "freight",
+        "speed_kmh": 18,
+        "speed_raw": "11 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:08",
+        "observed_tz": "EST",
+        "temperature_c": -1,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC"
+      },
+      "observed_at": "2026-12-29T08:08-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Garneau QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
