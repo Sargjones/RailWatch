@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T13:31:35.631181Z",
+  "generated_at": "2026-12-30T23:25:17.151832Z",
   "dedup_registry": {
-    "total": 1501,
+    "total": 1505,
     "by_channel": {
       "Trackside Ontario": 107,
       "Trackside Tyson": 186,
@@ -9,8 +9,8 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
-      "Brockville RailFan": 496,
-      "MJM Productions": 479,
+      "Brockville RailFan": 499,
+      "MJM Productions": 480,
       "Central Canada Railfan": 30,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -18,8 +18,8 @@
       "Ontario Northland Railfan": 7
     },
     "by_confidence": {
-      "high": 347,
-      "medium": 1053,
+      "high": 350,
+      "medium": 1054,
       "low": 101,
       "meta": 0
     }
@@ -64,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 11
+      "videos": 3,
+      "skipped": 11,
+      "high": 2,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -79,8 +84,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 29
+      "videos": 1,
+      "skipped": 29,
+      "high": 1,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 1,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Railman",
@@ -108,11 +118,230 @@
       "skipped": 1
     }
   ],
-  "total": 1501,
-  "new_this_run": 0,
-  "high_confidence": 347,
-  "dg_likely": 263,
+  "total": 1505,
+  "new_this_run": 4,
+  "high_confidence": 350,
+  "dg_likely": 265,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "2Nsm6Vc-UjU",
+      "video_url": "https://www.youtube.com/watch?v=2Nsm6Vc-UjU",
+      "title": "TRESTLE BRIDGE! CP 8614 at Cherrywood, ON (DEC 29, 2026)",
+      "published_at": "2026-12-30T18:20:22Z",
+      "date": "2026-12-29",
+      "location": "Belleville",
+      "subdivision": "CN Kingston Sub",
+      "lat": 44.16,
+      "lon": -77.38,
+      "direction": null,
+      "commodity_type": "pressure_tank",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CP 8614",
+        "CPKC 529"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8614",
+          "raw": "CP 8614"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 529",
+          "raw": "CPKC 529"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "TRESTLE BRIDGE! CP 8614 at Cherrywood, ON (DEC 29, 2026)",
+      "description_chars": 499,
+      "consist": {
+        "observed_time": "10:11",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2026-12-29T10:11",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "1N_0OWFG-Ic",
+      "video_url": "https://www.youtube.com/watch?v=1N_0OWFG-Ic",
+      "title": "CN Train 709 Westbound December 30, 2026",
+      "published_at": "2026-12-30T15:33:17Z",
+      "date": "2026-12-30",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 2772",
+        "CN 3193"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 709",
+          "raw": "CN Train 709"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2772",
+          "raw": "CN 2772"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3193",
+          "raw": "CN 3193"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 709 Westbound December 30, 2026",
+      "description_chars": 255,
+      "consist": {
+        "engines": [
+          "CN 2772"
+        ],
+        "dpu": [
+          "CN 3193"
+        ],
+        "car_count": 106,
+        "car_count_note": "including 5 TankTrain sets, S-S, Y-Y, MM, P-P, and W-W",
+        "consist_type": "freight",
+        "speed_kmh": 51,
+        "speed_raw": "32 mph",
+        "detector_milepost": 124,
+        "observed_time": "09:15",
+        "observed_tz": "EST",
+        "temperature_c": -5,
+        "origin": "Joffre, QC",
+        "destination": "Toronto MacMillan ON"
+      },
+      "observed_at": "2026-12-30T09:15-05:00",
+      "origin": "Joffre, QC",
+      "destination": "Toronto MacMillan ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "JwwM1rnsObo",
+      "video_url": "https://www.youtube.com/watch?v=JwwM1rnsObo",
+      "title": "VIA Train 61 Westbound December 30, 2026",
+      "published_at": "2026-12-30T15:16:07Z",
+      "date": "2026-12-30",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound December 30, 2026",
+      "description_chars": 222,
+      "consist": {
+        "speed_kmh": 95,
+        "speed_raw": "59 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:49",
+        "observed_tz": "EST",
+        "temperature_c": -5,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2026-12-30T08:49-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "nkRhZQYMnSM",
+      "video_url": "https://www.youtube.com/watch?v=nkRhZQYMnSM",
+      "title": "CN Train 368 Eastbound Completely Hides CN Train X123 Westbound December 30, 2026",
+      "published_at": "2026-12-30T15:05:05Z",
+      "date": "2026-12-30",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "intermodal",
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CN 8315",
+        "CN 3082",
+        "CN 2944"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "X123",
+          "raw": "X123"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 8315",
+          "raw": "CN 8315"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3082",
+          "raw": "CN 3082"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2944",
+          "raw": "CN 2944"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Eastbound Completely Hides CN Train X123 Westbound December 30, 2026",
+      "description_chars": 569,
+      "consist": {
+        "observed_time": "08:30",
+        "observed_tz": "EST",
+        "temperature_c": -5
+      },
+      "observed_at": "2026-12-30T08:30-05:00",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
