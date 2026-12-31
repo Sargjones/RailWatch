@@ -8,7 +8,7 @@
    "lat": 60.8264,
    "lon": -115.7785,
    "carries": "Lead and zinc, then fuel",
-   "text": "Ottawa built this line in the early 1960s to bring lead and zinc out of the Pine Point mine. After the mine closed, Hay River stayed busy as the place where fuel and supplies moved from trains to Mackenzie River barges. A wildfire wrecked the last 35 km in 2023. CN decided not to rebuild it, and in 2026 a federal court let that stand. Goods now go by truck from Enterprise.",
+   "text": "Ottawa built this line in the early 1960s to bring lead and zinc out of the Pine Point mine. After the mine closed, Hay River stayed busy as the place where fuel and supplies moved from trains to Mackenzie River barges. A wildfire wrecked the last 36 km in 2023. CN put the repair at $16 million, chose not to do it, and formally closed the track on October 28, 2025. The territory lost its court case over the closure a year later. In 2026 Ottawa promised $3.1 billion over five years for a highway down the Mackenzie Valley. We found no federal money for this track.",
    "status": "Closed since 2023",
    "sources": [
     {
@@ -16,8 +16,20 @@
      "url": "https://www.rcaanc-cirnac.gc.ca/eng/1445635563886"
     },
     {
-     "name": "Cabin Radio, on the court ruling",
-     "url": "https://cabinradio.ca/317088/news/justice/nwts-appeal-over-closure-of-cns-hay-river-rail-line-is-dismissed/"
+     "name": "CBC News, on the repair cost",
+     "url": "https://www.cbc.ca/news/canada/north/transportation-agency-dismisses-n-w-t-s-bid-to-repair-rail-line-between-hay-river-and-enterprise-1.7603574"
+    },
+    {
+     "name": "Canadian Transportation Agency, on the closing date",
+     "url": "https://otc-cta.gc.ca/eng/notices-rail-line-discontinuance"
+    },
+    {
+     "name": "Federal Court of Appeal, 2026 FCA 182",
+     "url": "https://decisions.fca-caf.ca/fca-caf/decisions/en/item/521931/index.do"
+    },
+    {
+     "name": "Government of the Northwest Territories, on the highway",
+     "url": "https://gnwt.ca/newsroom/premier-simpson-and-minister-wawzonek-welcome-historic-federal-investment-north"
     }
    ]
   },
@@ -335,6 +347,195 @@
    "goods": "none",
    "source": "Safety Board R95T0262",
    "url": "https://ncsp.tamu.edu/reports/TSB/r95t0262.htm"
+  }
+ ],
+ "fires": [
+  {
+   "date": "2026-07-22",
+   "place": "Boston Bar, British Columbia",
+   "lat": 49.8694,
+   "lon": -121.4447,
+   "railway": "CN",
+   "lost": "Shut for about a day",
+   "text": "Fire reached the main line in the Fraser Canyon and crews were taken out. CN stopped its trains, which cut its route to the Port of Vancouver. The port said CPKC trains kept running where they could, while a shipping line said both railways were shut. CN was running again by July 23, with delays.",
+   "sources": [
+    {
+     "name": "Port of Vancouver",
+     "url": "https://www.portvancouver.com/article/port-vancouver-operations-update-1-wildfire-near-boston-bar-british-columbia"
+    },
+    {
+     "name": "Ocean Network Express",
+     "url": "https://us.one-line.com/news/canadian-rail-delays-due-wildfire"
+    },
+    {
+     "name": "CN notice, copied by Omnitrans",
+     "url": "https://www.omnitrans.com/news/2026-07-23-customer-advisory-cn-operations-update-boston-bar-bc"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "place": "Armstrong, Ontario",
+   "lat": 50.3012,
+   "lon": -89.0383,
+   "railway": "CN",
+   "lost": "Shut for about six days",
+   "text": "Fire closed in on a freight train at night and its crew fled on foot. The union said they were treated for breathing in fumes. Police said three trains carrying combustible or flammable goods were stopped nearby. CN sent trains through the United States and said the line reopened on July 19. Transport Canada said it was looking into whether CN broke safety rules. We found no published result.",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/thunder-bay/train-cab-wildfire-armstrong-9.7271351"
+    },
+    {
+     "name": "CP24, on the crew",
+     "url": "https://www.cp24.com/news/canada/2026/07/16/union-denounces-cn-for-sending-rail-crew-through-active-wildfire-in-ontario/"
+    },
+    {
+     "name": "The Canadian Press, on the investigation",
+     "url": "https://www.cjme.com/2026/07/17/government-investigating-cns-actions-after-rail-crew-caught-in-wildfire/"
+    },
+    {
+     "name": "Radio-Canada, on the reopening",
+     "url": "https://ici.radio-canada.ca/article/info/2271279/feux-foret-via-rail-canadien"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-18",
+   "place": "Fraser Canyon, west of Ashcroft",
+   "lat": 50.0477,
+   "lon": -121.5414,
+   "railway": "CN and CPKC",
+   "lost": "Days of delay",
+   "text": "The Kookipi Creek fire interrupted trains between Kamloops and Vancouver. CN suspended service west of Ashcroft. No CN trains ran east through the canyon that day, and only three CPKC trains did. Traffic was mostly back to normal by August 24.",
+   "sources": [
+    {
+     "name": "RailState",
+     "url": "https://www.railstate.com/railstate-update-british-columbia-wildfires/"
+    },
+    {
+     "name": "GHY International",
+     "url": "https://www.ghy.com/trade-compliance/cn-and-cp-service-disruptions-due-to-wildfires/"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-01",
+   "when": "Summer 2023",
+   "place": "Enterprise to Hay River, Northwest Territories",
+   "lat": 60.6959,
+   "lon": -115.9144,
+   "railway": "CN",
+   "lost": "Never reopened",
+   "text": "Fires damaged several stretches of this line. CN repaired the track as far as Enterprise but not the last 36 km, which it said would take 12 weeks and $16 million. The territory would not pay either. It said filling one fuel barge now takes about 20 truck trips and 80 hours, instead of six hours by rail.",
+   "sources": [
+    {
+     "name": "CBC News, on the closure",
+     "url": "https://www.cbc.ca/news/canada/north/cn-rail-discontinues-rail-line-from-enterprise-to-hay-river-1.7289686"
+    },
+    {
+     "name": "CBC News, on the repair cost",
+     "url": "https://www.cbc.ca/news/canada/north/transportation-agency-dismisses-n-w-t-s-bid-to-repair-rail-line-between-hay-river-and-enterprise-1.7603574"
+    }
+   ]
+  },
+  {
+   "date": "2021-06-30",
+   "place": "Lytton, British Columbia",
+   "lat": 50.2296,
+   "lon": -121.5805,
+   "railway": "CN and CP",
+   "lost": "CN shut for 13 days",
+   "text": "Fire destroyed most of the village and killed two people. It also damaged both railways, including CN’s bridge over the Thompson River. CP was running again on July 5 and CN on July 13. The fire was first reported beside CN’s track. The Safety Board looked for a link to trains and found no evidence of one.",
+   "sources": [
+    {
+     "name": "Safety Board R21V0143",
+     "url": "https://www.tsb.gc.ca/eng/enquetes-investigations/rail/2021/R21V0143/R21V0143.html"
+    },
+    {
+     "name": "Trains, on the reopening",
+     "url": "https://trains.com/?p=104242"
+    }
+   ]
+  }
+ ],
+ "stops": [
+  {
+   "name": "Wildfire",
+   "text": "Fire can burn wooden ties and bridges, or make a line too dangerous to run. In 2026 it shut main lines in Ontario and British Columbia within ten days of each other.",
+   "last": "",
+   "sources": []
+  },
+  {
+   "name": "Floods and landslides",
+   "text": "A storm on November 14, 2021 cut both main lines between Kamloops and Vancouver. CP was back in just over a week. CN reopened, shut again as more storms came, and was running again in early December.",
+   "last": "Weeks",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/1.6275086"
+    },
+    {
+     "name": "Railway Age",
+     "url": "https://www.railwayage.com/?p=82818"
+    }
+   ]
+  },
+  {
+   "name": "Strikes and lockouts",
+   "text": "CN and CPKC both locked out their train crews on August 22, 2024. The federal labour board ordered everyone back for August 26, but the railways said catching up would take weeks.",
+   "last": "Four days, then weeks",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/1.7304817"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2024/08/26/cn-cpkc-to-resume-railway-service-monday-as-work-stoppage-ends/"
+    }
+   ]
+  },
+  {
+   "name": "Protests and blockades",
+   "text": "In February 2020 people blocked tracks across Canada in support of Wet’suwet’en hereditary chiefs who opposed a gas pipeline. CN counted more than 30 blockades and shut its eastern network. The Parliamentary Budget Officer put the cost to the economy at $275 million, or 0.01%.",
+   "last": "Weeks",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/1.5550893"
+    },
+    {
+     "name": "National Observer, on the budget officer’s report",
+     "url": "https://www.nationalobserver.com/comment/59532"
+    },
+    {
+     "name": "Budget officer’s report",
+     "url": "https://www.pbo-dpb.ca/en/publications/RP-1920-032-S--estimate-impacts-february-2020-rail-disruption--estimation-repercussions-perturbations-transport-ferroviaire-fevrier-2020"
+    }
+   ]
+  },
+  {
+   "name": "Track and equipment failures",
+   "text": "Rails, joints and wheels wear out or are repaired badly. At St-Lazare, Manitoba, in 2019, a poorly fitted joint gave way under an oil train. Investigators said the number of repairs there showed the track was getting worse.",
+   "last": "",
+   "sources": [
+    {
+     "name": "Safety Board R19W0050",
+     "url": "https://bst-tsb.gc.ca/eng/medias-media/communiques/rail/2022/r19w0050-20220429.html"
+    }
+   ]
+  },
+  {
+   "name": "Miscommunication",
+   "text": "Near Hornepayne, Ontario, in 2020, a CN train hit a maintenance truck parked on track it was not cleared to use. The Safety Board blamed a misunderstanding with the rail traffic controller. Such trucks do not set off the signals that would warn a train.",
+   "last": "",
+   "sources": [
+    {
+     "name": "Safety Board R20H0130",
+     "url": "https://www.tsb.gc.ca/eng/medias-media/communiques/rail/2022/r20h0130-20221213.html"
+    }
+   ]
   }
  ]
 }

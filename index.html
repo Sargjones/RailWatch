@@ -442,7 +442,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 @media(max-width:640px){header nav{gap:0.25rem 1rem;font-size:0.9375rem}header nav .x{display:none}#lab{padding:1.375rem 1.25rem}#lab .cd span{font-size:1.125rem}.form-grid{grid-template-columns:minmax(0,1fr)}.form-span-2{grid-column:auto}.tdg-card{grid-template-columns:minmax(0,1fr)}.tdg-notes{grid-column:auto}.tdg-badges{align-items:flex-start}}
 .leaflet-popup-content a{color:#8fd3f0!important}
 .intro{color:#cfdff0;font-size:1.0625rem;max-width:68ch;margin-bottom:1rem}.intro a,.ends .sr a,.acc .sr a{color:inherit}
-.ends{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.75rem 2.5rem}.ends li{border-top:2px solid var(--line);padding-top:1rem}.ends button{all:unset;cursor:pointer;font:500 1.3125rem/1.2 var(--font-display);color:var(--ink);text-decoration:underline;text-decoration-color:#7fa6c688;text-underline-offset:.25em}.ends button:hover{text-decoration-color:var(--ink)}.ends button:focus-visible{outline:.1875rem solid var(--glow);outline-offset:.25rem;border-radius:.25rem}.ends b{display:block;color:var(--warm);font-weight:600;margin-top:.375rem}.ends p{color:#cfdff0;font-size:1rem;margin-top:.5rem}.ends .sr,.acc .sr{font-size:.9375rem;color:var(--mute)}.shut{display:inline-block;margin-top:.5rem;font-size:.875rem;font-weight:600;border:1px solid var(--warm);border-radius:6rem;padding:.125rem .75rem}
+.ends{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.75rem 2.5rem}.ends li{border-top:2px solid var(--line);padding-top:1rem}.ends button{all:unset;cursor:pointer;font:500 1.3125rem/1.2 var(--font-display);color:var(--ink);text-decoration:underline;text-decoration-color:#7fa6c688;text-underline-offset:.25em}.ends button:hover{text-decoration-color:var(--ink)}.ends button:focus-visible{outline:.1875rem solid var(--glow);outline-offset:.25rem;border-radius:.25rem}.ends b{display:block;color:var(--warm);font-weight:600;margin-top:.375rem}.ends p{color:#cfdff0;font-size:1rem;margin-top:.5rem}.ends .sr,.acc .sr{font-size:.9375rem;color:var(--mute)}.ends .st{font:500 1.3125rem/1.2 var(--font-display);color:var(--ink)}.shut{display:inline-block;margin-top:.5rem;font-size:.875rem;font-weight:600;border:1px solid var(--warm);border-radius:6rem;padding:.125rem .75rem}
 .acc{list-style:none;padding:0}.acc li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:.5rem 2rem;border-top:1px solid var(--line);padding:1.25rem 0}.acc li>div:first-child b{display:block;font:500 1.3125rem/1.2 var(--font-display)}.acc li>div:first-child span{display:block;color:var(--mute);margin-top:.25rem}.acc p{max-width:70ch;color:#cfdff0}.acc .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}.acc .tags span{font-size:.875rem;font-weight:600;border:1px solid var(--line);border-radius:6rem;padding:.1875rem .75rem}.acc .tags .hi{border-color:var(--high);color:var(--high)}.acc .sr{margin-top:.625rem}
 .endlab{background:none!important;border:0!important;box-shadow:none!important;color:#fff!important;font:600 .875rem Figtree,sans-serif!important;padding:0!important;text-shadow:0 0 3px #061021,0 0 3px #061021,0 0 5px #061021}.endlab::before{display:none}
 @media(min-width:761px){#corridor-map{height:38rem}}@media(max-width:640px){.acc li{grid-template-columns:minmax(0,1fr)}}
@@ -581,16 +581,16 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 <!-- ══ INCIDENTS ══════════════════════════════════════════════════════ -->
 <div id="tab-incidents" class="tab-panel">
 
-  <div id="fire-watch-section">
-    <div class="section-label">Wildfires on rail lines</div>
-    <p style="font-size:1rem;color:var(--muted);margin-bottom:1rem;">
-      Wildfire activity intersecting Ontario rail corridors — service suspensions, crew evacuations, and TDG-relevant exposure.
-    </p>
-    <div id="fire-watch-cards" style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.75rem;"></div>
-  </div>
+  <div class="section-label">What stops freight trains</div>
+  <p class="intro">Canada has two main lines across most of the country, and in the Fraser Canyon they run side by side. One event can stop both.</p>
+  <ul class="ends" id="stops"></ul>
 
-  <div class="section-label">Accidents and train fires</div>
-  <p class="intro">A short list of events worth remembering, not a full record. The Transportation Safety Board of Canada keeps the <a href="https://www.bst-tsb.gc.ca/eng/stats/rail/data-5.html">complete data</a>.</p>
+  <div class="section-label" style="margin-top:3rem">Wildfires on rail lines</div>
+  <p class="intro">Fires that closed or damaged track. Each one is on the Overview map.</p>
+  <ul class="acc" id="fires"></ul>
+
+  <div class="section-label" style="margin-top:3rem">Accidents and train fires</div>
+  <p class="intro">A short list of events worth remembering, not a full record. In 2025 the Transportation Safety Board of Canada received 1,163 reports, including <a href="https://www.bst.gc.ca/eng/stats/rail/2025/sser-ssro-2025.html">62 trains that left a main track</a>. It keeps the <a href="https://www.bst-tsb.gc.ca/eng/stats/rail/data-5.html">complete data</a>.</p>
   <ul class="acc" id="acc"></ul>
 </div>
 
@@ -1079,7 +1079,6 @@ async function loadFireWatch() {
     state.firewatch = { incidents: [] };
   }
   renderFireBanner();
-  renderFireWatchCards();
   renderFireMarkers();
 }
 
@@ -1100,57 +1099,16 @@ function renderFireBanner() {
   banner.classList.add('show');
 }
 
-// Every fire in railwatch_firewatch.json that has a position goes on the map
+// Every fire in railwatch_places.json goes on the map. railwatch_firewatch.json is now only for a fire that is burning today (the banner).
 function renderFireMarkers() {
-  if (!state.map) return;
+  if (!state.map || !state.places) return;
   if (state.fireLayer) state.fireLayer.remove();
   state.fireLayer = L.layerGroup();
-  ((state.firewatch && state.firewatch.incidents) || []).forEach(f => {
-    const p = f.location || {};
-    if (typeof p.lat !== 'number' || typeof p.lon !== 'number') return;
-    const link = (f.sources || [])[0];
-    L.circleMarker([p.lat, p.lon], { radius: 9, color:'#ffffff', fillColor:'#ff8a3d', fillOpacity:0.95, weight:2 })
-      .bindPopup(`<b>${escapeHtml(f.headline || 'Wildfire on a rail line')}</b><br>${f.status === 'active' ? '<b>Active now.</b> ' : ''}${escapeHtml(f.short || f.summary || '')}${link ? `<br><a href="${escapeHtml(link.url)}" target="_blank" rel="noopener">${escapeHtml(link.outlet)}</a>` : ''}`, { maxWidth: 240, autoPanPaddingTopLeft: [56, 10] })
-      .addTo(state.fireLayer);
-  });
+  (state.places.fires || []).forEach(f => L.circleMarker([f.lat, f.lon], { radius: 8, color:'#ffffff', fillColor:'#ff8a3d', fillOpacity:0.95, weight:2 })
+    .bindPopup(`<b>${escapeHtml(f.place)}</b><br>Wildfire, ${escapeHtml(f.when || longDay(f.date))}. <b>${escapeHtml(f.lost)}</b><br>${escapeHtml(f.text.split('. ')[0].replace(/\.$/, ''))}.<br><a href="${escapeHtml(f.sources[0].url)}" target="_blank" rel="noopener">${escapeHtml(f.sources[0].name)}</a>`, { maxWidth: 260, autoPanPaddingTopLeft: [56, 10] }).addTo(state.fireLayer));
   state.fireLayer.addTo(state.map);
 }
 
-function renderFireWatchCards() {
-  const el = document.getElementById('fire-watch-cards');
-  if (!el) return;
-  const d = state.firewatch;
-  const incidents = (d && d.incidents) || [];
-  if (!incidents.length) {
-    el.innerHTML = `<div style="font-size:0.9375rem;color:var(--muted);">No Fire Watch incidents on file.</div>`;
-    return;
-  }
-  el.innerHTML = incidents.map(inc => {
-    const statusColor = inc.status === 'active' ? 'var(--danger)' : 'var(--muted)';
-    const loc = inc.location || {};
-    const corr = inc.corridor || {};
-    const sources = (inc.sources || []).map(s =>
-      `<a href="${s.url}" target="_blank" rel="noopener" style="color:var(--accent2);">${escapeHtml(s.outlet)}</a>`
-    ).join(' · ');
-    const evac = (inc.evacuation_orders || []).join(', ');
-    return `
-      <div class="card" style="border-left:0.1875rem solid ${statusColor};">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.75rem;flex-wrap:wrap;">
-          <div style="font-size:1rem;font-weight:500;">${escapeHtml(inc.headline || inc.id)}</div>
-          <span style="font-family:var(--font-mono);font-size:0.875rem;color:${statusColor};">${escapeHtml(inc.status || '')}</span>
-        </div>
-        <div style="font-size:0.875rem;color:var(--muted);font-family:var(--font-mono);margin-top:0.375rem;">
-          ${escapeHtml(loc.community || '')} · ${escapeHtml(corr.operator || '')} ${escapeHtml(corr.subdivision || '')} Sub · reported ${escapeHtml(inc.date_reported || '')}
-        </div>
-        ${inc.summary ? `<div style="font-size:1rem;margin-top:0.5rem;">${escapeHtml(inc.summary)}</div>` : ''}
-        ${inc.resolution ? `<div style="font-size:1rem;margin-top:0.5rem;">${escapeHtml(inc.resolution)}</div>` : ''}
-        ${evac ? `<div style="font-size:0.875rem;color:var(--warn);margin-top:0.5rem;">Evacuation orders: ${escapeHtml(evac)}</div>` : ''}
-        ${inc.tdg_relevance && inc.tdg_relevance.historical_precedent ? `<div style="font-size:0.875rem;color:var(--muted);margin-top:0.5rem;">${escapeHtml(inc.tdg_relevance.historical_precedent)}</div>` : ''}
-        ${sources ? `<div style="font-size:0.875rem;margin-top:0.625rem;">Sources: ${sources}</div>` : ''}
-      </div>
-    `;
-  }).join('');
-}
 
 function escapeHtml(str) {
   if (str == null) return '';
@@ -1241,7 +1199,7 @@ async function loadPlaces() {
     catch (e) { document.getElementById('ends').innerHTML = '<p class="intro">This list could not load. Please refresh the page.</p>'; return; }
     renderEnds(); renderIncidents();
   }
-  renderPlaceMarkers();
+  renderPlaceMarkers(); renderFireMarkers();
 }
 function renderPlaceMarkers() {
   if (!state.map || !state.places) return;
@@ -1342,6 +1300,9 @@ function openTDGDetail(un) {
 
 // ── INCIDENTS ─────────────────────────────────────────────────────────────
 function renderIncidents() {
+  const P = state.places || {}, F = document.getElementById('fires'), T = document.getElementById('stops');
+  if (T && P.stops) T.innerHTML = P.stops.map(x => `<li><h3 class="st">${escapeHtml(x.name)}</h3>${x.last ? `<b>${escapeHtml(x.last)}</b>` : ''}<p>${escapeHtml(x.text)}</p>${x.sources.length ? `<p class="sr">${srcs(x.sources)}</p>` : ''}</li>`).join('');
+  if (F && P.fires) F.innerHTML = P.fires.map(f => `<li><div><b>${escapeHtml(f.place)}</b><span>${escapeHtml(f.when || longDay(f.date))}</span><span>${escapeHtml(f.railway)}</span></div><div><p>${escapeHtml(f.text)}</p><p class="tags"><span class="${/never/i.test(f.lost) ? 'hi' : ''}">${escapeHtml(f.lost)}</span></p><p class="sr">${srcs(f.sources)}</p></div></li>`).join('');
   const el = document.getElementById('acc'); if (!el || !state.places) return;
   el.innerHTML = state.places.accidents.map(a => { const g = GOODS[a.goods] || GOODS.unclear;
     return `<li><div><b>${escapeHtml(a.place)}</b><span>${longDay(a.date)}</span><span>${escapeHtml(a.railway)}</span></div><div><p>${escapeHtml(a.text)}</p><p class="tags">${a.deaths ? `<span class="hi">${a.deaths} people died</span>` : ''}<span class="${g[0]}">${g[1]}</span></p><p class="sr"><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.source)}</a></p></div></li>`; }).join('');
