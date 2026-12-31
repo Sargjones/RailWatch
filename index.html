@@ -440,6 +440,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.track .nt{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.track ol{grid-template-columns:minmax(0,1fr);gap:0;padding-left:0}.track ol::before,.track ol::after{left:0.4375rem;top:0.25rem;bottom:1.25rem;width:2px;height:auto}.track ol::after{height:calc((100% - 1.5rem)*var(--f));bottom:auto}.track li{padding:0 0 1.375rem 2.125rem}.track .today{top:calc(0.25rem + (100% - 1.5rem)*var(--f));left:0.5rem;margin-top:-0.625rem}.today span{bottom:auto;top:0;left:2.125rem;transform:none;background:var(--bg);padding:0 0.5rem;border-radius:0.375rem}#corridor-map{height:25rem}}
 @media(max-width:640px){header nav{gap:0.25rem 1rem;font-size:0.9375rem}header nav .x{display:none}#lab{padding:1.375rem 1.25rem}#lab .cd span{font-size:1.125rem}.form-grid{grid-template-columns:minmax(0,1fr)}.form-span-2{grid-column:auto}.tdg-card{grid-template-columns:minmax(0,1fr)}.tdg-notes{grid-column:auto}.tdg-badges{align-items:flex-start}}
+.leaflet-popup-content a{color:#8fd3f0!important}
 </style>
 <script>/* Text grows with the window. Safari ignores page zoom for window-based text sizes, so the size is set here in pixels. */
 (function(){var e=document.documentElement,b;function f(){var r=Math.min(innerWidth*.0111,innerHeight*.026);e.style.setProperty('--vw',innerWidth/100+'px');e.style.fontSize=r>b?r+'px':''}e.style.fontSize='100%';b=parseFloat(getComputedStyle(e).fontSize);f();addEventListener('resize',f)})()</script>
@@ -1105,6 +1106,7 @@ async function loadFireWatch() {
   }
   renderFireBanner();
   renderFireWatchCards();
+  renderFireMarkers();
 }
 
 function renderFireBanner() {
@@ -1122,6 +1124,22 @@ function renderFireBanner() {
   document.getElementById('fire-banner-count').textContent =
     active.length > 1 ? `${active.length} active incidents` : '1 active incident';
   banner.classList.add('show');
+}
+
+// Every fire in railwatch_firewatch.json that has a position goes on the map
+function renderFireMarkers() {
+  if (!state.map) return;
+  if (state.fireLayer) state.fireLayer.remove();
+  state.fireLayer = L.layerGroup();
+  ((state.firewatch && state.firewatch.incidents) || []).forEach(f => {
+    const p = f.location || {};
+    if (typeof p.lat !== 'number' || typeof p.lon !== 'number') return;
+    const link = (f.sources || [])[0];
+    L.circleMarker([p.lat, p.lon], { radius: 9, color:'#ffffff', fillColor:'#ff8a3d', fillOpacity:0.95, weight:2 })
+      .bindPopup(`<b>${escapeHtml(f.headline || 'Wildfire on a rail line')}</b><br>${f.status === 'active' ? '<b>Active now.</b> ' : ''}${escapeHtml(f.short || f.summary || '')}${link ? `<br><a href="${escapeHtml(link.url)}" target="_blank" rel="noopener">${escapeHtml(link.outlet)}</a>` : ''}`, { maxWidth: 240, autoPanPaddingTopLeft: [56, 10] })
+      .addTo(state.fireLayer);
+  });
+  state.fireLayer.addTo(state.map);
 }
 
 function renderFireWatchCards() {
@@ -1150,6 +1168,7 @@ function renderFireWatchCards() {
         <div style="font-size:0.875rem;color:var(--muted);font-family:var(--font-mono);margin-top:0.375rem;">
           ${escapeHtml(loc.community || '')} · ${escapeHtml(corr.operator || '')} ${escapeHtml(corr.subdivision || '')} Sub · reported ${escapeHtml(inc.date_reported || '')}
         </div>
+        ${inc.summary ? `<div style="font-size:1rem;margin-top:0.5rem;">${escapeHtml(inc.summary)}</div>` : ''}
         ${inc.resolution ? `<div style="font-size:1rem;margin-top:0.5rem;">${escapeHtml(inc.resolution)}</div>` : ''}
         ${evac ? `<div style="font-size:0.875rem;color:var(--warn);margin-top:0.5rem;">Evacuation orders: ${escapeHtml(evac)}</div>` : ''}
         ${inc.tdg_relevance && inc.tdg_relevance.historical_precedent ? `<div style="font-size:0.875rem;color:var(--muted);margin-top:0.5rem;">${escapeHtml(inc.tdg_relevance.historical_precedent)}</div>` : ''}
@@ -1241,23 +1260,30 @@ function renderMap() {
     'CPKC Galt Sub · GO Transit · Via Rail · RailWatch hub'
   );
 
-  // Bayview Junction — most-watched rail junction in Canada
-  L.circleMarker([43.2870,-79.7760], {
-    radius: 7, color:'#f04a4a', fillColor:'#f04a4a', fillOpacity:0.9, weight:2
+  // Bayview Junction
+  L.circleMarker([43.2905,-79.8878], {
+    radius: 7, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
   }).addTo(map).bindPopup(
-    '<b>Bayview Junction, Hamilton</b><br>CN Dundas Sub Mile 0.6 meets CN Oakville Sub<br>' +
-    '<span style="color:#f04a4a">⚠ TSB R08T0029 — 2008 wheel failure derailment</span><br>' +
-    'One of the most-watched rail junctions in Canada'
+    '<b>Bayview Junction, Hamilton</b><br>Where CN’s Dundas and Oakville lines meet.'
   );
 
-  // Aldershot area — observation point (non-identifying)
-  L.circleMarker([43.3050,-79.7500], {
-    radius: 8, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
+  // The February 2008 derailment
+  L.circleMarker([43.3224,-79.8396], {
+    radius: 7, color:'#f04a4a', fillColor:'#f04a4a', fillOpacity:0.9, weight:2
   }).addTo(map).bindPopup(
-    '<b>Aldershot area — CN Dundas/Oakville Sub</b><br>' +
-    '<span style="color:#f04a4a">⚠ UN 1791 (Class 8 corrosive) observed 2026-06-12 eastbound</span><br>' +
-    '<span style="color:#f0b84a">● Mixed manifest consist observed 2026-06-14 eastbound</span><br>' +
-    '<small>PROX · AITX · TLPX · GTW (cross-border indicator)</small>'
+    '<b>Derailment, February 18, 2008</b><br>Aldershot, Burlington, near King Road<br>' +
+    'A broken wheel put 20 CN cars off the track. Five were nearly empty tank cars that had held sulphuric acid or sodium hydroxide. Nothing leaked and nobody was hurt.<br>' +
+    '<a href="https://bst-tsb.gc.ca/eng/rapports-reports/rail/2008/r08t0029/r08t0029.html" target="_blank" rel="noopener">Safety Board report R08T0029</a>'
+  );
+
+  // Train sightings, shown at the station rather than where the watcher stood
+  L.circleMarker([43.3131,-79.8553], {
+    radius: 7, color:'#ffffff', fillColor:'#5b7fb5', fillOpacity:0.95, weight:2
+  }).addTo(map).bindPopup(
+    '<b>Trains seen near Aldershot, June 2026</b><br>' +
+    '<b>Not an accident.</b> These were ordinary trains passing by.<br>' +
+    'June 12: eastbound tank cars marked UN 1791, a bleach solution used to treat water.<br>' +
+    'June 14: an eastbound mixed freight train.'
   );
 
   // Windsor — cross-border gateway
@@ -1340,7 +1366,7 @@ function renderMap() {
 
   // Longueuil 2024
   L.circleMarker([45.5310,-73.5180], {
-    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
+    radius: 6, color:'#f04a4a', fillColor:'#f04a4a', fillOpacity:0.9, weight:2
   }).addTo(map).bindPopup(
     '<b>Longueuil, QC — TSB R24D0080</b><br>' +
     'November 2024 · CN St-Hyacinthe Sub<br>' +
@@ -1367,6 +1393,7 @@ function renderMap() {
   loadCameraLayer(map);
 
   state.map = map;
+  renderFireMarkers();
 }
 
 // ── CORRIDORS ────────────────────────────────────────────────────────────
@@ -1637,11 +1664,11 @@ function buildSeedData() {
         value: {
           total_records: 3,
           dundas_sub_total: 2,
-          dundas_sub_with_dg: 1,
+          dundas_sub_with_dg: 2,
           dundas_sub_records: [
-            { year:'2008', occurrence_type:'Derailment', dangerous_goods:false,
-              fatalities:0, injuries:0, cars_derailed:0,
-              note:'TSB R08T0029 — Bayview Junction, Mile 0.6 Dundas Sub. Wheel failure at curve where Dundas and Oakville Subs join. No DG release.' },
+            { year:'2008', occurrence_type:'Derailment', dangerous_goods:true,
+              fatalities:0, injuries:0, cars_derailed:20,
+              note:'TSB R08T0029, February 18, 2008. 20 cars derailed at Aldershot, near King Road, after a wheel broke near Bayview. Five were residue tank cars (UN 1830 and UN 1824). Nothing was released.' },
             { year:'1995', occurrence_type:'Derailment', dangerous_goods:true,
               fatalities:0, injuries:0, cars_derailed:3,
               note:'TSB R95T0262 — CN Dundas Sub. 3 butane tank cars (UN 1075) derailed. Precautionary evacuations in adjacent residential area.' },
@@ -1918,7 +1945,7 @@ function mapKey(full) {
   return (full
     ? line(OWNER.CN, 'CN') + line(OWNER.CPKC, 'CPKC') + line(OWNER['VIA Rail'], 'VIA Rail') + line(OWNER.Other, 'Regional and other railways')
     : line(OWNER.CN, 'CN in Ontario') + line(OWNER['Ontario Northland'], 'Ontario Northland') + line(OWNER.Other, 'Other lines, owner not shown yet'))
-    + dot('#f04a4a', 'Safety Board incident') + dot('#f0b84a', 'Place or observation')
+    + dot('#f04a4a', 'Past accident') + dot('#ff8a3d;box-shadow:0 0 0 2px #fff', 'Wildfire on a rail line') + dot('#f0b84a', 'Place') + dot('#5b7fb5;box-shadow:0 0 0 2px #fff', 'Train sighting')
     + `<div style="font-size:0.8125rem;color:var(--mute);margin-top:0.375rem;line-height:1.5">${full
       ? 'Lines: National Railway Network, Natural Resources Canada.'
       : 'Lines: Natural Earth (simplified, may include closed track) and Ontario Railway Network.'}</div>`;

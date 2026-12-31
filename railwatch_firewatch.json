@@ -1,31 +1,49 @@
 {
   "meta": {
-    "platform": "RailWatch Canada \u2014 Fire Watch module",
+    "platform": "RailWatch Canada — Fire Watch module",
     "parent": "Critical TO (criticalto.ca)",
     "version": "0.1.0",
-    "description": "Tracks wildfire activity intersecting Ontario rail corridors \u2014 service suspensions, crew evacuations, and TDG-relevant exposure (trains carrying dangerous goods halted or rerouted due to fire).",
+    "description": "Tracks wildfire activity intersecting Ontario rail corridors — service suspensions, crew evacuations, and TDG-relevant exposure (trains carrying dangerous goods halted or rerouted due to fire).",
     "generated_at": "2026-07-15T00:00:00Z",
-    "status": "seeded manually \u2014 automated CWFIS/OPP correlation not yet wired up, see scraper/railwatch_firewatch.py"
+    "status": "seeded manually — automated CWFIS/OPP correlation not yet wired up, see scraper/railwatch_firewatch.py"
   },
   "data_sources_planned": [
-    { "name": "CWFIS (Canadian Wildland Fire Information System, NRCan)", "what": "Active fire hotspots (MODIS/VIIRS) and fire perimeter polygons", "url": "https://cwfis.cfs.nrcan.gc.ca", "frequency": "daily" },
-    { "name": "Ontario Ministry of Natural Resources \u2014 active fire list", "what": "Fire numbers, status, size, location by district", "url": "https://www.ontario.ca/page/forest-fires", "frequency": "daily during fire season" },
-    { "name": "OPP social media / news releases", "what": "Evacuation orders, road/rail corridor closures", "frequency": "event-driven" },
-    { "name": "CN/CPKC/ONT service alerts", "what": "Confirmed operational suspensions", "frequency": "event-driven, manual capture" }
+    {
+      "name": "CWFIS (Canadian Wildland Fire Information System, NRCan)",
+      "what": "Active fire hotspots (MODIS/VIIRS) and fire perimeter polygons",
+      "url": "https://cwfis.cfs.nrcan.gc.ca",
+      "frequency": "daily"
+    },
+    {
+      "name": "Ontario Ministry of Natural Resources — active fire list",
+      "what": "Fire numbers, status, size, location by district",
+      "url": "https://www.ontario.ca/page/forest-fires",
+      "frequency": "daily during fire season"
+    },
+    {
+      "name": "OPP social media / news releases",
+      "what": "Evacuation orders, road/rail corridor closures",
+      "frequency": "event-driven"
+    },
+    {
+      "name": "CN/CPKC/ONT service alerts",
+      "what": "Confirmed operational suspensions",
+      "frequency": "event-driven, manual capture"
+    }
   ],
   "incidents": [
     {
       "id": "FW-2026-001",
       "status": "resolved",
-      "resolution": "CN said the Allanwater Subdivision reopened in July 2026 after repairs and inspections.",
-      "headline": "CN transcontinental main (Allanwater Sub) halted by wildfire near Armstrong, ON \u2014 crew evacuation, viral cab video",
+      "resolution": "CN said the line reopened on Sunday, July 19, 2026, after repairs and inspections. We found no published result from Transport Canada.",
+      "headline": "Wildfire surrounds a CN train near Armstrong, Ontario",
       "date_reported": "2026-07-13",
       "date_confirmed": "2026-07-15",
       "location": {
         "community": "Armstrong, Ontario",
-        "description": "North of Thunder Bay, unorganized Kenora District",
-        "lat": 49.9667,
-        "lon": -89.0333
+        "description": "North of Lake Nipigon, about 250 km north of Thunder Bay",
+        "lat": 50.3012,
+        "lon": -89.0383
       },
       "corridor": {
         "operator": "CN",
@@ -34,8 +52,8 @@
       },
       "trains_affected": {
         "count_halted": 3,
-        "cargo_note": "Reported by OPP as hauling combustible products; specific consist/placard detail not yet available through public channels",
-        "crew_status": "Evacuated safely \u2014 confirmed by CN spokesperson to CTV News"
+        "cargo_note": "Ontario Provincial Police: three trains with combustible and flammable materials, stopped between miles 20 and 23, near Collins",
+        "crew_status": "Evacuated safely — confirmed by CN spokesperson to CTV News"
       },
       "evacuation_orders": [
         "Town of Armstrong",
@@ -47,25 +65,45 @@
       ],
       "media": {
         "description": "Cab-view cellphone video from a CN crew member shows flames on both sides of the train, thick smoke, and the crew reacting to worsening conditions (\"This could potentially overtake us\"). Video went viral on social media starting ~13 Jul 2026, widely reported starting 15 Jul 2026.",
-        "note": "Original social video not embedded here \u2014 RailWatch links to news coverage rather than rehosting user-generated footage. See sources below."
+        "note": "Original social video not embedded here — RailWatch links to news coverage rather than rehosting user-generated footage. See sources below."
       },
       "regional_context": {
         "active_wildfires_nw_ontario": "100+",
         "conditions": "Extreme heat and wildfire smoke advisory across northeastern/northwestern Ontario; humidity trapping smoke, yellowish sky"
       },
       "tdg_relevance": {
-        "assessment": "High \u2014 directly illustrates the transparency gap RailWatch documents: a viral video, not a public TDG disclosure, is how this community-adjacent hazmat exposure event became visible.",
-        "historical_precedent": "TSB R09W0033 \u2014 13 Feb 2009 CN derailment on this same subdivision (Robinson, ON, ~Mile 108.23) involving sodium chlorate (UN 1495) and propane (UN 1075) tank cars struck a wayside propane tank, causing fire and explosion. No injuries. Demonstrates recurring hazmat/fire risk on the Allanwater Sub specifically."
+        "assessment": "High — directly illustrates the transparency gap RailWatch documents: a viral video, not a public TDG disclosure, is how this community-adjacent hazmat exposure event became visible.",
+        "historical_precedent": "TSB R09W0033 — 13 Feb 2009 CN derailment on this same subdivision (Robinson, ON, ~Mile 108.23) involving sodium chlorate (UN 1495) and propane (UN 1075) tank cars struck a wayside propane tank, causing fire and explosion. No injuries. Demonstrates recurring hazmat/fire risk on the Allanwater Sub specifically."
       },
       "sources": [
-        { "outlet": "Railway Supply (line reopened)", "url": "https://www.railway.supply/ontario-wildfires-disrupt-via-rail-service-on-the-canadian/" },
-        { "outlet": "Railway Supply (line reopened)", "url": "https://www.railway.supply/ontario-wildfires-disrupt-via-rail-service-on-the-canadian/" },
-        { "outlet": "CTV News / CP24", "url": "https://www.ctvnews.ca/northern-ontario/article/were-encased-in-flames-rail-worker-captures-harrowing-video-as-wildfire-closes-in-on-cn-train/" },
-        { "outlet": "Global News", "url": "https://globalnews.ca/news/11966535/northern-ontario-wildfires-cn-rail/" },
-        { "outlet": "SNNewsWatch / OPP", "url": "https://www.snnewswatch.com/local-news/freight-trains-hauling-combustible-products-stopped-by-wildfire-12548257" },
-        { "outlet": "TSB Rail Occurrence R09W0033 (historical precedent)", "url": "https://www.tsb.gc.ca/eng/rapports-reports/rail/2009/r09w0033/r09w0033.html" }
+        {
+          "outlet": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/thunder-bay/train-cab-wildfire-armstrong-9.7271351"
+        },
+        {
+          "outlet": "CP24, on the crew",
+          "url": "https://www.cp24.com/news/canada/2026/07/16/union-denounces-cn-for-sending-rail-crew-through-active-wildfire-in-ontario/"
+        },
+        {
+          "outlet": "Ontario Provincial Police, on the trains",
+          "url": "https://wawa-news.com/index.php/2026/07/22/nw-opp-assisting-with-multiple-wildfires-three-trains-abandoned-on-tracks/"
+        },
+        {
+          "outlet": "The Canadian Press, on the investigation",
+          "url": "https://www.cjme.com/2026/07/17/government-investigating-cns-actions-after-rail-crew-caught-in-wildfire/"
+        },
+        {
+          "outlet": "Radio-Canada, on the reopening",
+          "url": "https://ici.radio-canada.ca/article/info/2271279/feux-foret-via-rail-canadien"
+        },
+        {
+          "outlet": "Safety Board report on the 2009 accident",
+          "url": "https://www.tsb.gc.ca/eng/rapports-reports/rail/2009/r09w0033/r09w0033.html"
+        }
       ],
-      "last_updated": "2026-12-27T00:00:00Z"
+      "last_updated": "2026-12-31T00:00:00Z",
+      "summary": "On the night of July 13, 2026, a wildfire closed in on a freight train and its crew fled on foot. The union said they were treated for breathing in fumes. Police said three trains carrying combustible or flammable goods were stopped nearby. CN closed the line, sent trains through the United States, and VIA cancelled part of its Toronto to Vancouver route. Transport Canada said it was looking into whether CN broke safety rules.",
+      "short": "July 13, 2026. The crew fled on foot and the line closed. CN said it reopened on July 19."
     }
   ]
 }
