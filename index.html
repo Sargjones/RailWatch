@@ -441,6 +441,11 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 @media(max-width:760px){.track ol{grid-template-columns:minmax(0,1fr);gap:0;padding-left:0}.track ol::before,.track ol::after{left:0.4375rem;top:0.25rem;bottom:1.25rem;width:2px;height:auto}.track ol::after{height:calc((100% - 1.5rem)*var(--f));bottom:auto}.track li{padding:0 0 1.375rem 2.125rem}.track .today{top:calc(0.25rem + (100% - 1.5rem)*var(--f));left:0.5rem;margin-top:-0.625rem}.today span{bottom:auto;top:0;left:2.125rem;transform:none;background:var(--bg);padding:0 0.5rem;border-radius:0.375rem}#corridor-map{height:25rem}}
 @media(max-width:640px){header nav{gap:0.25rem 1rem;font-size:0.9375rem}header nav .x{display:none}#lab{padding:1.375rem 1.25rem}#lab .cd span{font-size:1.125rem}.form-grid{grid-template-columns:minmax(0,1fr)}.form-span-2{grid-column:auto}.tdg-card{grid-template-columns:minmax(0,1fr)}.tdg-notes{grid-column:auto}.tdg-badges{align-items:flex-start}}
 .leaflet-popup-content a{color:#8fd3f0!important}
+.intro{color:#cfdff0;font-size:1.0625rem;max-width:68ch;margin-bottom:1rem}.intro a,.ends .sr a,.acc .sr a{color:inherit}
+.ends{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.75rem 2.5rem}.ends li{border-top:2px solid var(--line);padding-top:1rem}.ends button{all:unset;cursor:pointer;font:500 1.3125rem/1.2 var(--font-display);color:var(--ink);text-decoration:underline;text-decoration-color:#7fa6c688;text-underline-offset:.25em}.ends button:hover{text-decoration-color:var(--ink)}.ends button:focus-visible{outline:.1875rem solid var(--glow);outline-offset:.25rem;border-radius:.25rem}.ends b{display:block;color:var(--warm);font-weight:600;margin-top:.375rem}.ends p{color:#cfdff0;font-size:1rem;margin-top:.5rem}.ends .sr,.acc .sr{font-size:.9375rem;color:var(--mute)}.shut{display:inline-block;margin-top:.5rem;font-size:.875rem;font-weight:600;border:1px solid var(--warm);border-radius:6rem;padding:.125rem .75rem}
+.acc{list-style:none;padding:0}.acc li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:.5rem 2rem;border-top:1px solid var(--line);padding:1.25rem 0}.acc li>div:first-child b{display:block;font:500 1.3125rem/1.2 var(--font-display)}.acc li>div:first-child span{display:block;color:var(--mute);margin-top:.25rem}.acc p{max-width:70ch;color:#cfdff0}.acc .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}.acc .tags span{font-size:.875rem;font-weight:600;border:1px solid var(--line);border-radius:6rem;padding:.1875rem .75rem}.acc .tags .hi{border-color:var(--high);color:var(--high)}.acc .sr{margin-top:.625rem}
+.endlab{background:none!important;border:0!important;box-shadow:none!important;color:#fff!important;font:600 .875rem Figtree,sans-serif!important;padding:0!important;text-shadow:0 0 3px #061021,0 0 3px #061021,0 0 5px #061021}.endlab::before{display:none}
+@media(min-width:761px){#corridor-map{height:38rem}}@media(max-width:640px){.acc li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>/* Text grows with the window. Safari ignores page zoom for window-based text sizes, so the size is set here in pixels. */
 (function(){var e=document.documentElement,b;function f(){var r=Math.min(innerWidth*.0111,innerHeight*.026);e.style.setProperty('--vw',innerWidth/100+'px');e.style.fontSize=r>b?r+'px':''}e.style.fontSize='100%';b=parseFloat(getComputedStyle(e).fontSize);f();addEventListener('resize',f)})()</script>
@@ -474,7 +479,8 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
   <button class="nav-tab" onclick="switchTab('tdg')">TDG Lookup</button> -->
   <button class="nav-tab" onclick="switchTab('decoder')">Car Decoder</button>
   <button class="nav-tab" onclick="switchTab('incidents')">Incidents</button>
-  <button class="nav-tab" onclick="switchTab('observations')">Community Feed</button>
+  <!-- Community Feed hidden Dec 31, 2026: only two sightings, both from June, and sending one needed a GitHub account.
+  <button class="nav-tab" onclick="switchTab('observations')">Community Feed</button> -->
   <button class="nav-tab" onclick="switchTab('youtube')">Rail Video</button>
   <!-- Correlations hidden 2026-12-27 until the matching is fixed: it paired different trains that share a number
        (one worked out to 410 km/h) and labelled some as dangerous goods. To restore, put this line back and
@@ -489,7 +495,8 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 <!-- ══ OVERVIEW ══════════════════════════════════════════════════════ -->
 <div id="tab-overview" class="tab-panel active">
 
-  <div class="section-label">Freight lines</div>
+  <div class="section-label">Where the tracks go, and why</div>
+  <p class="intro">Many of Canada’s lines end a long way from any city. Most were built to bring something out: ore, coal, grain or lumber. Choose a place on the map or in the list.</p>
 
   <div style="display:flex;align-items:center;gap:1rem;margin-bottom:0.5rem;">
   <label style="font-size:0.9375rem;color:var(--muted);display:flex;align-items:center;gap:0.375rem;cursor:pointer;">
@@ -506,18 +513,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 </div>
 <div id="corridor-map"></div>
 
-  <div id="corridor-list"></div>
-
-  <div class="section-label">Key indicators</div>
-  <div class="grid-4" id="kpi-grid">
-    <div class="card"><div class="card-title">Dundas Sub incidents (all time)</div><div class="card-value" id="kpi-tsb-total">—</div><div class="card-sub">TSB 1983–present</div></div>
-    <div class="card"><div class="card-title">Involving dangerous goods</div><div class="card-value" id="kpi-tsb-dg" style="color:var(--danger)">—</div><div class="card-sub">Dundas Sub</div></div>
-    <div class="card"><div class="card-title">Community observations</div><div class="card-value" id="kpi-obs" style="color:var(--accent)">—</div><div class="card-sub">Submitted to RailWatch</div></div>
-    <div class="card"><div class="card-title">TDG substances tracked</div><div class="card-value" id="kpi-tdg">—</div><div class="card-sub">Schedule 1 lookup</div></div>
-  </div>
-
-  <div class="section-label">Recent community observations</div>
-  <div id="obs-preview"></div>
+  <div id="ends"></div>
 
 </div>
 
@@ -593,31 +589,9 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
     <div id="fire-watch-cards" style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.75rem;"></div>
   </div>
 
-  <div class="section-label">TSB rail occurrences — CN Dundas Subdivision</div>
-  <p style="font-size:1rem;color:var(--muted);margin-bottom:1rem;">
-    Transportation Safety Board occurrence records filtered to the Dundas Subdivision and expanding nationally.
-  </p>
-  <div style="overflow-x:auto;">
-    <table class="incident-table">
-      <thead>
-        <tr><th>Year</th><th>Type</th><th>DG?</th><th>Fatalities</th><th>Injuries</th><th>Cars derailed</th><th>Note</th></tr>
-      </thead>
-      <tbody id="incident-tbody"></tbody>
-    </table>
-  </div>
-
-  <div class="section-label" style="margin-top:1.75rem;">Notable Canadian rail incidents</div>
-  <p style="font-size:1rem;color:var(--muted);margin-bottom:1rem;">
-    Major incidents across Canada that shaped the regulations, tank car standards, and emergency response protocols now in effect on the Dundas Sub and every corridor RailWatch monitors.
-  </p>
-  <div style="overflow-x:auto;">
-    <table class="incident-table">
-      <thead>
-        <tr><th>Year</th><th>Location</th><th>Fatalities</th><th>Cars derailed</th><th>Note</th></tr>
-      </thead>
-      <tbody id="notable-tbody"></tbody>
-    </table>
-  </div>
+  <div class="section-label">Accidents and train fires</div>
+  <p class="intro">A short list of events worth remembering, not a full record. The Transportation Safety Board of Canada keeps the <a href="https://www.bst-tsb.gc.ca/eng/stats/rail/data-5.html">complete data</a>.</p>
+  <ul class="acc" id="acc"></ul>
 </div>
 
 <!-- ══ COMMUNITY FEED ════════════════════════════════════════════════ -->
@@ -1187,9 +1161,6 @@ function escapeHtml(str) {
 function render() {
   renderHeader();
   renderMap();
-  renderCorridors();
-  renderKPIs();
-  renderObsPreview();
   renderTDG();
   renderIncidents();
   renderObsFeed();
@@ -1236,143 +1207,6 @@ function renderMap() {
   // Every line comes from loadNetwork() and loadORWNLayer(). The hand-sketched lines that
   // stood here until December 2026 were removed: several followed the wrong route.
 
-  // Winnipeg — prairie hub (CN Mainline + CPKC Carberry Sub)
-  L.circleMarker([49.8951,-97.1384], {
-    radius: 8, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Winnipeg</b><br>Hub of CN Mainline Manitoba, CPKC Carberry Sub<br>' +
-    'Winnipeg Railman · The Cando Railfan · The Manitoba Railfan · Central Canada Railfan'
-  );
-
-  // Calgary — Alberta / Rockies hub (CPKC Mountain, Red Deer, Brooks Subs)
-  L.circleMarker([51.0447,-114.0719], {
-    radius: 8, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Calgary</b><br>Hub of CPKC Mountain, Red Deer, Brooks Subs<br>' +
-    'Gateway to Rocky Mountain crossing'
-  );
-
-  // Toronto Union — hub of all corridors
-  L.circleMarker([43.6450,-79.3800], {
-    radius: 9, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.95, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Toronto Union Station</b><br>Hub of CN Kingston, Oakville, Halton, Bala Subs<br>' +
-    'CPKC Galt Sub · GO Transit · Via Rail · RailWatch hub'
-  );
-
-  // Bayview Junction
-  L.circleMarker([43.2905,-79.8878], {
-    radius: 7, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.9, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Bayview Junction, Hamilton</b><br>Where CN’s Dundas and Oakville lines meet.'
-  );
-
-  // The February 2008 derailment
-  L.circleMarker([43.3224,-79.8396], {
-    radius: 7, color:'#f04a4a', fillColor:'#f04a4a', fillOpacity:0.9, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Derailment, February 18, 2008</b><br>Aldershot, Burlington, near King Road<br>' +
-    'A broken wheel put 20 CN cars off the track. Five were nearly empty tank cars that had held sulphuric acid or sodium hydroxide. Nothing leaked and nobody was hurt.<br>' +
-    '<a href="https://bst-tsb.gc.ca/eng/rapports-reports/rail/2008/r08t0029/r08t0029.html" target="_blank" rel="noopener">Safety Board report R08T0029</a>'
-  );
-
-  // Train sightings, shown at the station rather than where the watcher stood
-  L.circleMarker([43.3131,-79.8553], {
-    radius: 7, color:'#ffffff', fillColor:'#5b7fb5', fillOpacity:0.95, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Trains seen near Aldershot, June 2026</b><br>' +
-    '<b>Not an accident.</b> These were ordinary trains passing by.<br>' +
-    'June 12: eastbound tank cars marked UN 1791, a bleach solution used to treat water.<br>' +
-    'June 14: an eastbound mixed freight train.'
-  );
-
-  // Windsor — cross-border gateway
-  L.circleMarker([42.3149,-83.0364], {
-    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Windsor — CN Gateway</b><br>' +
-    'Cross-border interchange with CSX/NS via Detroit tunnel<br>' +
-    'GTW heritage cars often originate here'
-  );
-
-  // Sarnia — Chemical Valley
-  L.circleMarker([42.9744,-82.4058], {
-    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Sarnia — Chemical Valley Gateway</b><br>' +
-    'Major source of industrial chemical tank car traffic<br>' +
-    'CN Chatham Sub + CPKC Sarnia Sub<br>' +
-    'Cross-border interchange with CSX via St. Clair Tunnel'
-  );
-
-  // Kingston — major mid-corridor hub
-  L.circleMarker([44.2300,-76.4800], {
-    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Kingston</b><br>' +
-    'CN Kingston Sub — largest station between Toronto and Ottawa<br>' +
-    'Major freight interchange point · Via Rail hub'
-  );
-
-  // Smiths Falls — major Eastern Ontario rail junction
-  L.circleMarker([44.9000,-76.0200], {
-    radius: 7, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.85, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Smiths Falls</b><br>' +
-    'Junction: CN Smiths Falls Sub · VIA Brockville Sub · CP Winchester/Belleville Subs<br>' +
-    'Track Side Mike primary filming location<br>' +
-    '<small>Railway Museum of Eastern Ontario located here</small>'
-  );
-
-  // Napanee — CN Smiths Falls Sub meets Kingston Sub
-  L.circleMarker([44.2500,-76.9500], {
-    radius: 5, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.7, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Napanee</b><br>' +
-    'CN Smiths Falls Sub joins CN Kingston Sub here<br>' +
-    'Key interchange point on Toronto–Ottawa freight routing'
-  );
-
-  // Ottawa
-  L.circleMarker([45.4230,-75.6950], {
-    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Ottawa — Via Rail / CN terminus</b><br>' +
-    'CN Smiths Falls Sub · Ottawa-Brockville corridor<br>' +
-    'Federal capital: ATI requests on TDG routing filed here'
-  );
-
-  // Sudbury — Northern Ontario gateway
-  L.circleMarker([46.4900,-80.9900], {
-    radius: 6, color:'#f0b84a', fillColor:'#f0b84a', fillOpacity:0.8, weight:1.5
-  }).addTo(map).bindPopup(
-    '<b>Sudbury Junction</b><br>' +
-    'CN Bala Sub terminus · Northern Ontario gateway<br>' +
-    'Major nickel and mining commodity origin point'
-  );
-
-  // ── MAJOR INCIDENT MARKERS ───────────────────────────────────────────
-
-  // Lac-Mégantic
-  L.circleMarker([45.5760,-70.8840], {
-    radius: 10, color:'#f04a4a', fillColor:'#f04a4a', fillOpacity:1.0, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Lac-Mégantic, QC</b><br>' +
-    '<span style="color:#f04a4a">⚠ TSB R13D0054 — Deadliest freight rail disaster in Canadian history</span><br>' +
-    'July 6, 2013 · MMA Railway · 47 fatalities<br>' +
-    '72 tank cars UN 1267 crude oil · 6 million litres spilled<br>' +
-    'Eliminated DOT-111 tank cars · mandatory 2-person crews'
-  );
-
-  // Longueuil 2024
-  L.circleMarker([45.5310,-73.5180], {
-    radius: 6, color:'#f04a4a', fillColor:'#f04a4a', fillOpacity:0.9, weight:2
-  }).addTo(map).bindPopup(
-    '<b>Longueuil, QC — TSB R24D0080</b><br>' +
-    'November 2024 · CN St-Hyacinthe Sub<br>' +
-    '8 cars derailed · DG release · safety perimeter established'
-  );
-
   // ── MAP LEGEND ──────────────────────────────────────────────────────
   const legend = L.control({ position: 'bottomright' });
   legend.onAdd = function() {
@@ -1393,60 +1227,45 @@ function renderMap() {
   loadCameraLayer(map);
 
   state.map = map;
+  loadPlaces();
   renderFireMarkers();
 }
 
-// ── CORRIDORS ────────────────────────────────────────────────────────────
-function renderCorridors() {
-  const corridors = [
-    { id:'dundas_sub',   name:'CN Dundas / Oakville Sub',   route:'Windsor · London · Hamilton · Toronto (lakeshore)', badge:'ACTIVE',   cls:'',          active:true  },
-    { id:'chatham_sub',  name:'CN Chatham Subdivision',      route:'Windsor · Chatham · Sarnia — Chemical Valley',      badge:'PLANNED', cls:'secondary', active:false },
-    { id:'kingston_sub', name:'CN Kingston Subdivision',     route:'Toronto · Oshawa · Kingston · Brockville · Montreal',badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'ottawa_sub',   name:'CN Smiths Falls / VIA Brockville Sub', route:'Ottawa · Smiths Falls · Napanee / Smiths Falls · Brockville', badge:'PLANNED', cls:'tertiary', active:false },
-    { id:'halton_sub',   name:'CN Halton Subdivision',       route:'Toronto · Brampton · Georgetown · Burlington',      badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'bala_sub',     name:'CN Bala Subdivision',         route:'Toronto · Barrie · Parry Sound · Sudbury',          badge:'PLANNED', cls:'secondary', active:false },
-    { id:'galt_sub',     name:'CPKC Galt Subdivision',       route:'Toronto · Milton · Cambridge · Woodstock · London',   badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'cn_manitoba',  name:'CN Mainline (Manitoba–Alberta)', route:'Winnipeg · Portage la Prairie · Rivers · Melville · Saskatoon · Wainwright', badge:'ACTIVE', cls:'',         active:true  },
-    { id:'cpkc_carberry',name:'CPKC Carberry Subdivision',   route:'Winnipeg · Carberry · Brandon',                     badge:'ACTIVE',  cls:'',          active:true  },
-    { id:'cn_edson',     name:'CN Edson Subdivision',        route:'Edmonton · Edson · Jasper',                         badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'cpkc_mountain',name:'CPKC Laggan / Mountain Sub',   route:'Calgary · Banff · Lake Louise · Field, BC',         badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'cpkc_shuswap', name:'CPKC Shuswap Subdivision',     route:'Revelstoke · Shuswap · Kamloops',                   badge:'PLANNED', cls:'tertiary',  active:false },
-    { id:'cpkc_reddeer', name:'CPKC Red Deer Subdivision',    route:'Calgary · Red Deer · Edmonton',                     badge:'PLANNED', cls:'secondary', active:false },
-    { id:'cpkc_brooks',  name:'CPKC Brooks Subdivision',      route:'Calgary · Brooks · Medicine Hat',                   badge:'PLANNED', cls:'secondary', active:false },
-  ];
-  document.getElementById('corridor-list').innerHTML = corridors.map(c => `
-    <div class="corridor-bar ${c.active ? 'active-corridor' : ''}">
-      <div class="corridor-dot ${c.cls}"></div>
-      <div>
-        <div class="corridor-name">${c.name}</div>
-        <div class="corridor-route">${c.route}</div>
-      </div>
-      <div class="corridor-badge">${c.badge}</div>
-    </div>
-  `).join('');
+// ── WHERE LINES END, AND PAST ACCIDENTS (railwatch_places.json) ─────────
+const srcs = l => l.map(x => `<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener">${escapeHtml(x.name)}</a>`).join(', ');
+const longDay = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
+const GOODS = { leaked:['hi','Dangerous goods leaked'], none:['','Dangerous goods on board, none leaked'], unburned:['','No dangerous goods burned'], unclear:['','Dangerous goods: not clear'], no:['','No dangerous goods'] };
+async function loadPlaces() {
+  if (!state.places) {
+    try { const r = await fetch('railwatch_places.json?v=' + Date.now()); if (!r.ok) throw Error(r.status); state.places = await r.json(); }
+    catch (e) { document.getElementById('ends').innerHTML = '<p class="intro">This list could not load. Please refresh the page.</p>'; return; }
+    renderEnds(); renderIncidents();
+  }
+  renderPlaceMarkers();
 }
-
-// ── KPIs ─────────────────────────────────────────────────────────────────
-function renderKPIs() {
-  const indicators = state.data?.indicators || [];
-  const tsb = indicators.find(i => i.key === 'tsb_occurrences');
-  const obs = indicators.find(i => i.key === 'community_observations');
-
-  const tsbVal = tsb?.value;
-  setText('kpi-tsb-total', tsbVal?.dundas_sub_total ?? '—');
-  setText('kpi-tsb-dg',    tsbVal?.dundas_sub_with_dg ?? '—');
-  setText('kpi-obs',       obs?.value?.count ?? '—');
-  setText('kpi-tdg',       state.tdg?.record_count ?? '—');
-  setText('footer-status', `TSB: ${tsb?.status||'?'} · Obs: ${obs?.status||'?'} · TDG: ${state.tdg ? 'ok' : '—'}`);
+function renderPlaceMarkers() {
+  if (!state.map || !state.places) return;
+  if (state.placeLayer) state.placeLayer.remove();
+  const g = state.placeLayer = L.layerGroup(), wide = innerWidth > 900;
+  state.endPins = state.places.ends.map(p => {
+    const shut = /closed/i.test(p.status), dir = { 'Prince Rupert':'top', Kitimat:'bottom', Vancouver:'left', Pukatawagan:'left', 'Flin Flon':'left', Goderich:'left' }[p.name.split(',')[0]] || 'right';
+    const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: shut ? '#f0b84a' : '#0b2446', fillColor: shut ? '#0b2446' : '#f0b84a', fillOpacity: 1, weight: 2 })
+      .bindPopup(`<b>${escapeHtml(p.name)}</b><br>${escapeHtml(p.carries)}${p.status ? '. <b>' + escapeHtml(p.status) + '</b>' : ''}<br>${escapeHtml(p.text.split('. ')[0].replace(/\.$/, ''))}.`, { maxWidth: 260, autoPanPaddingTopLeft: [56, 10] });
+    if (wide) m.bindTooltip(escapeHtml(p.name.split(',')[0]), { permanent: true, direction: dir, offset: { left: [-8, 0], right: [8, 0], top: [0, -6], bottom: [0, 6] }[dir], className: 'endlab' });
+    return m.addTo(g);
+  });
+  state.places.accidents.forEach(a => L.circleMarker([a.lat, a.lon], { radius: a.deaths ? 9 : 6, color:'#fff', fillColor:'#f04a4a', fillOpacity: 1, weight: 1 })
+    .bindPopup(`<b>${escapeHtml(a.place)}</b><br>${longDay(a.date)}${a.deaths ? `. <b>${a.deaths} people died</b>` : ''}<br>${escapeHtml(a.text.split('. ')[0].replace(/\.$/, ''))}.<br><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.source)}</a>`, { maxWidth: 260, autoPanPaddingTopLeft: [56, 10] }).addTo(g));
+  g.addTo(state.map);
 }
-
-// ── OBS PREVIEW ──────────────────────────────────────────────────────────
-function renderObsPreview() {
-  const obs = state.data?.indicators?.find(i => i.key === 'community_observations');
-  const list = obs?.value?.observations || [];
-  const el = document.getElementById('obs-preview');
-  if (!list.length) { el.innerHTML = '<div class="empty">No observations yet.</div>'; return; }
-  el.innerHTML = list.slice(0,3).map(o => obsCardHTML(o)).join('');
+function renderEnds() {
+  const P = state.places.ends, W = [['Mines','Built for mines'],['Ports','Built to reach ships'],['Industry','Built for one industry'],['Lifelines','Still the only way in']];
+  document.getElementById('ends').innerHTML = W.map(([k, t]) => `<h2 class="uh">${t}</h2><ul class="ends">${P.map((p, i) => p.why !== k ? '' : `<li><button type="button" data-i="${i}">${escapeHtml(p.name)}</button><b>${escapeHtml(p.carries)}</b>${p.status ? `<span class="shut">${escapeHtml(p.status)}</span>` : ''}<p>${escapeHtml(p.text)}</p><p class="sr">${srcs(p.sources)}</p></li>`).join('')}</ul>`).join('') + `<p class="intro" style="margin-top:1.5rem">Checked ${longDay(state.places.checked)}. These are examples, not every line.</p>`;
+  document.querySelectorAll('#ends button').forEach(b => b.onclick = () => {
+    const p = P[b.dataset.i], still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+    document.getElementById('corridor-map').scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
+    state.map.setView([p.lat, p.lon], 6, { animate: !still }); state.endPins[b.dataset.i].openPopup();
+  });
 }
 
 function obsCardHTML(o) {
@@ -1523,41 +1342,9 @@ function openTDGDetail(un) {
 
 // ── INCIDENTS ─────────────────────────────────────────────────────────────
 function renderIncidents() {
-  const tsb = state.data?.indicators?.find(i => i.key === 'tsb_occurrences');
-  const records = tsb?.value?.dundas_sub_records || [];
-  const tbody = document.getElementById('incident-tbody');
-  if (!records.length) {
-    tbody.innerHTML = `<tr><td colspan="7" class="empty">No records loaded.</td></tr>`;
-  } else {
-    tbody.innerHTML = records.map(r => `
-      <tr>
-        <td style="font-family:var(--font-mono)">${r.year}</td>
-        <td>${r.occurrence_type || '—'}</td>
-        <td class="${r.dangerous_goods ? 'dg-yes' : 'dg-no'}">${r.dangerous_goods ? 'YES' : 'No'}</td>
-        <td style="text-align:center">${r.fatalities ?? '—'}</td>
-        <td style="text-align:center">${r.injuries ?? '—'}</td>
-        <td style="text-align:center">${r.cars_derailed ?? '—'}</td>
-        <td style="font-size:0.875rem;color:var(--muted)">${r.note || ''}</td>
-      </tr>`).join('');
-  }
-
-  const notable = tsb?.value?.notable_canadian_incidents || [];
-  const ntbody = document.getElementById('notable-tbody');
-  if (!ntbody) return;
-  if (!notable.length) {
-    ntbody.innerHTML = `<tr><td colspan="5" class="empty">No records loaded.</td></tr>`;
-    return;
-  }
-  ntbody.innerHTML = notable.map(r => `
-    <tr>
-      <td style="font-family:var(--font-mono)">${r.year}</td>
-      <td><span style="font-weight:500">${r.location}</span><br><span style="font-size:0.875rem;color:var(--muted)">${r.subdivision}</span></td>
-      <td style="text-align:center;color:${r.fatalities > 0 ? 'var(--danger)' : 'var(--muted)'}">
-        ${r.fatalities > 0 ? `<strong>${r.fatalities}</strong>` : '0'}
-      </td>
-      <td style="text-align:center">${r.cars_derailed ?? '—'}</td>
-      <td style="font-size:0.875rem;color:var(--muted)">${r.note || ''}</td>
-    </tr>`).join('');
+  const el = document.getElementById('acc'); if (!el || !state.places) return;
+  el.innerHTML = state.places.accidents.map(a => { const g = GOODS[a.goods] || GOODS.unclear;
+    return `<li><div><b>${escapeHtml(a.place)}</b><span>${longDay(a.date)}</span><span>${escapeHtml(a.railway)}</span></div><div><p>${escapeHtml(a.text)}</p><p class="tags">${a.deaths ? `<span class="hi">${a.deaths} people died</span>` : ''}<span class="${g[0]}">${g[1]}</span></p><p class="sr"><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.source)}</a></p></div></li>`; }).join('');
 }
 
 // ── OBS FEED ──────────────────────────────────────────────────────────────
@@ -1945,7 +1732,7 @@ function mapKey(full) {
   return (full
     ? line(OWNER.CN, 'CN') + line(OWNER.CPKC, 'CPKC') + line(OWNER['VIA Rail'], 'VIA Rail') + line(OWNER.Other, 'Regional and other railways')
     : line(OWNER.CN, 'CN in Ontario') + line(OWNER['Ontario Northland'], 'Ontario Northland') + line(OWNER.Other, 'Other lines, owner not shown yet'))
-    + dot('#f04a4a', 'Past accident') + dot('#ff8a3d;box-shadow:0 0 0 2px #fff', 'Wildfire on a rail line') + dot('#f0b84a', 'Place') + dot('#5b7fb5;box-shadow:0 0 0 2px #fff', 'Train sighting')
+    + dot('#f04a4a', 'Past accident or train fire') + dot('#ff8a3d;box-shadow:0 0 0 2px #fff', 'Wildfire on a rail line') + dot('#f0b84a', 'Where a line leads, and why') + dot('#0b2446;box-shadow:0 0 0 2px #f0b84a', 'End of a closed line')
     + `<div style="font-size:0.8125rem;color:var(--mute);margin-top:0.375rem;line-height:1.5">${full
       ? 'Lines: National Railway Network, Natural Resources Canada.'
       : 'Lines: Natural Earth (simplified, may include closed track) and Ontario Railway Network.'}</div>`;
@@ -1956,6 +1743,17 @@ async function loadNetwork(map) {
   try { net = await get('canada_rail.geojson'); }
   catch (e) { full = false; try { net = await get('canada_rail_basic.geojson'); } catch (e2) { console.warn('Rail network unavailable:', e2); } }
   if (state.map && state.map !== map) return;
+  // Track north of Enterprise, NWT, burned in 2023 and was not rebuilt, though the national file still shows it as open
+  if (net) net.features.filter(f => f.properties.sub === 'Meander River').forEach(f => {
+    const parts = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates, open = [];
+    parts.forEach(c => {
+      const k = c.findIndex(p => p[1] < 60.55), n = k < 0 ? c.length : k;
+      if (!n || c[0][1] < 60.55) { open.push(c); return; }
+      L.polyline(c.slice(0, n + 1).map(p => [p[1], p[0]]), { color: '#f0b84a', weight: 2.5, dashArray: '3 6' }).bindPopup('<b>Closed track</b><br>Enterprise to Hay River. Burned in 2023 and not rebuilt.').addTo(map);
+      if (c.length - n > 1) open.push(c.slice(n));
+    });
+    f.geometry = { type: 'MultiLineString', coordinates: open };
+  });
   if (net) L.geoJSON(net, {
     style: f => { const o = f.properties.owner; return { color: OWNER[o] || OWNER.Other, weight: o === 'CN' || o === 'CPKC' ? 2.25 : 1.75, opacity: full ? 0.9 : 0.7 }; },
     onEachFeature: (f, l) => { const p = f.properties; if (p.name || p.sub) l.bindPopup(`<b>${escH(p.name || 'Owner not listed')}</b>${p.sub ? '<br>' + escH(p.sub) + ' subdivision' : ''}`); },
