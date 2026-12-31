@@ -299,8 +299,8 @@ def fetch_tsb_occurrences():
         # Graceful fallback — seed with known incidents from public TSB reports
         known = [
             {"year":"2008","subdivision":"Dundas","occurrence_type":"Derailment",
-             "dangerous_goods":False,"fatalities":0,"injuries":0,"cars_derailed":0,
-             "note":"TSB R08T0029 — Bayview Junction Mile 0.6; wheel failure at curve where Dundas and Oakville Subs join. No DG release."},
+             "dangerous_goods":True,"fatalities":0,"injuries":0,"cars_derailed":20,
+             "note":"TSB R08T0029, February 18, 2008. 20 cars derailed at Aldershot, near King Road, after a wheel broke near Bayview. Five were residue tank cars (UN 1830 and UN 1824). Nothing was released."},
             {"year":"1995","subdivision":"Dundas","occurrence_type":"Derailment",
              "dangerous_goods":True,"fatalities":0,"injuries":0,"cars_derailed":3,
              "note":"TSB R95T0262 — Brantford Yard; 3 butane tank cars (UN 1075) derailed; precautionary evacuations in adjacent residential area."},
