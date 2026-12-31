@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T13:46:32.375559Z",
+  "generated_at": "2026-12-31T23:17:51.950680Z",
   "dedup_registry": {
-    "total": 1505,
+    "total": 1507,
     "by_channel": {
       "Trackside Ontario": 107,
       "Trackside Tyson": 186,
@@ -9,7 +9,7 @@
       "Trackside Tristan": 12,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
-      "Brockville RailFan": 499,
+      "Brockville RailFan": 501,
       "MJM Productions": 480,
       "Central Canada Railfan": 30,
       "Winnipeg Railman": 4,
@@ -18,7 +18,7 @@
       "Ontario Northland Railfan": 7
     },
     "by_confidence": {
-      "high": 350,
+      "high": 352,
       "medium": 1054,
       "low": 101,
       "meta": 0
@@ -64,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 14
+      "videos": 2,
+      "skipped": 14,
+      "high": 2,
+      "medium": 0,
+      "low_meta": 0,
+      "dg_likely": 2,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -108,11 +113,161 @@
       "skipped": 1
     }
   ],
-  "total": 1505,
-  "new_this_run": 0,
-  "high_confidence": 350,
-  "dg_likely": 265,
+  "total": 1507,
+  "new_this_run": 2,
+  "high_confidence": 352,
+  "dg_likely": 267,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "pnLXqGr-qPo",
+      "video_url": "https://www.youtube.com/watch?v=pnLXqGr-qPo",
+      "title": "CN Train 121 Westbound December 31, 2026",
+      "published_at": "2026-12-31T14:52:13Z",
+      "date": "2026-12-31",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 2814",
+        "CN 3252",
+        "CN 3879"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 121",
+          "raw": "CN Train 121"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2814",
+          "raw": "CN 2814"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3252",
+          "raw": "CN 3252"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3879",
+          "raw": "CN 3879"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4120",
+          "raw": "CN 4120"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 4122",
+          "raw": "CN 4122"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 121 Westbound December 31, 2026",
+      "description_chars": 267,
+      "consist": {
+        "engines": [
+          "CN 2814",
+          "CN 3252"
+        ],
+        "dpu": [
+          "CN 3879"
+        ],
+        "car_count": 2,
+        "car_count_note": "safety inspection cars (CN 412060, CN 412278) + 215 (wells)",
+        "consist_type": "freight",
+        "speed_kmh": 64,
+        "speed_raw": "40 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:47",
+        "observed_tz": "EST",
+        "temperature_c": -7,
+        "origin": "Halifax Pace NS",
+        "destination": "Toronto BIT ON"
+      },
+      "observed_at": "2026-12-31T08:47-05:00",
+      "origin": "Halifax Pace NS",
+      "destination": "Toronto BIT ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "KF7u_Rt_gd0",
+      "video_url": "https://www.youtube.com/watch?v=KF7u_Rt_gd0",
+      "title": "CN Train 368 Eastbound December 31, 2026",
+      "published_at": "2026-12-31T14:32:16Z",
+      "date": "2026-12-31",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": "mixed",
+      "dg_likely": true,
+      "un_number": null,
+      "locomotives": [
+        "CN 2782",
+        "CN 3145"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 368",
+          "raw": "CN Train 368"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 2782",
+          "raw": "CN 2782"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 3145",
+          "raw": "CN 3145"
+        }
+      ],
+      "confidence": "high",
+      "raw_title": "CN Train 368 Eastbound December 31, 2026",
+      "description_chars": 200,
+      "consist": {
+        "engines": [
+          "CN 2782"
+        ],
+        "dpu": [
+          "CN 3145"
+        ],
+        "car_count": 112,
+        "consist_type": "freight",
+        "speed_kmh": 68,
+        "speed_raw": "42 mph",
+        "detector_milepost": 124,
+        "observed_time": "07:40",
+        "observed_tz": "EST",
+        "temperature_c": -7,
+        "origin": "Toronto MacMillan ON",
+        "destination": "Garneau QC"
+      },
+      "observed_at": "2026-12-31T07:40-05:00",
+      "origin": "Toronto MacMillan ON",
+      "destination": "Garneau QC",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
