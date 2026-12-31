@@ -446,6 +446,8 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 .acc{list-style:none;padding:0}.acc li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:.5rem 2rem;border-top:1px solid var(--line);padding:1.25rem 0}.acc li>div:first-child b{display:block;font:500 1.3125rem/1.2 var(--font-display)}.acc li>div:first-child span{display:block;color:var(--mute);margin-top:.25rem}.acc p{max-width:70ch;color:#cfdff0}.acc .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}.acc .tags span{font-size:.875rem;font-weight:600;border:1px solid var(--line);border-radius:6rem;padding:.1875rem .75rem}.acc .tags .hi{border-color:var(--high);color:var(--high)}.acc .sr{margin-top:.625rem}
 .endlab{background:none!important;border:0!important;box-shadow:none!important;color:#fff!important;font:600 .875rem Figtree,sans-serif!important;padding:0!important;text-shadow:0 0 3px #061021,0 0 3px #061021,0 0 5px #061021}.endlab::before{display:none}
 @media(min-width:761px){#corridor-map{height:38rem}}@media(max-width:640px){.acc li{grid-template-columns:minmax(0,1fr)}}
+.rr{width:100%;max-width:68rem;border-collapse:collapse;text-align:left;margin-top:1rem}.rr th,.rr td{vertical-align:top;padding:1.125rem 2rem 0 0;font-size:1rem;color:#cfdff0}.rr thead th{font:500 1.3125rem/1.2 var(--font-display);color:var(--warm);padding-top:0}.rr thead th:first-child{width:11rem}.rr tbody th{font:500 1.1875rem/1.3 var(--font-display);color:var(--ink);border-top:1px solid var(--line)}.rr tbody tr:not(.sr) td{border-top:1px solid var(--line)}.rr tbody tr:not(.sr) th,.rr tbody tr:not(.sr) td{padding-bottom:.75rem}.rr .sr td{padding:0 0 1.125rem;font-size:.9375rem;color:var(--mute)}.rr .sr a{color:inherit}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){.rr,.rr tbody,.rr tr,.rr th,.rr td{display:block}.rr thead{display:none}.rr tbody th{padding-right:0}.rr tbody tr:not(.sr) td{border:0;padding:.25rem 0 .5rem}.rr td[data-h]::before{content:attr(data-h);display:block;font-weight:600;color:var(--warm)}.rr .sr td:first-child{display:none}}
 </style>
 <script>/* Text grows with the window. Safari ignores page zoom for window-based text sizes, so the size is set here in pixels. */
 (function(){var e=document.documentElement,b;function f(){var r=Math.min(innerWidth*.0111,innerHeight*.026);e.style.setProperty('--vw',innerWidth/100+'px');e.style.fontSize=r>b?r+'px':''}e.style.fontSize='100%';b=parseFloat(getComputedStyle(e).fontSize);f();addEventListener('resize',f)})()</script>
@@ -584,6 +586,11 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
   <div class="section-label">What stops freight trains</div>
   <p class="intro">Canada has two main lines across most of the country, and in the Fraser Canyon they run side by side. One event can stop both.</p>
   <ul class="ends" id="stops"></ul>
+
+  <div class="section-label" style="margin-top:3rem">Road or rail: the cost of keeping it open</div>
+  <p class="intro">Repair is only the first bill. Track and pavement both need money every year, and that cost is often left out. Our reading of the cases below: after a fire, a road can usually reopen sooner. After a flood, who pays can matter more than which one was damaged.</p>
+  <table class="rr"><thead><tr><th scope="col"><span class="vh">Question</span></th><th scope="col">Road</th><th scope="col">Rail</th></tr></thead><tbody id="rr"></tbody></table>
+  <p class="intro" style="margin-top:1.5rem"><b>The missing number at Hay River.</b> CN’s $16 million was for the repair alone. We found no published figure for keeping those 36 km in good shape afterward, or for the extra wear from trucks on the highway that now does the job.</p>
 
   <div class="section-label" style="margin-top:3rem">Wildfires on rail lines</div>
   <p class="intro">Fires that closed or damaged track. Each one is on the Overview map.</p>
@@ -903,7 +910,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 
 <footer>
   <div>RailWatch Canada — a <a href="https://criticalto.ca">Critical TO</a> platform</div>
-  <div id="footer-status">Data: loading…</div>
+  <div id="footer-status"></div>
 </footer>
 
 
@@ -1198,6 +1205,7 @@ async function loadPlaces() {
     try { const r = await fetch('railwatch_places.json?v=' + Date.now()); if (!r.ok) throw Error(r.status); state.places = await r.json(); }
     catch (e) { document.getElementById('ends').innerHTML = '<p class="intro">This list could not load. Please refresh the page.</p>'; return; }
     renderEnds(); renderIncidents();
+    document.getElementById('footer-status').textContent = 'Places, fires and accidents checked by hand on ' + longDay(state.places.checked);
   }
   renderPlaceMarkers(); renderFireMarkers();
 }
@@ -1302,6 +1310,8 @@ function openTDGDetail(un) {
 function renderIncidents() {
   const P = state.places || {}, F = document.getElementById('fires'), T = document.getElementById('stops');
   if (T && P.stops) T.innerHTML = P.stops.map(x => `<li><h3 class="st">${escapeHtml(x.name)}</h3>${x.last ? `<b>${escapeHtml(x.last)}</b>` : ''}<p>${escapeHtml(x.text)}</p>${x.sources.length ? `<p class="sr">${srcs(x.sources)}</p>` : ''}</li>`).join('');
+  const Q = document.getElementById('rr');
+  if (Q && P.compare) Q.innerHTML = P.compare.rows.map(x => `<tr><th scope="row">${escapeHtml(x.q)}</th><td data-h="Road">${escapeHtml(x.road)}</td><td data-h="Rail">${escapeHtml(x.rail)}</td></tr>${x.sources.length ? `<tr class="sr"><td></td><td colspan="2">${srcs(x.sources)}</td></tr>` : ''}`).join('');
   if (F && P.fires) F.innerHTML = P.fires.map(f => `<li><div><b>${escapeHtml(f.place)}</b><span>${escapeHtml(f.when || longDay(f.date))}</span><span>${escapeHtml(f.railway)}</span></div><div><p>${escapeHtml(f.text)}</p><p class="tags"><span class="${/never/i.test(f.lost) ? 'hi' : ''}">${escapeHtml(f.lost)}</span></p><p class="sr">${srcs(f.sources)}</p></div></li>`).join('');
   const el = document.getElementById('acc'); if (!el || !state.places) return;
   el.innerHTML = state.places.accidents.map(a => { const g = GOODS[a.goods] || GOODS.unclear;

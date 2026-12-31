@@ -517,7 +517,7 @@
   },
   {
    "name": "Track and equipment failures",
-   "text": "Rails, joints and wheels wear out or are repaired badly. At St-Lazare, Manitoba, in 2019, a poorly fitted joint gave way under an oil train. Investigators said the number of repairs there showed the track was getting worse.",
+   "text": "Rails, joints and wheels wear out or are not repaired adequately. At St-Lazare, Manitoba, in 2019, a poorly fitted joint gave way under an oil train. Investigators said the number of repairs there showed the track was getting worse.",
    "last": "",
    "sources": [
     {
@@ -537,5 +537,86 @@
     }
    ]
   }
- ]
+ ],
+ "how_to_check": "The road and rail figures in \"compare\" change once a year: Northwest Territories highway upkeep (November budget or spring estimates) and CN track maintenance (February annual report, divided by route kilometres). Check them on the first Monday of March and December.",
+ "compare": {
+  "rows": [
+   {
+    "q": "Yearly upkeep",
+    "road": "About $14,000 a kilometre on Northwest Territories highways in 2025-26, and about $32,000 in the far north. Major repairs are extra.",
+    "rail": "CN spent $1.64 billion maintaining track in 2025. That works out to about $54,000 a kilometre across its Canadian and U.S. network. Busy main lines push that average up, so a quiet branch line probably costs less.",
+    "sources": [
+     {
+      "name": "Northwest Territories figures, in Cabin Radio",
+      "url": "https://cabinradio.ca/318554/news/politics/federal-politics/federal-budget-pledges-to-fully-fund-mackenzie-valley-highway/"
+     },
+     {
+      "name": "CN 2025 financial statements",
+      "url": "https://www.cn.ca/en/investors/-/media/13b9ed4e99214a95ba9a6d9560ddf0fa.ashx"
+     }
+    ]
+   },
+   {
+    "q": "Who pays",
+    "road": "Governments, so taxpayers. A road can stay open even if few people use it.",
+    "rail": "Usually the railway, from what its customers pay. A line with few customers can be closed.",
+    "sources": []
+   },
+   {
+    "q": "After a fire",
+    "road": "Signs, guardrails and plastic culverts burn. Most damage to pavement comes later, from heavy firefighting and cleanup trucks. Near the Northwest Territories border in August 2024, Highway 1 kept opening and closing as a fire moved.",
+    "rail": "Wooden ties burn and rails can warp. A fire in the same area that month put CN’s track out of service for about two weeks.",
+    "sources": [
+     {
+      "name": "U.S. Federal Highway Administration",
+      "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-005.pdf"
+     },
+     {
+      "name": "U.S. Federal Railroad Administration",
+      "url": "https://rosap.ntl.bts.gov/view/dot/79699/dot_79699_DS1.pdf"
+     },
+     {
+      "name": "Cabin Radio, August 2024",
+      "url": "https://cabinradio.ca/198943/news/travel/cn-says-rail-line-to-enterprise-has-reopened-after-fire-damage/"
+     }
+    ]
+   },
+   {
+    "q": "After a flood",
+    "road": "B.C.’s Coquihalla Highway reopened to trucks 35 days after the November 2021 storm. Temporary repairs cost $45 to $55 million.",
+    "rail": "CP reopened its main line nine days after the same storm. But when a flood cut the line to Churchill in 2017, it stayed shut for 17 months. The owner said it could not pay, and Ottawa stepped in.",
+    "sources": [
+     {
+      "name": "CBC News, on the Coquihalla",
+      "url": "https://www.cbc.ca/newsinteractives/features/coquihalla-repaired-35-days"
+     },
+     {
+      "name": "Railway Age, on CP",
+      "url": "https://www.railwayage.com/?p=82818"
+     },
+     {
+      "name": "Railway Gazette, on Churchill",
+      "url": "https://www.railwaygazette.com/passenger/2018/12/04/trains-return-to-churchill/"
+     }
+    ]
+   },
+   {
+    "q": "Strengths",
+    "road": "Goes to the door, serves everyone, and traffic can often go around a break.",
+    "rail": "One train can replace about 300 trucks and burns far less fuel for each tonne, the railway industry says.",
+    "sources": [
+     {
+      "name": "Railway Association of Canada",
+      "url": "https://www.railcan.ca/wp-content/uploads/2024/02/RAC-CLIMATE-2025-EN.pdf"
+     }
+    ]
+   },
+   {
+    "q": "Weaknesses",
+    "road": "Heavy trucks wear it down, and hauling bulk goods takes many trips and drivers.",
+    "rail": "One break stops everything on the line, and goods often still need a truck at each end.",
+    "sources": []
+   }
+  ]
+ }
 }
