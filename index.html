@@ -448,6 +448,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 @media(min-width:761px){#corridor-map{height:38rem}}@media(max-width:640px){.acc li{grid-template-columns:minmax(0,1fr)}}
 .rr{width:100%;max-width:68rem;border-collapse:collapse;text-align:left;margin-top:1rem}.rr th,.rr td{vertical-align:top;padding:1.125rem 2rem 0 0;font-size:1rem;color:#cfdff0}.rr thead th{font:500 1.3125rem/1.2 var(--font-display);color:var(--warm);padding-top:0}.rr thead th:first-child{width:11rem}.rr tbody th{font:500 1.1875rem/1.3 var(--font-display);color:var(--ink);border-top:1px solid var(--line)}.rr tbody tr:not(.sr) td{border-top:1px solid var(--line)}.rr tbody tr:not(.sr) th,.rr tbody tr:not(.sr) td{padding-bottom:.75rem}.rr .sr td{padding:0 0 1.125rem;font-size:.9375rem;color:var(--mute)}.rr .sr a{color:inherit}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:640px){.rr,.rr tbody,.rr tr,.rr th,.rr td{display:block}.rr thead{display:none}.rr tbody th{padding-right:0}.rr tbody tr:not(.sr) td{border:0;padding:.25rem 0 .5rem}.rr td[data-h]::before{content:attr(data-h);display:block;font-weight:600;color:var(--warm)}.rr .sr td:first-child{display:none}}
+.mode{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:.75rem 0;color:#cfdff0}.mode span{margin-right:.375rem}.mode button{all:unset;box-sizing:border-box;cursor:pointer;min-height:2.75rem;display:inline-flex;align-items:center;padding:0 1.125rem;border:1px solid var(--line);border-radius:6rem;font-weight:600}.mode button[aria-pressed=true]{background:#cfeaf3;color:#0a1c38;border-color:#cfeaf3}.mode button:focus-visible{outline:.1875rem solid var(--glow);outline-offset:.1875rem}#mapnote{margin-top:1rem;max-width:none}.scale{display:flex;flex-wrap:wrap;gap:.375rem 1.5rem;margin-bottom:.875rem;color:var(--ink)}.scale span{display:inline-flex;align-items:center}.scale i{width:1.75rem;height:0;margin-right:.5rem}@media(max-width:640px){.mode span{flex-basis:100%}}
 </style>
 <script>/* Text grows with the window. Safari ignores page zoom for window-based text sizes, so the size is set here in pixels. */
 (function(){var e=document.documentElement,b;function f(){var r=Math.min(innerWidth*.0111,innerHeight*.026);e.style.setProperty('--vw',innerWidth/100+'px');e.style.fontSize=r>b?r+'px':''}e.style.fontSize='100%';b=parseFloat(getComputedStyle(e).fontSize);f();addEventListener('resize',f)})()</script>
@@ -513,7 +514,9 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
     Show closed track in Ontario
   </label>
 </div>
+<div class="mode" role="group" aria-label="Colour the tracks by"><span>Colour the tracks by</span><button type="button" data-m="owner" aria-pressed="true">Owner</button><button type="button" data-m="traffic" aria-pressed="false">Trains a day</button></div>
 <div id="corridor-map"></div>
+<p class="intro" id="mapnote" aria-live="polite" hidden></p>
 
   <div id="ends"></div>
 
@@ -1697,10 +1700,37 @@ function toggleCameras() {
 // canada_rail_basic.geojson  Natural Earth outline without owners, used until the file above exists.
 const OWNER = { 'CN': '#55e0ee', 'CPKC': '#ffc933', 'VIA Rail': '#d18bff', 'Ontario Northland': '#ff8fd0', 'Other': '#9fb4cc' };
 const escH = t => String(t ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';');
+// Tracks coloured by trains a day (railwatch_traffic.geojson)
+const TRAFFIC = [[2, '#4a86a3', 1.5, '2 or fewer'], [5, '#5fa8c1', 2, 'More than 2, under 5'], [15, '#83cadd', 2.5, '5 to 14'], [25, '#b9ebf4', 3.25, '15 to 24'], [Infinity, '#ffffff', 4, '25 or more']];
+const tband = t => t <= 2 ? TRAFFIC[0] : TRAFFIC.slice(1).find(b => t < b[0]) || TRAFFIC[4];
+async function setMode(m) {
+  const map = state.map, key = document.getElementById('mapkey-body'), note = document.getElementById('mapnote'); state.mode = m;
+  document.querySelectorAll('.mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
+  if (m === 'traffic' && !state.traffic) {
+    try { const r = await fetch('railwatch_traffic.geojson', { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); state.traffic = await r.json(); }
+    catch (e) { note.hidden = false; note.textContent = 'The train counts could not load. Please refresh the page.'; state.mode = m = 'owner'; document.querySelectorAll('.mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m)); return; }
+    if (state.mode !== m) return;
+  }
+  if (state.trafficLayer) { state.trafficLayer.remove(); state.trafficLayer = null; }
+  if (state.ownerLayer) state.ownerLayer.remove();
+  if (m === 'traffic') {
+    const fs = [...state.traffic.features].sort((a, b) => (a.properties.t ?? -1) - (b.properties.t ?? -1));
+    state.trafficLayer = L.geoJSON({ type: 'FeatureCollection', features: fs }, {
+      style: f => { const t = f.properties.t; if (t == null) return { color: '#8a93a5', weight: 1.25, dashArray: '2 5', opacity: .8 }; const b = tband(t); return { color: b[1], weight: b[2], opacity: 1 }; },
+      onEachFeature: (f, l) => { const p = f.properties, t = p.t; l.bindPopup(`<b>${escH(p.sub ? p.sub + ' subdivision' : p.name || 'Rail line')}</b>${p.name ? '<br>' + escH(p.name) : ''}<br>${t == null ? 'No train count published' : t < 1 ? 'Less than one train a day' : `About ${Math.round(t)} train${Math.round(t) === 1 ? '' : 's'} a day`}`); }
+    }).addTo(map).bringToBack();
+    note.innerHTML = '<span class="scale"><b>Trains a day</b>' + TRAFFIC.map(b => `<span><i style="border-top:${b[2] + .5}px solid ${b[1]}"></i>${b[3]}</span>`).join('') + '<span><i style="border-top:2px dashed #8a93a5"></i>No count</span></span>' + '<span style="display:block;max-width:68ch">About a quarter of the track with a count sees two trains a day or fewer. Quiet track costs less to keep up, but far fewer trains share the bill, so it is harder to keep open. Counts include passenger trains and are estimates from <a href="https://open.canada.ca/data/en/dataset/d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c" target="_blank" rel="noopener">Transport Canada’s list of road crossings</a>, 2023 edition.</span>';
+  } else if (state.ownerLayer) state.ownerLayer.addTo(map).bringToBack();
+  note.hidden = m !== 'traffic';
+  if (key) key.innerHTML = mapKey(state.full);
+}
+document.querySelectorAll('.mode button').forEach(b => b.onclick = () => state.map && setMode(b.dataset.m));
 function mapKey(full) {
   const line = (c, t) => `<div><span style="display:inline-block;width:1.5rem;height:0.1875rem;border-radius:2px;background:${c};vertical-align:middle;margin-right:0.625rem"></span>${t}</div>`;
   const dot = (c, t) => `<div><span style="display:inline-block;width:0.75rem;height:0.75rem;border-radius:50%;background:${c};margin:0 1rem 0 0.375rem"></span>${t}</div>`;
-  return (full
+  const bar = (c, w, t, d) => `<div><span style="display:inline-block;width:1.5rem;height:0;border-top:${w}px ${d || 'solid'} ${c};vertical-align:middle;margin-right:0.625rem"></span>${t}</div>`;
+  const traffic = state.mode === 'traffic';
+  return (traffic ? '<b>Trains a day</b>' + TRAFFIC.map(b => bar(b[1], b[2], b[3])).join('') + bar('#8a93a5', 1.5, 'No count', 'dashed') : full
     ? line(OWNER.CN, 'CN') + line(OWNER.CPKC, 'CPKC') + line(OWNER['VIA Rail'], 'VIA Rail') + line(OWNER.Other, 'Regional and other railways')
     : line(OWNER.CN, 'CN in Ontario') + line(OWNER['Ontario Northland'], 'Ontario Northland') + line(OWNER.Other, 'Other lines, owner not shown yet'))
     + dot('#f04a4a', 'Past accident or train fire') + dot('#ff8a3d;box-shadow:0 0 0 2px #fff', 'Wildfire on a rail line') + dot('#f0b84a', 'Where a line leads, and why') + dot('#0b2446;box-shadow:0 0 0 2px #f0b84a', 'End of a closed line')
@@ -1725,11 +1755,11 @@ async function loadNetwork(map) {
     });
     f.geometry = { type: 'MultiLineString', coordinates: open };
   });
-  if (net) L.geoJSON(net, {
+  if (net) state.ownerLayer = L.geoJSON(net, {
     style: f => { const o = f.properties.owner; return { color: OWNER[o] || OWNER.Other, weight: o === 'CN' || o === 'CPKC' ? 2.25 : 1.75, opacity: full ? 0.9 : 0.7 }; },
     onEachFeature: (f, l) => { const p = f.properties; if (p.name || p.sub) l.bindPopup(`<b>${escH(p.name || 'Owner not listed')}</b>${p.sub ? '<br>' + escH(p.sub) + ' subdivision' : ''}`); },
   }).addTo(map).bringToBack();
-  const key = document.getElementById('mapkey-body'); if (key) key.innerHTML = mapKey(full);
+  state.full = full; setMode(state.mode || 'owner');
   loadORWNLayer(map, !full);
 }
 
