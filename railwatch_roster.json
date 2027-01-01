@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T23:17:52.095822Z",
-  "total_units": 758,
+  "generated_at": "2027-01-01T14:21:13.605315Z",
+  "total_units": 761,
   "min_sightings": 2,
   "by_road": {
-    "CN": 592,
-    "VIA": 11,
+    "CN": 594,
+    "VIA": 12,
     "CP": 152,
     "CPKC": 1,
     "AC": 1,
@@ -8517,6 +8517,95 @@
     },
     {
       "road": "CN",
+      "number": "8101",
+      "display": "CN 8101",
+      "sighting_count": 5,
+      "first_seen": "2026-04-07",
+      "last_seen": "2027-01-01",
+      "corridors": [
+        "CN Kingston Sub",
+        "CN Kingston/Oakville Sub"
+      ],
+      "trains_led": [
+        "Q109",
+        "CN 730",
+        "CN 321"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown",
+        "lead"
+      ],
+      "sightings": [
+        {
+          "date": "2027-01-01",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=coVtwdZcTQ4",
+          "title": "CP 8101 blowing through Grenfel at night",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-08-03",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Q109",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=aFWEQYx1Ccw",
+          "title": "CN 3134 + CN 8101 lead CN Q109 north",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-27",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=B6tnA_BLK4U",
+          "title": "CN Train 730 Eastbound July 27, 2026",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-07-27",
+          "location": "Brockville",
+          "subdivision": "CN Kingston Sub",
+          "channel": "Brockville RailFan",
+          "train_symbol": "CN 730",
+          "direction": "East",
+          "role": "lead",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=B6tnA_BLK4U",
+          "title": "CN Train 730 Eastbound July 27, 2026",
+          "source": "description_structured"
+        },
+        {
+          "date": "2026-04-07",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "CN 321",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=AwcRw6RZQe0",
+          "title": "CP Rail and CN Trains In Western Manitoba! (7/4/2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "8303",
       "display": "CN 8303",
       "sighting_count": 5,
@@ -15333,82 +15422,6 @@
     },
     {
       "road": "CN",
-      "number": "8101",
-      "display": "CN 8101",
-      "sighting_count": 4,
-      "first_seen": "2026-04-07",
-      "last_seen": "2026-08-03",
-      "corridors": [
-        "CN Kingston Sub",
-        "CN Kingston/Oakville Sub"
-      ],
-      "trains_led": [
-        "Q109",
-        "CN 730",
-        "CN 321"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown",
-        "lead"
-      ],
-      "sightings": [
-        {
-          "date": "2026-08-03",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Q109",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=aFWEQYx1Ccw",
-          "title": "CN 3134 + CN 8101 lead CN Q109 north",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-27",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=B6tnA_BLK4U",
-          "title": "CN Train 730 Eastbound July 27, 2026",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-07-27",
-          "location": "Brockville",
-          "subdivision": "CN Kingston Sub",
-          "channel": "Brockville RailFan",
-          "train_symbol": "CN 730",
-          "direction": "East",
-          "role": "lead",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=B6tnA_BLK4U",
-          "title": "CN Train 730 Eastbound July 27, 2026",
-          "source": "description_structured"
-        },
-        {
-          "date": "2026-04-07",
-          "location": "Toronto",
-          "subdivision": "CN Kingston/Oakville Sub",
-          "channel": "Central Canada Railfan",
-          "train_symbol": "CN 321",
-          "direction": "East",
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=AwcRw6RZQe0",
-          "title": "CP Rail and CN Trains In Western Manitoba! (7/4/2026)",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
       "number": "8321",
       "display": "CN 8321",
       "sighting_count": 4,
@@ -21033,6 +21046,131 @@
     },
     {
       "road": "CN",
+      "number": "6439",
+      "display": "CN 6439",
+      "sighting_count": 3,
+      "first_seen": "2026-05-30",
+      "last_seen": "VIA 6439",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "P002",
+        "Z148",
+        "CN 72"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "VIA 6439",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 72",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=vhcfMYE60ZY",
+          "title": "VIA 6439 F40PH leads VIA 72 east",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2027-01-01",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-05-30",
+          "location": "Aldershot",
+          "subdivision": "CN Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z148",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
+          "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "6454",
+      "display": "CN 6454",
+      "sighting_count": 3,
+      "first_seen": "2026-05-31",
+      "last_seen": "VIA 6454",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "P002",
+        "Q107"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "VIA 6454",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=koAS1GfyGbU",
+          "title": "VIA 6454 + VIA 6416 lead the Canadian",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2027-01-01",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
+          "source": "symbol_extraction"
+        },
+        {
+          "date": "2026-05-31",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Q107",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=plUQMc8jggY",
+          "title": "Sunday CN Action around Pine Orchard, ON (MAY 31, 2026)",
+          "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
       "number": "7022",
       "display": "CN 7022",
       "sighting_count": 3,
@@ -22662,6 +22800,53 @@
           "video_url": "https://www.youtube.com/watch?v=plUQMc8jggY",
           "title": "Sunday CN Action around Pine Orchard, ON (MAY 31, 2026)",
           "source": "symbol_extraction"
+        }
+      ]
+    },
+    {
+      "road": "CN",
+      "number": "1501",
+      "display": "CN 1501",
+      "sighting_count": 2,
+      "first_seen": "2026-08-24",
+      "last_seen": "2027-01-01",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Oakville/Dundas Sub"
+      ],
+      "trains_led": [
+        "P002"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "2027-01-01",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-08-24",
+          "location": "Bayview Junction",
+          "subdivision": "CN Oakville/Dundas Sub",
+          "channel": "Trackside Ontario",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=i5mLH6EkGt4",
+          "title": "Monday Morning at Bayview \u2022 August 24, 2026",
+          "source": "text_extraction"
         }
       ]
     },
@@ -32630,18 +32815,18 @@
     },
     {
       "road": "CN",
-      "number": "6439",
-      "display": "CN 6439",
+      "number": "6452",
+      "display": "CN 6452",
       "sighting_count": 2,
-      "first_seen": "2026-05-30",
-      "last_seen": "VIA 6439",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
       "corridors": [
-        "CN Oakville Sub",
-        "CN Kingston Sub"
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub"
       ],
       "trains_led": [
-        "Z148",
-        "CN 72"
+        "P002",
+        "Z112"
       ],
       "dpu_confirmed": false,
       "roles_seen": [
@@ -32649,76 +32834,29 @@
       ],
       "sightings": [
         {
-          "date": "VIA 6439",
+          "date": "2027-01-01",
           "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 72",
-          "direction": null,
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
           "role": "unknown",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=vhcfMYE60ZY",
-          "title": "VIA 6439 F40PH leads VIA 72 east",
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
           "source": "symbol_extraction"
         },
         {
-          "date": "2026-05-30",
-          "location": "Aldershot",
-          "subdivision": "CN Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z148",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
-          "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)",
-          "source": "symbol_extraction"
-        }
-      ]
-    },
-    {
-      "road": "CN",
-      "number": "6454",
-      "display": "CN 6454",
-      "sighting_count": 2,
-      "first_seen": "2026-05-31",
-      "last_seen": "VIA 6454",
-      "corridors": [
-        "CN Halton Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "Q107"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "VIA 6454",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=koAS1GfyGbU",
-          "title": "VIA 6454 + VIA 6416 lead the Canadian",
-          "source": "symbol_extraction"
-        },
-        {
-          "date": "2026-05-31",
+          "date": "2026-12-27",
           "location": "Brampton",
           "subdivision": "CN Halton Sub",
           "channel": "MJM Productions",
-          "train_symbol": "Q107",
+          "train_symbol": "Z112",
           "direction": null,
           "role": "unknown",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=plUQMc8jggY",
-          "title": "Sunday CN Action around Pine Orchard, ON (MAY 31, 2026)",
+          "video_url": "https://www.youtube.com/watch?v=f40ZexT6Ywg",
+          "title": "TRAIN MEET! Railfanning at Zephyr, ON (DEC 27, 2026)",
           "source": "symbol_extraction"
         }
       ]
@@ -37158,6 +37296,131 @@
     },
     {
       "road": "VIA",
+      "number": "6439",
+      "display": "VIA 6439",
+      "sighting_count": 3,
+      "first_seen": "2026-05-30",
+      "last_seen": "VIA 6439",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Oakville Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "P002",
+        "Z148",
+        "CN 72"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "VIA 6439",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "CN 72",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=vhcfMYE60ZY",
+          "title": "VIA 6439 F40PH leads VIA 72 east",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2027-01-01",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-05-30",
+          "location": "Aldershot",
+          "subdivision": "CN Oakville Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Z148",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
+          "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "VIA",
+      "number": "6454",
+      "display": "VIA 6454",
+      "sighting_count": 3,
+      "first_seen": "2026-05-31",
+      "last_seen": "VIA 6454",
+      "corridors": [
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub",
+        "CN Kingston Sub"
+      ],
+      "trains_led": [
+        "P002",
+        "Q107"
+      ],
+      "dpu_confirmed": false,
+      "roles_seen": [
+        "unknown"
+      ],
+      "sightings": [
+        {
+          "date": "VIA 6454",
+          "location": "Toronto",
+          "subdivision": "CN Kingston Sub",
+          "channel": "MJM Productions",
+          "train_symbol": null,
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=koAS1GfyGbU",
+          "title": "VIA 6454 + VIA 6416 lead the Canadian",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2027-01-01",
+          "location": "Toronto",
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
+          "source": "text_extraction"
+        },
+        {
+          "date": "2026-05-31",
+          "location": "Brampton",
+          "subdivision": "CN Halton Sub",
+          "channel": "MJM Productions",
+          "train_symbol": "Q107",
+          "direction": null,
+          "role": "unknown",
+          "dpu": false,
+          "video_url": "https://www.youtube.com/watch?v=plUQMc8jggY",
+          "title": "Sunday CN Action around Pine Orchard, ON (MAY 31, 2026)",
+          "source": "text_extraction"
+        }
+      ]
+    },
+    {
+      "road": "VIA",
       "number": "2211",
       "display": "VIA 2211",
       "sighting_count": 2,
@@ -37488,54 +37751,6 @@
     },
     {
       "road": "VIA",
-      "number": "6439",
-      "display": "VIA 6439",
-      "sighting_count": 2,
-      "first_seen": "2026-05-30",
-      "last_seen": "VIA 6439",
-      "corridors": [
-        "CN Oakville Sub",
-        "CN Kingston Sub"
-      ],
-      "trains_led": [
-        "Z148",
-        "CN 72"
-      ],
-      "dpu_confirmed": false,
-      "roles_seen": [
-        "unknown"
-      ],
-      "sightings": [
-        {
-          "date": "VIA 6439",
-          "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "CN 72",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=vhcfMYE60ZY",
-          "title": "VIA 6439 F40PH leads VIA 72 east",
-          "source": "text_extraction"
-        },
-        {
-          "date": "2026-05-30",
-          "location": "Aldershot",
-          "subdivision": "CN Oakville Sub",
-          "channel": "MJM Productions",
-          "train_symbol": "Z148",
-          "direction": null,
-          "role": "unknown",
-          "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=mMUHcdd8gZQ",
-          "title": "VIA Detours on the CN Halton Subdivision (MAY 30, 2026)",
-          "source": "text_extraction"
-        }
-      ]
-    },
-    {
-      "road": "VIA",
       "number": "6445",
       "display": "VIA 6445",
       "sighting_count": 2,
@@ -37583,17 +37798,18 @@
     },
     {
       "road": "VIA",
-      "number": "6454",
-      "display": "VIA 6454",
+      "number": "6452",
+      "display": "VIA 6452",
       "sighting_count": 2,
-      "first_seen": "2026-05-31",
-      "last_seen": "VIA 6454",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
       "corridors": [
-        "CN Halton Sub",
-        "CN Kingston Sub"
+        "CN Kingston/Oakville Sub",
+        "CN Halton Sub"
       ],
       "trains_led": [
-        "Q107"
+        "P002",
+        "Z112"
       ],
       "dpu_confirmed": false,
       "roles_seen": [
@@ -37601,29 +37817,29 @@
       ],
       "sightings": [
         {
-          "date": "VIA 6454",
+          "date": "2027-01-01",
           "location": "Toronto",
-          "subdivision": "CN Kingston Sub",
-          "channel": "MJM Productions",
-          "train_symbol": null,
-          "direction": null,
+          "subdivision": "CN Kingston/Oakville Sub",
+          "channel": "Central Canada Railfan",
+          "train_symbol": "P002",
+          "direction": "East",
           "role": "unknown",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=koAS1GfyGbU",
-          "title": "VIA 6454 + VIA 6416 lead the Canadian",
+          "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+          "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - Jul",
           "source": "text_extraction"
         },
         {
-          "date": "2026-05-31",
+          "date": "2026-12-27",
           "location": "Brampton",
           "subdivision": "CN Halton Sub",
           "channel": "MJM Productions",
-          "train_symbol": "Q107",
+          "train_symbol": "Z112",
           "direction": null,
           "role": "unknown",
           "dpu": false,
-          "video_url": "https://www.youtube.com/watch?v=plUQMc8jggY",
-          "title": "Sunday CN Action around Pine Orchard, ON (MAY 31, 2026)",
+          "video_url": "https://www.youtube.com/watch?v=f40ZexT6Ywg",
+          "title": "TRAIN MEET! Railfanning at Zephyr, ON (DEC 27, 2026)",
           "source": "text_extraction"
         }
       ]

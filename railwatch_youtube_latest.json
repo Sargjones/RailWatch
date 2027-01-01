@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T23:17:51.950680Z",
+  "generated_at": "2027-01-01T14:21:13.453097Z",
   "dedup_registry": {
-    "total": 1507,
+    "total": 1512,
     "by_channel": {
-      "Trackside Ontario": 107,
-      "Trackside Tyson": 186,
+      "Trackside Ontario": 108,
+      "Trackside Tyson": 187,
       "Southern Ontario Railfan": 89,
-      "Trackside Tristan": 12,
+      "Trackside Tristan": 13,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
       "Brockville RailFan": 501,
-      "MJM Productions": 480,
-      "Central Canada Railfan": 30,
+      "MJM Productions": 481,
+      "Central Canada Railfan": 31,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
       "The Cando Railfan": 6,
@@ -19,33 +19,48 @@
     },
     "by_confidence": {
       "high": 352,
-      "medium": 1054,
-      "low": 101,
+      "medium": 1058,
+      "low": 102,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-24T00:00:00Z",
+  "since": "2026-12-25T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 0,
-      "skipped": 4
+      "videos": 1,
+      "skipped": 4,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 0,
-      "skipped": 3
+      "videos": 1,
+      "skipped": 3,
+      "high": 0,
+      "medium": 0,
+      "low_meta": 1,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Southern Ontario Railfan",
       "videos": 0,
-      "skipped": 4
+      "skipped": 3
     },
     {
       "channel": "Trackside Tristan",
-      "videos": 0,
-      "skipped": 0
+      "videos": 1,
+      "skipped": 0,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Scott Rails (Chasing The Money Shot)",
@@ -64,18 +79,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 2,
-      "skipped": 14,
-      "high": 2,
-      "medium": 0,
-      "low_meta": 0,
-      "dg_likely": 2,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 10
     },
     {
       "channel": "Ontario Northland Railfan",
       "videos": 0,
-      "skipped": 1
+      "skipped": 0
     },
     {
       "channel": "PTBO Railfanning",
@@ -84,8 +94,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 0,
-      "skipped": 24
+      "videos": 1,
+      "skipped": 20,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 1
     },
     {
       "channel": "Ontario Railman",
@@ -109,15 +124,201 @@
     },
     {
       "channel": "Central Canada Railfan",
-      "videos": 0,
-      "skipped": 1
+      "videos": 1,
+      "skipped": 1,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     }
   ],
-  "total": 1507,
-  "new_this_run": 2,
+  "total": 1512,
+  "new_this_run": 5,
   "high_confidence": 352,
   "dg_likely": 267,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Ontario",
+      "channel_id": "UCLZtQIlW2g6tOFh5EBkypdw",
+      "video_id": "scOjAX9OChE",
+      "video_url": "https://www.youtube.com/watch?v=scOjAX9OChE",
+      "title": "New Year's Eve at Burlington West \u2022 December 31, 2026",
+      "published_at": "2027-01-01T02:28:43Z",
+      "date": "2026-12-31",
+      "location": "Burlington",
+      "subdivision": "CN Oakville Sub",
+      "lat": 43.32,
+      "lon": -79.8,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "New Year's Eve at Burlington West \u2022 December 31, 2026",
+      "description_chars": 130,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "coVtwdZcTQ4",
+      "video_url": "https://www.youtube.com/watch?v=coVtwdZcTQ4",
+      "title": "CP 8101 blowing through Grenfel at night",
+      "published_at": "2027-01-01T01:25:42Z",
+      "date": "2027-01-01",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CP 8101"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 8101",
+          "raw": "CP 8101"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CP 8101 blowing through Grenfel at night",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tyson",
+      "channel_id": "UC_uOfTPvNmHJdUNKeaoZ-aA",
+      "video_id": "KUmes7SHR7A",
+      "video_url": "https://www.youtube.com/watch?v=KUmes7SHR7A",
+      "title": "CPKC HOLIDAY TRAIN THRU YALE TUNNELS #youtubeshorts",
+      "published_at": "2027-01-01T00:30:07Z",
+      "date": "2027-01-01",
+      "location": null,
+      "subdivision": null,
+      "lat": null,
+      "lon": null,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "low",
+      "raw_title": "CPKC HOLIDAY TRAIN THRU YALE TUNNELS #youtubeshorts",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "none"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Central Canada Railfan",
+      "channel_id": "UCVFk5I9nWbKJp-TVbKwgajQ",
+      "video_id": "7gQ15f066mA",
+      "video_url": "https://www.youtube.com/watch?v=7gQ15f066mA",
+      "title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - July to October 2026.",
+      "published_at": "2027-01-01T00:00:37Z",
+      "date": "2027-01-01",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "East",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "VIA 6454",
+        "VIA 6452",
+        "VIA 6453",
+        "VIA 6439",
+        "CN 1501"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "P002",
+          "raw": "P002"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 6454",
+          "raw": "VIA 6454"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 6452",
+          "raw": "VIA 6452"
+        },
+        {
+          "road": "CN",
+          "symbol": "P692",
+          "raw": "P692"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 6453",
+          "raw": "VIA 6453"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 6439",
+          "raw": "VIA 6439"
+        },
+        {
+          "road": "CN",
+          "symbol": "CN 1501",
+          "raw": "CN 1501"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Rail Trains and CN Budd RDC Along The CN Mainline! - July to October 2026.",
+      "description_chars": 615,
+      "consist": null,
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Trackside Tristan",
+      "channel_id": "UCJzmiVZMfXiOm8dKP_Ntj7w",
+      "video_id": "_IoeinkdmKg",
+      "video_url": "https://www.youtube.com/watch?v=_IoeinkdmKg",
+      "title": "Best Christmas salute from a CPKC engineer! \ud83d\ude82\ud83c\udf84 #CPKC #TrainHorn #shortsfeed #trending #train",
+      "published_at": "2026-12-31T23:54:34Z",
+      "date": "2026-12-31",
+      "location": "MacTier",
+      "subdivision": "CPKC MacTier Sub",
+      "lat": 44.95,
+      "lon": -79.73,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "Best Christmas salute from a CPKC engineer! \ud83d\ude82\ud83c\udf84 #CPKC #TrainHorn #shortsfeed #trending #train",
+      "description_chars": 373,
+      "consist": null,
+      "location_source": "channel_default"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
