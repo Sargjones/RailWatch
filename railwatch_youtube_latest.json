@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T14:21:13.453097Z",
+  "generated_at": "2027-01-01T23:24:36.037755Z",
   "dedup_registry": {
-    "total": 1512,
+    "total": 1515,
     "by_channel": {
       "Trackside Ontario": 108,
       "Trackside Tyson": 187,
@@ -9,8 +9,8 @@
       "Trackside Tristan": 13,
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
-      "Brockville RailFan": 501,
-      "MJM Productions": 481,
+      "Brockville RailFan": 502,
+      "MJM Productions": 483,
       "Central Canada Railfan": 31,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,7 +19,7 @@
     },
     "by_confidence": {
       "high": 352,
-      "medium": 1058,
+      "medium": 1061,
       "low": 102,
       "meta": 0
     }
@@ -29,23 +29,13 @@
   "channels": [
     {
       "channel": "Trackside Ontario",
-      "videos": 1,
-      "skipped": 4,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 5
     },
     {
       "channel": "Trackside Tyson",
-      "videos": 1,
-      "skipped": 3,
-      "high": 0,
-      "medium": 0,
-      "low_meta": 1,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 4
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -54,13 +44,8 @@
     },
     {
       "channel": "Trackside Tristan",
-      "videos": 1,
-      "skipped": 0,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 1
+      "videos": 0,
+      "skipped": 1
     },
     {
       "channel": "Scott Rails (Chasing The Money Shot)",
@@ -79,8 +64,13 @@
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 0,
-      "skipped": 10
+      "videos": 1,
+      "skipped": 10,
+      "high": 0,
+      "medium": 1,
+      "low_meta": 0,
+      "dg_likely": 0,
+      "defaulted": 0
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -94,10 +84,10 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 1,
-      "skipped": 20,
+      "videos": 2,
+      "skipped": 21,
       "high": 0,
-      "medium": 1,
+      "medium": 2,
       "low_meta": 0,
       "dg_likely": 0,
       "defaulted": 1
@@ -124,20 +114,120 @@
     },
     {
       "channel": "Central Canada Railfan",
-      "videos": 1,
-      "skipped": 1,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 2
     }
   ],
-  "total": 1512,
-  "new_this_run": 5,
+  "total": 1515,
+  "new_this_run": 3,
   "high_confidence": 352,
   "dg_likely": 267,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "aBVIBGZAsI4",
+      "video_url": "https://www.youtube.com/watch?v=aBVIBGZAsI4",
+      "title": "CPKC 113 flying past Copeland in the snow",
+      "published_at": "2027-01-01T21:08:21Z",
+      "date": "2027-01-01",
+      "location": "Toronto",
+      "subdivision": "CN Kingston Sub",
+      "lat": 43.75,
+      "lon": -79.25,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": [
+        "CPKC 113"
+      ],
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 113",
+          "raw": "CPKC 113"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "CPKC 113 flying past Copeland in the snow",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "channel_default"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "Q08Keu4zSbM",
+      "video_url": "https://www.youtube.com/watch?v=Q08Keu4zSbM",
+      "title": "ONR 450 heads south on the Newmarket sub",
+      "published_at": "2027-01-01T20:39:08Z",
+      "date": "2027-01-01",
+      "location": "CN Newmarket Sub",
+      "subdivision": "CN Newmarket Sub",
+      "lat": 44.05,
+      "lon": -79.46,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "ONR 450 heads south on the Newmarket sub",
+      "description_chars": 0,
+      "consist": null,
+      "location_source": "extracted"
+    },
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "Brockville RailFan",
+      "channel_id": "UCdBR6gWk5pSjXxoG7EoNMEA",
+      "video_id": "xzEqW-JObcU",
+      "video_url": "https://www.youtube.com/watch?v=xzEqW-JObcU",
+      "title": "VIA Train 61 Westbound January 1, 2027",
+      "published_at": "2027-01-01T14:44:26Z",
+      "date": "2027-01-01",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": "West",
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": [
+        {
+          "road": "CN",
+          "symbol": "CN 61",
+          "raw": "VIA Train 61"
+        }
+      ],
+      "confidence": "medium",
+      "raw_title": "VIA Train 61 Westbound January 1, 2027",
+      "description_chars": 266,
+      "consist": {
+        "speed_kmh": 95,
+        "speed_raw": "59 mph",
+        "detector_milepost": 124,
+        "observed_time": "08:51",
+        "observed_tz": "EST",
+        "temperature_c": -2,
+        "origin": "Montreal QC",
+        "destination": "Toronto ON"
+      },
+      "observed_at": "2027-01-01T08:51-05:00",
+      "origin": "Montreal QC",
+      "destination": "Toronto ON",
+      "dg_candidate": true,
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
