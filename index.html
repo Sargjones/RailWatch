@@ -449,6 +449,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 .rr{width:100%;max-width:68rem;border-collapse:collapse;text-align:left;margin-top:1rem}.rr th,.rr td{vertical-align:top;padding:1.125rem 2rem 0 0;font-size:1rem;color:#cfdff0}.rr thead th{font:500 1.3125rem/1.2 var(--font-display);color:var(--warm);padding-top:0}.rr thead th:first-child{width:11rem}.rr tbody th{font:500 1.1875rem/1.3 var(--font-display);color:var(--ink);border-top:1px solid var(--line)}.rr tbody tr:not(.sr) td{border-top:1px solid var(--line)}.rr tbody tr:not(.sr) th,.rr tbody tr:not(.sr) td{padding-bottom:.75rem}.rr .sr td{padding:0 0 1.125rem;font-size:.9375rem;color:var(--mute)}.rr .sr a{color:inherit}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:640px){.rr,.rr tbody,.rr tr,.rr th,.rr td{display:block}.rr thead{display:none}.rr tbody th{padding-right:0}.rr tbody tr:not(.sr) td{border:0;padding:.25rem 0 .5rem}.rr td[data-h]::before{content:attr(data-h);display:block;font-weight:600;color:var(--warm)}.rr .sr td:first-child{display:none}}
 .mode{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:.75rem 0;color:#cfdff0}.mode span{margin-right:.375rem}.mode button{all:unset;box-sizing:border-box;cursor:pointer;min-height:2.75rem;display:inline-flex;align-items:center;padding:0 1.125rem;border:1px solid var(--line);border-radius:6rem;font-weight:600}.mode button[aria-pressed=true]{background:#cfeaf3;color:#0a1c38;border-color:#cfeaf3}.mode button:focus-visible{outline:.1875rem solid var(--glow);outline-offset:.1875rem}#mapnote{margin-top:1rem;max-width:none}.scale{display:flex;flex-wrap:wrap;gap:.375rem 1.5rem;margin-bottom:.875rem;color:var(--ink)}.scale span{display:inline-flex;align-items:center}.scale i{width:1.75rem;height:0;margin-right:.5rem}.scale i.dot{width:.75rem;height:.75rem;border-radius:50%;margin:0 .625rem 0 .25rem}#mapkey-body{margin-top:1rem;max-width:none}#mapkey-body .scale{margin-bottom:.5rem}#mapkey-body b{font-weight:600;min-width:7rem}.sr2{font-size:.9375rem;color:var(--mute)}@media(max-width:640px){.mode span{flex-basis:100%}}
+#corridor-map{background:#35507c}#corridor-map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(1.25) contrast(.85)}.baselab{color:#c3d4ea;text-shadow:0 0 3px #0b1730,0 0 3px #0b1730,0 0 5px #0b1730;font:500 .8125rem Figtree,sans-serif;text-align:center;white-space:nowrap}.baselab.sea{font-style:italic;color:#a9c3e8}
 </style>
 <script>/* Text grows with the window. Safari ignores page zoom for window-based text sizes, so the size is set here in pixels. */
 (function(){var e=document.documentElement,b;function f(){var w=e.clientWidth||innerWidth,h=e.clientHeight||innerHeight,r=Math.min(w*.0111,h*.026),s=r>b?r+'px':b+'px';if(!w)return;e.style.setProperty('--vw',w/100+'px');if(e.style.fontSize!==s)e.style.fontSize=s}e.style.fontSize='100%';b=parseFloat(getComputedStyle(e).fontSize);f();['resize','load','pageshow','focus'].forEach(function(t){addEventListener(t,f)});document.addEventListener('visibilitychange',f);if(window.ResizeObserver)new ResizeObserver(f).observe(e)})()</script>
@@ -1149,6 +1150,22 @@ function renderHeader() {
 }
 
 // ── MAP ─────────────────────────────────────────────────────────────────
+async function loadBasemap(map) {
+  const CLOSE = 9, pane = map.createPane('base'); pane.style.zIndex = 150; pane.style.pointerEvents = 'none';
+  const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19 });
+  let d = null;
+  try { const r = await fetch('basemap.json', { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); d = await r.json(); } catch (e) { tiles.addTo(map); return; }
+  const o = { pane: 'base', interactive: false, renderer: L.canvas({ pane: 'base', padding: .5 }) }, g = L.layerGroup();
+  const add = (k, st) => L.geoJSON(d[k], { ...o, style: { ...st, interactive: false }, attribution: 'Map shapes: Natural Earth' }).addTo(g);
+  add('land', { stroke: true, color: '#5c7aa6', weight: .75, fillColor: '#15243c', fillOpacity: 1 });
+  add('lakes', { stroke: true, color: '#5c7aa6', weight: .5, fillColor: '#35507c', fillOpacity: 1 });
+  add('prov', { color: '#4a6288', weight: 1, dashArray: '3 4', fill: false });
+  add('border', { color: '#8aa3c8', weight: 1.25, fill: false });
+  const names = L.layerGroup(), top = map.createPane('names'); top.style.zIndex = 620; top.style.pointerEvents = 'none';
+  d.labels.forEach(([n, lat, lon, x, y]) => L.marker([lat, lon], { pane: 'names', interactive: false, keyboard: false, icon: L.divIcon({ className: 'baselab' + (/Bay/.test(n) ? ' sea' : ''), html: escapeHtml(n), iconSize: [90, 16], iconAnchor: [45 - x, 8 - y] }) }).addTo(names));
+  const swap = () => { const near = map.getZoom() >= CLOSE; near ? (map.addLayer(tiles), map.removeLayer(g)) : (map.addLayer(g), map.removeLayer(tiles)); map[!near && map.getZoom() >= 3.5 ? 'addLayer' : 'removeLayer'](names); };
+  map.on('zoomend', swap); swap();
+}
 function renderMap() {
   if (state.map) { state.map.remove(); state.map = null; }
   const map = L.map('corridor-map', {
@@ -1159,19 +1176,9 @@ function renderMap() {
     zoomControl: true,
   });
 
-  // OpenStreetMap standard tiles (CARTO basemaps now require an API key).
-  // Darkened with the CSS filter below to match the RailWatch theme.
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    maxZoom: 19,
-  }).addTo(map);
-
-  if (!document.getElementById('map-water-filter')) {
-    const s = document.createElement('style');
-    s.id = 'map-water-filter';
-    s.textContent = '#corridor-map .leaflet-tile-pane { filter: grayscale(1) invert(0.87) sepia(1) hue-rotate(178deg) saturate(2.2) brightness(0.85); }';
-    document.head.appendChild(s);
-  }
+  // Background: our own land and water shapes (basemap.json, Natural Earth) so forest and farmland never look like water.
+  // Zoomed in close, OpenStreetMap takes over for streets, in dark colours that keep water blue and forest green.
+  loadBasemap(map);
 
   // Every line comes from loadNetwork() and loadORWNLayer(). The hand-sketched lines that
   // stood here until December 2026 were removed: several followed the wrong route.
