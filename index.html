@@ -611,7 +611,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
   <ul class="acc" id="fires"></ul>
 
   <div class="section-label" style="margin-top:3rem">Accidents and train fires</div>
-  <p class="intro">A short list of events worth remembering, not a full record. In 2025 the Transportation Safety Board of Canada received 1,163 reports, including <a href="https://www.bst.gc.ca/eng/stats/rail/2025/sser-ssro-2025.html">62 trains that left a main track</a>. It keeps the <a href="https://www.bst-tsb.gc.ca/eng/stats/rail/data-5.html">complete data</a>.</p>
+  <p class="intro">From 2025 on, these are derailments the Transportation Safety Board of Canada chose to look into, as far as we have found. The older ones are a short list of events worth remembering. In 2025 the Safety Board received 1,163 reports, including <a href="https://www.bst.gc.ca/eng/stats/rail/2025/sser-ssro-2025.html">62 trains that left a main track</a>. It keeps the <a href="https://www.bst-tsb.gc.ca/eng/stats/rail/data-5.html">complete data</a>.</p>
   <ul class="acc" id="acc"></ul>
 </div>
 
@@ -1217,7 +1217,7 @@ function renderMap() {
 // ── WHERE LINES END, AND PAST ACCIDENTS (railwatch_places.json) ─────────
 const srcs = l => l.map(x => `<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener">${escapeHtml(x.name)}</a>`).join(', ');
 const longDay = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
-const GOODS = { leaked:['hi','Dangerous goods leaked'], none:['','Dangerous goods on board, none leaked'], unburned:['','No dangerous goods burned'], unclear:['','Dangerous goods: not clear'], no:['','No dangerous goods'] };
+const GOODS = { leaked:['hi','Dangerous goods leaked'], none:['','Dangerous goods on board, none leaked'], unburned:['','No dangerous goods burned'], unclear:['','Dangerous goods: not clear'], no:['','No dangerous goods'], safe:['','No dangerous goods leaked'], fuel:['hi','Locomotive fuel tank punctured'] };
 async function loadPlaces() {
   if (!state.places) {
     try { const r = await fetch('railwatch_places.json?v=' + Date.now()); if (!r.ok) throw Error(r.status); state.places = await r.json(); }
@@ -1333,7 +1333,7 @@ function renderIncidents() {
   if (F && P.fires) F.innerHTML = P.fires.map(f => `<li><div><b>${escapeHtml(f.place)}</b><span>${escapeHtml(f.when || longDay(f.date))}</span><span>${escapeHtml(f.railway)}</span></div><div><p>${escapeHtml(f.text)}</p><p class="tags"><span class="${/never/i.test(f.lost) ? 'hi' : ''}">${escapeHtml(f.lost)}</span></p><p class="sr">${srcs(f.sources)}</p></div></li>`).join('');
   const el = document.getElementById('acc'); if (!el || !state.places) return;
   el.innerHTML = state.places.accidents.map(a => { const g = GOODS[a.goods] || GOODS.unclear;
-    return `<li><div><b>${escapeHtml(a.place)}</b><span>${longDay(a.date)}</span><span>${escapeHtml(a.railway)}</span></div><div><p>${escapeHtml(a.text)}</p><p class="tags">${a.deaths ? `<span class="hi">${a.deaths} people died</span>` : ''}<span class="${g[0]}">${g[1]}</span></p><p class="sr"><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.source)}</a></p></div></li>`; }).join('');
+    return `<li><div><b>${escapeHtml(a.place)}</b><span>${longDay(a.date)}</span><span>${escapeHtml(a.railway)}</span></div><div><p>${escapeHtml(a.text)}</p><p class="tags">${a.deaths ? `<span class="hi">${a.deaths} people died</span>` : ''}<span class="${g[0]}">${g[1]}</span></p><p class="sr"><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.source)}</a>${a.also ? `, <a href="${escapeHtml(a.also.url)}" target="_blank" rel="noopener">${escapeHtml(a.also.name)}</a>` : ''}</p></div></li>`; }).join('');
 }
 
 // ── OBS FEED ──────────────────────────────────────────────────────────────
