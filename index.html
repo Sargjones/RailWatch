@@ -1165,7 +1165,7 @@ function renderHeader() {
 const BUTTONDOWN = 'CriticalTO';
 (() => {
   const el = document.getElementById('signup'); if (!el) return;
-  const what = '<p>Get the full list: 38 mines, smelters, ports and railways, who owns each one, and where the owner is based. It is free for subscribers.</p>';
+  const what = '<p>Get the full list: about 40 mines, smelters, ports and railways, who owns each one, and where the owner is based. It is free for subscribers.</p>';
   el.innerHTML = BUTTONDOWN
     ? what + `<form action="https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(BUTTONDOWN)}?utm_source=railwatch" method="post"><label for="su-email">Your email address</label><input type="email" name="email" id="su-email" autocomplete="email" required><input type="hidden" name="embed" value="1"><button type="submit" data-umami-event="signup-railwatch">Send me the list</button></form><small>You will get an email asking you to confirm. We send the list, then an occasional CriticalTO brief. Unsubscribe at any time. Questions: <a href="mailto:info@criticalto.ca">info@criticalto.ca</a>.<br>CriticalTO, 202-100 Main Street East, #1547, Hamilton, ON&nbsp; L8N&nbsp;3W4</small>`
     : what + '<p style="margin-top:.75rem"><a href="mailto:info@criticalto.ca?subject=Owners%20list">Write to info@criticalto.ca</a> and we will send it to you.</p>';
