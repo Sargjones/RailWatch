@@ -441,6 +441,7 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 @media(max-width:760px){.track ol{grid-template-columns:minmax(0,1fr);gap:0;padding-left:0}.track ol::before,.track ol::after{left:0.4375rem;top:0.25rem;bottom:1.25rem;width:2px;height:auto}.track ol::after{height:calc((100% - 1.5rem)*var(--f));bottom:auto}.track li{padding:0 0 1.375rem 2.125rem}.track .today{top:calc(0.25rem + (100% - 1.5rem)*var(--f));left:0.5rem;margin-top:-0.625rem}.today span{bottom:auto;top:0;left:2.125rem;transform:none;background:var(--bg);padding:0 0.5rem;border-radius:0.375rem}#corridor-map{height:25rem}}
 @media(max-width:640px){header nav{gap:0.25rem 1rem;font-size:0.9375rem}header nav .x{display:none}#lab{padding:1.375rem 1.25rem}#lab .cd span{font-size:1.125rem}.form-grid{grid-template-columns:minmax(0,1fr)}.form-span-2{grid-column:auto}.tdg-card{grid-template-columns:minmax(0,1fr)}.tdg-notes{grid-column:auto}.tdg-badges{align-items:flex-start}}
 .leaflet-popup-content a{color:#8fd3f0!important}
+.own .uh+.intro{margin-top:.875rem}.own{margin:3.5rem 0 1rem;padding:0 0 2rem;max-width:60rem}.ownbar{display:flex;gap:3px;height:2.75rem;margin-top:1.25rem}.ownbar i{border-radius:3px}.ownkey{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.375rem 1.5rem;margin:.875rem 0 0;font-size:1rem;color:#cfdff0}.ownkey li::before{content:"";display:inline-block;width:.8em;height:.8em;border-radius:2px;background:var(--k);margin-right:.5em}#signup{margin-top:1.75rem;font-size:1.0625rem;color:#cfdff0;max-width:68ch}#signup a{color:inherit}#signup form{display:flex;flex-wrap:wrap;gap:.625rem;margin-top:.875rem}#signup label{flex:1 0 100%;font-weight:600;color:var(--ink)}#signup input[type=email]{flex:1 1 16rem;min-width:0;font:inherit;color:#0b2446;background:#fff;border:0;border-radius:.5rem;padding:.75rem .875rem}#signup button{font:600 1.0625rem var(--font-body);color:#0b2446;background:#f0b84a;border:0;border-radius:.5rem;padding:.75rem 1.25rem;cursor:pointer}#signup :is(input,button):focus-visible{outline:3px solid #5fd0df;outline-offset:2px}#signup small{display:block;margin-top:.75rem;font-size:.9375rem;color:#a9bdd6}
 .intro{color:#cfdff0;font-size:1.0625rem;max-width:68ch;margin-bottom:1rem}.intro a,.ends .sr a,.acc .sr a{color:inherit}
 .ends{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.75rem 2.5rem}.ends li{border-top:2px solid var(--line);padding-top:1rem}.ends button{all:unset;cursor:pointer;font:500 1.3125rem/1.2 var(--font-display);color:var(--ink);text-decoration:underline;text-decoration-color:#7fa6c688;text-underline-offset:.25em}.ends button:hover{text-decoration-color:var(--ink)}.ends button:focus-visible{outline:.1875rem solid var(--glow);outline-offset:.25rem;border-radius:.25rem}.ends b{display:block;color:var(--warm);font-weight:600;margin-top:.375rem}.ends p{color:#cfdff0;font-size:1rem;margin-top:.5rem}.ends .sr,.acc .sr{font-size:.9375rem;color:var(--mute)}.ends .st{font:500 1.3125rem/1.2 var(--font-display);color:var(--ink)}.shut{display:inline-block;margin-top:.5rem;font-size:.875rem;font-weight:600;border:1px solid var(--warm);border-radius:6rem;padding:.125rem .75rem}
 .acc{list-style:none;padding:0}.acc li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:.5rem 2rem;border-top:1px solid var(--line);padding:1.25rem 0}.acc li>div:first-child b{display:block;font:500 1.3125rem/1.2 var(--font-display)}.acc li>div:first-child span{display:block;color:var(--mute);margin-top:.25rem}.acc p{max-width:70ch;color:#cfdff0}.acc .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}.acc .tags span{font-size:.875rem;font-weight:600;border:1px solid var(--line);border-radius:6rem;padding:.1875rem .75rem}.acc .tags .hi{border-color:var(--high);color:var(--high)}.acc .sr{margin-top:.625rem}
@@ -521,6 +522,14 @@ main{max-width:max(77.5rem,86vw);padding:0.75rem clamp(1.125rem,5vw,3.875rem) 4r
 <p class="intro" id="mapnote" aria-live="polite" hidden></p>
 
   <div id="ends"></div>
+
+  <section class="own" aria-labelledby="own-h">
+    <h2 class="uh" id="own-h">Who owns the end of the line?</h2>
+    <p class="intro">We looked up who owns 24 of the mines, smelters and oil sands sites near these places, including two being planned or built. <b>15 are controlled from outside Canada.</b></p>
+    <div class="ownbar" role="img" aria-label="15 controlled from outside Canada, 5 controlled in Canada, 4 shared or not clear"><i style="flex:15;background:#f0b84a"></i><i style="flex:5;background:#5fd0df"></i><i style="flex:4;background:#6d86a8"></i></div>
+    <ul class="ownkey"><li style="--k:#f0b84a">15 controlled from outside Canada</li><li style="--k:#5fd0df">5 controlled in Canada</li><li style="--k:#6d86a8">4 shared, or not clear</li></ul>
+    <div id="signup"></div>
+  </section>
 
 </div>
 
@@ -1152,6 +1161,15 @@ function renderHeader() {
 }
 
 // ── MAP ─────────────────────────────────────────────────────────────────
+// Sign-up: put the Buttondown username between the quotes to switch on the form. While it is empty, the page asks people to write instead.
+const BUTTONDOWN = 'CriticalTO';
+(() => {
+  const el = document.getElementById('signup'); if (!el) return;
+  const what = '<p>Get the full list: 38 mines, smelters, ports and railways, who owns each one, and where the owner is based. It is free for subscribers.</p>';
+  el.innerHTML = BUTTONDOWN
+    ? what + `<form action="https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(BUTTONDOWN)}?utm_source=railwatch" method="post"><label for="su-email">Your email address</label><input type="email" name="email" id="su-email" autocomplete="email" required><input type="hidden" name="embed" value="1"><button type="submit" data-umami-event="signup-railwatch">Send me the list</button></form><small>You will get an email asking you to confirm. We send the list, then an occasional CriticalTO brief. Unsubscribe at any time. Questions: <a href="mailto:info@criticalto.ca">info@criticalto.ca</a>.</small>`
+    : what + '<p style="margin-top:.75rem"><a href="mailto:info@criticalto.ca?subject=Owners%20list">Write to info@criticalto.ca</a> and we will send it to you.</p>';
+})();
 async function loadBasemap(map) {
   const CLOSE = 9, pane = map.createPane('base'); pane.style.zIndex = 150; pane.style.pointerEvents = 'none';
   const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19 });
@@ -1214,10 +1232,10 @@ function renderPlaceMarkers() {
   if (state.placeLayer) state.placeLayer.remove();
   const g = state.placeLayer = L.layerGroup(), wide = innerWidth > 900;
   state.endPins = state.places.ends.map(p => {
-    const shut = /closed/i.test(p.status), dir = { 'Prince Rupert':'top', Kitimat:'bottom', Vancouver:'left', Pukatawagan:'left', 'Flin Flon':'left', Goderich:'left' }[p.name.split(',')[0]] || 'right';
+    const shut = /closed/i.test(p.status), dir = { 'Prince Rupert':'top', Kitimat:'bottom', Vancouver:'left', Pukatawagan:'left', 'Flin Flon':'left', Goderich:'left', Esterhazy:'left', 'Port-Cartier':'left', 'Saint John':'bottom', 'Sept-Îles':'top' }[p.name.split(',')[0]] || 'right';
     const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: shut ? '#f0b84a' : '#0b2446', fillColor: shut ? '#0b2446' : '#f0b84a', fillOpacity: 1, weight: 2 })
       .bindPopup(`<b>${escapeHtml(p.name)}</b><br>${escapeHtml(p.carries)}${p.status ? '. <b>' + escapeHtml(p.status) + '</b>' : ''}<br>${escapeHtml(firstSentence(p.text))}.`, { maxWidth: 260, autoPanPaddingTopLeft: [56, 10] });
-    if (wide) m.bindTooltip(escapeHtml(p.name.split(',')[0]), { permanent: true, direction: dir, offset: { left: [-8, 0], right: [8, 0], top: [0, -6], bottom: [0, 6] }[dir], className: 'endlab' });
+    if (wide && !/^(Halifax|Montréal)/.test(p.name)) m.bindTooltip(escapeHtml(p.name.split(',')[0]), { permanent: true, direction: dir, offset: { left: [-8, 0], right: [8, 0], top: [0, -6], bottom: [0, 6] }[dir], className: 'endlab' });
     return m.addTo(g);
   });
   state.places.accidents.forEach(a => L.circleMarker([a.lat, a.lon], { radius: a.deaths ? 9 : 6, color:'#fff', fillColor:'#f04a4a', fillOpacity: 1, weight: 1 })
@@ -1225,12 +1243,12 @@ function renderPlaceMarkers() {
   g.addTo(state.map);
 }
 function renderEnds() {
-  const P = state.places.ends, W = [['Mines','Built for mines'],['Ports','Built to reach ships'],['Industry','Built for one industry'],['Lifelines','Still the only way in']];
+  const P = state.places.ends, W = [['Mines','Built for mines'],['Ports','Built to reach ships'],['Industry','Built for one industry'],['Lifelines','Reaching remote places']];
   document.getElementById('ends').innerHTML = W.map(([k, t]) => `<h2 class="uh">${t}</h2><ul class="ends">${P.map((p, i) => p.why !== k ? '' : `<li><button type="button" data-i="${i}">${escapeHtml(p.name)}</button><b>${escapeHtml(p.carries)}</b>${p.status ? `<span class="shut">${escapeHtml(p.status)}</span>` : ''}<p>${escapeHtml(p.text)}</p><p class="sr">${srcs(p.sources)}</p></li>`).join('')}</ul>`).join('') + `<p class="intro" style="margin-top:1.5rem">Checked ${longDay(state.places.checked)}. These are examples, not every line.</p>`;
   document.querySelectorAll('#ends button').forEach(b => b.onclick = () => {
     const p = P[b.dataset.i], still = matchMedia('(prefers-reduced-motion:reduce)').matches;
     document.getElementById('corridor-map').scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
-    state.map.setView([p.lat, p.lon], 6, { animate: !still }); state.endPins[b.dataset.i].openPopup();
+    state.map.setView([p.lat, p.lon], p.zoom || 6, { animate: !still }); state.endPins[b.dataset.i].openPopup();
   });
 }
 
