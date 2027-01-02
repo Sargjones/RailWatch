@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T23:24:36.037755Z",
+  "generated_at": "2027-01-02T12:54:07.979281Z",
   "dedup_registry": {
-    "total": 1515,
+    "total": 1516,
     "by_channel": {
       "Trackside Ontario": 108,
       "Trackside Tyson": 187,
@@ -10,7 +10,7 @@
       "Scott Rails (Chasing The Money Shot)": 31,
       "Rail Fans Canada": 34,
       "Brockville RailFan": 502,
-      "MJM Productions": 483,
+      "MJM Productions": 484,
       "Central Canada Railfan": 31,
       "Winnipeg Railman": 4,
       "PTBO Railfanning": 20,
@@ -19,13 +19,13 @@
     },
     "by_confidence": {
       "high": 352,
-      "medium": 1061,
+      "medium": 1062,
       "low": 102,
       "meta": 0
     }
   },
   "days_back": 7,
-  "since": "2026-12-25T00:00:00Z",
+  "since": "2026-12-26T00:00:00Z",
   "channels": [
     {
       "channel": "Trackside Ontario",
@@ -35,7 +35,7 @@
     {
       "channel": "Trackside Tyson",
       "videos": 0,
-      "skipped": 4
+      "skipped": 3
     },
     {
       "channel": "Southern Ontario Railfan",
@@ -60,17 +60,12 @@
     {
       "channel": "Rail Fans Canada",
       "videos": 0,
-      "skipped": 1
+      "skipped": 0
     },
     {
       "channel": "Brockville RailFan",
-      "videos": 1,
-      "skipped": 10,
-      "high": 0,
-      "medium": 1,
-      "low_meta": 0,
-      "dg_likely": 0,
-      "defaulted": 0
+      "videos": 0,
+      "skipped": 11
     },
     {
       "channel": "Ontario Northland Railfan",
@@ -84,13 +79,13 @@
     },
     {
       "channel": "MJM Productions",
-      "videos": 2,
-      "skipped": 21,
+      "videos": 1,
+      "skipped": 22,
       "high": 0,
-      "medium": 2,
+      "medium": 1,
       "low_meta": 0,
       "dg_likely": 0,
-      "defaulted": 1
+      "defaulted": 0
     },
     {
       "channel": "Ontario Railman",
@@ -118,11 +113,41 @@
       "skipped": 2
     }
   ],
-  "total": 1515,
-  "new_this_run": 3,
+  "total": 1516,
+  "new_this_run": 1,
   "high_confidence": 352,
   "dg_likely": 267,
   "observations": [
+    {
+      "source": "youtube",
+      "geographic_scope": "ontario",
+      "channel": "MJM Productions",
+      "channel_id": "UCO2SFDeaIvjPycVTLQNvinw",
+      "video_id": "-7JJ2fhniy8",
+      "video_url": "https://www.youtube.com/watch?v=-7JJ2fhniy8",
+      "title": "NEW YEAR! ON 2103 at Severn, ON (JAN 1, 2027)",
+      "published_at": "2027-01-01T23:50:45Z",
+      "date": "2027-01-01",
+      "location": "Toronto",
+      "subdivision": "CN Kingston/Oakville Sub",
+      "lat": 43.645,
+      "lon": -79.38,
+      "direction": null,
+      "commodity_type": null,
+      "dg_likely": false,
+      "un_number": null,
+      "locomotives": null,
+      "train_symbols": null,
+      "confidence": "medium",
+      "raw_title": "NEW YEAR! ON 2103 at Severn, ON (JAN 1, 2027)",
+      "description_chars": 394,
+      "consist": {
+        "observed_time": "2:27",
+        "observed_tz": "LOCAL"
+      },
+      "observed_at": "2027-01-01T2:27",
+      "location_source": "extracted"
+    },
     {
       "source": "youtube",
       "geographic_scope": "ontario",
